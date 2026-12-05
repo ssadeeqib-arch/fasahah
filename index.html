@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fasāḥah English Coach</title>
+<meta name="theme-color" content="#3b1d50">
+<meta name="description" content="Sadiq's daily English speaking coach">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fasāḥah">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: a private elocution coach — warm, exact, quietly luxurious.
+   IDEA: a speaker's pocket phrasebook that talks back.
+   PICTURE: each day's phrase set large on a plum stage with a live soundwave.
+   COLOUR and TYPE: plum stage, lilac support, coral cue; DM Serif Display for phrases, Manrope for text.
+   LAYOUT: one phone-width column, bottom tabs, cards that open in place. */
+:root{color-scheme:light dark;--bg:light-dark(#faf7fc,#120b17);--ink:light-dark(#1f1426,#f2ecf6);--mut:light-dark(#6b5d75,#a898b3);--card:light-dark(#fff,#1d1424);--line:light-dark(#e9e1ef,#33263d);--plum:light-dark(#3b1d50,#2b1539);--plum2:light-dark(#57306f,#43235a);--lil:light-dark(#efe6ff,#33264a);--coral:#ff6f4f;--coralInk:light-dark(#c9411f,#ff8d72);--ok:light-dark(#1d7a52,#5fd39d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(86px + env(safe-area-inset-bottom))}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.serif{font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+mark{background:none;color:inherit;font-weight:700;box-shadow:inset 0 -.45em 0 color-mix(in srgb,var(--coral) 32%,transparent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--plum);color:#fff}
+.top{padding-top:env(safe-area-inset-top)}.top .wrap{display:flex;align-items:center;gap:12px;padding-block:14px}
+.brand{font-size:26px;line-height:1}
+.brand small{display:block;font:600 12px Manrope,sans-serif;opacity:.75;margin-top:4px}
+.streak{margin-left:auto;display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);padding:6px 12px;border-radius:99px;font-weight:700;font-size:14px;white-space:nowrap}
+.streak svg{width:16px;height:16px;fill:var(--coral)}
+</style>
+<header class="top"><div class="wrap">
+  <div class="brand serif">Fasāḥah<small>Your English speaking coach</small></div>
+  <div class="streak" title="Days in a row"><svg viewBox="0 0 24 24"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3-1-4 1-7 1-9.5z"/></svg><span id="streakN">0</span>&nbsp;day streak</div>
+</div></header>
+
+<style>
+.stage{background:var(--plum);color:#fff;padding:6px 0 28px;position:relative;overflow:hidden}
+.stage .wave{position:absolute;inset:auto 0 0 0;height:90px;opacity:.22;display:flex;align-items:flex-end;gap:5px;justify-content:center;pointer-events:none}
+.wave i{width:5px;border-radius:3px;background:var(--coral);height:var(--h);transform-origin:bottom}
+body.live .wave i{animation:bob .9s ease-in-out infinite alternate;animation-delay:var(--dl)}
+@keyframes bob{to{transform:scaleY(.25)}}
+.hello{font-size:14px;opacity:.8;margin:8px 0 14px}
+.dots{display:flex;gap:6px;margin-bottom:14px}.dots i{height:6px;flex:1;border-radius:3px;background:rgba(255,255,255,.18)}.dots i.on{background:var(--coral)}.dots i.done{background:rgba(255,255,255,.65)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--lil);color:var(--ink);white-space:nowrap}
+.stage .chip{background:rgba(255,255,255,.14);color:#fff}
+.chip.mine{background:var(--coral);color:#fff}
+.phrase{font-size:clamp(30px,7.5vw,48px);line-height:1.08;margin:12px 0 10px;text-wrap:balance}
+.heard{font-size:14px;opacity:.8;margin:0 0 6px}
+.mean{font-size:18px;margin:0 0 16px;max-width:60ch}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:700;display:inline-flex;align-items:center;gap:8px}
+.btn svg{width:18px;height:18px;fill:currentColor;flex:none}
+.btn.pri{background:var(--coral);border-color:var(--coral);color:#fff}
+.btn.ghost{background:transparent}
+.stage .btn{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#fff}
+.stage .btn.pri{background:var(--coral);border-color:var(--coral)}
+.btn.sm{min-height:36px;padding:0 12px;font-size:14px;border-radius:10px}
+.btn[disabled]{opacity:.5;cursor:default}
+.iconb{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center}
+.iconb svg{width:18px;height:18px;fill:currentColor}
+.sec{padding:22px 0 4px}
+.sec h2{font:700 13px Manrope,sans-serif;color:var(--mut);margin:0 0 10px}
+.ex{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+.ex p{margin:0;flex:1;padding-top:9px}
+.note{background:var(--lil);border-radius:14px;padding:14px 16px;margin-top:12px}
+.note b{display:block;font-size:13px;margin-bottom:2px}
+.src{font-size:13.5px;color:var(--mut);margin-top:10px}
+.field{position:relative}
+textarea,input[type=text],input[type=search],select{width:100%;font-size:16px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px}
+textarea{min-height:92px;resize:vertical;padding-right:58px}
+.field .mic{position:absolute;right:8px;top:8px}
+.mic.on{background:var(--coral);color:#fff;border-color:var(--coral)}
+.partial{font-size:13.5px;color:var(--mut);min-height:1.2em;margin:4px 2px}
+.fb{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:12px;background:var(--card)}
+.fb .v{font-weight:800;color:var(--coralInk)}.fb .v.good{color:var(--ok)}
+.fb p{margin:6px 0}
+.think{color:var(--mut);font-size:14px;display:flex;gap:8px;align-items:center;margin-top:12px}
+.think::before{content:"";width:14px;height:14px;border-radius:50%;border:2px solid var(--coral);border-right-color:transparent;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.foot{display:flex;gap:8px;justify-content:space-between;padding:22px 0 8px;flex-wrap:wrap}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.big{font-size:clamp(26px,6vw,36px);line-height:1.1;margin:6px 0}
+.cloze{font-size:18px}
+.rate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.rate .btn{justify-content:center;padding:0 6px}
+</style>
+<main id="v-today" class="view"></main>
+
+<style>
+.tools{display:grid;gap:10px;padding:18px 0 6px}
+.scroll{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.scroll button{flex:none}
+.fchip{min-height:36px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-weight:600;font-size:14px;white-space:nowrap}
+.fchip[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:#fff}
+.count{font-size:13.5px;color:var(--mut);margin:6px 0}
+.li{border-bottom:1px solid var(--line)}
+.li>button{all:unset;display:block;width:100%;padding:14px 0;cursor:pointer}
+.li>button:focus-visible{outline:3px solid var(--coral)}
+.li .pp{font-size:20px;line-height:1.2}
+.li .mm{color:var(--mut);font-size:14.5px;margin-top:3px}
+.li .body{display:none;padding:0 0 16px}
+.li.open .body{display:block}
+.reg{font-size:11.5px;font-weight:800;padding:1px 7px;border-radius:6px;margin-left:6px;vertical-align:3px;background:var(--lil)}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--coral);margin-left:6px;vertical-align:4px}
+</style>
+<main id="v-library" class="view hide"><div class="wrap" id="lib"></div></main>
+
+<style>
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;padding:18px 0}
+.scard{all:unset;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.scard:focus-visible{outline:3px solid var(--coral)}
+.scard h3{margin:0;font-size:21px;line-height:1.15}
+.scard p{margin:0;color:var(--mut);font-size:14px}
+.line{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.line .who{font-size:12.5px;font-weight:800;color:var(--mut)}
+.line.me .who{color:var(--coralInk)}
+.line p{margin:2px 0 0}
+.line.cur{background:color-mix(in srgb,var(--coral) 10%,transparent);border-radius:12px}
+.line.blur p{filter:blur(6px)}
+.turn{position:sticky;bottom:calc(84px + env(safe-area-inset-bottom));background:var(--plum);color:#fff;border-radius:16px;padding:14px 16px;margin-top:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.turn .btn{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff}
+.turn .btn.pri{background:var(--coral);border-color:var(--coral)}
+</style>
+<main id="v-scenes" class="view hide"><div class="wrap" id="scn"></div></main>
+
+<style>
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--lil);padding:4px;border-radius:14px;margin:18px 0 6px}
+.seg button{min-height:40px;border:0;border-radius:10px;background:transparent;font-weight:700;font-size:14.5px}
+.seg button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.chat{display:flex;flex-direction:column;gap:10px;margin:16px 0}
+.bub{max-width:88%;padding:12px 14px;border-radius:16px;position:relative}
+.bub.coach{background:var(--card);border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:4px}
+.bub.me{background:var(--plum);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.bub .tip{margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.25);font-size:14px}
+.bub .tip b{color:#ffc2b3}
+.bub .say{float:right;margin:-4px -4px 4px 8px;width:36px;height:36px}
+.ver{padding:12px 0;border-top:1px solid var(--line);display:flex;gap:12px;align-items:flex-start}
+.ver div{flex:1}.ver small{font-weight:800;color:var(--mut);font-size:12.5px}
+</style>
+<main id="v-coach" class="view hide"><div class="wrap" id="cch"></div></main>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:18px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.stat b{display:block;font:400 clamp(30px,8vw,40px)/1 "DM Serif Display",serif}
+.stat span{font-size:13.5px;color:var(--mut)}
+.bar{height:10px;border-radius:5px;background:var(--lil);overflow:hidden}.bar i{display:block;height:100%;background:var(--coral);border-radius:5px}
+.brow{display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:4px 12px;align-items:center;margin:10px 0}
+.brow span:last-child{text-align:right;font-size:13.5px;color:var(--mut);white-space:nowrap}
+.heat{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px}
+.heat i{aspect-ratio:1;border-radius:4px;background:var(--lil)}.heat i.a{background:color-mix(in srgb,var(--coral) 55%,var(--lil))}.heat i.b{background:var(--coral)}
+.set{display:grid;gap:6px;margin:14px 0}
+.set label{font-weight:700;font-size:14px}
+input[type=range]{width:100%;accent-color:var(--coral)}
+.sync{font-size:13.5px;color:var(--mut);margin:18px 0}
+</style>
+<main id="v-progress" class="view hide"><div class="wrap" id="prg"></div></main>
+
+<style>
+.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:20}
+.tabs .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:0 4px}
+.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 0 10px;font-size:12px;font-weight:700;color:var(--mut);text-decoration:none;min-height:56px}
+.tabs svg{width:22px;height:22px;fill:currentColor}
+.tabs a[aria-current=page]{color:var(--coralInk)}
+.now{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(72px + env(safe-area-inset-bottom));background:var(--ink);color:var(--bg);border-radius:99px;padding:6px 6px 6px 16px;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;z-index:21;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.now button{border:0;background:var(--coral);color:#fff;border-radius:99px;min-height:34px;padding:0 14px;font-weight:700}
+.toast{position:fixed;left:50%;top:16px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;z-index:40;max-width:90vw}
+.sheet{position:fixed;inset:0;background:rgba(10,5,15,.55);z-index:30;display:flex;align-items:flex-end;justify-content:center}
+.sheet .in{background:var(--bg);width:100%;max-width:640px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:20px 18px calc(24px + env(safe-area-inset-bottom))}
+.sheet h3{margin:0 0 4px;font-size:26px}
+.sheet .set input,.sheet .set textarea,.sheet .set select{margin-top:2px}
+</style>
+<nav class="tabs" aria-label="Sections"><div class="wrap">
+  <a href="#today" data-tab="today"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5 1.2 3h-2.4zm0 20-1.2-3h2.4zM2 12l3-1.2v2.4zm20 0-3 1.2v-2.4zM4.9 4.9l3 1.3-1.7 1.7zm14.2 14.2-3-1.3 1.7-1.7zm0-14.2-1.3 3-1.7-1.7zM4.9 19.1l1.3-3 1.7 1.7z"/></svg>Today</a>
+  <a href="#library" data-tab="library"><svg viewBox="0 0 24 24"><path d="M4 3h7a3 3 0 0 1 2 1 3 3 0 0 1 2-1h5v17h-6a2 2 0 0 0-1 .5 2 2 0 0 0-1-.5H4zm2 2v13h5l1 .3V6a1 1 0 0 0-1-1zm12 0h-3a1 1 0 0 0-1 1v12.3l1-.3h3z"/></svg>Library</a>
+  <a href="#scenes" data-tab="scenes"><svg viewBox="0 0 24 24"><path d="M3 4h12v9H7l-4 3zm6 11h8l4 3V7h-4v2h2v5h-10z"/></svg>Scenes</a>
+  <a href="#coach" data-tab="coach"><svg viewBox="0 0 24 24"><path d="M12 2a4 4 0 0 1 4 4v5a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4zm-7 9h2a5 5 0 0 0 10 0h2a7 7 0 0 1-6 6.9V21h-2v-3.1A7 7 0 0 1 5 11z"/></svg>Coach</a>
+  <a href="#progress" data-tab="progress"><svg viewBox="0 0 24 24"><path d="M4 20V10h3v10zm6.5 0V4h3v16zM17 20v-7h3v7z"/></svg>Progress</a>
+</div></nav>
+<div id="now" class="now hide"><span>Speaking…</span><button type="button" data-act="stop">Stop</button></div>
+<div id="toast" class="toast hide" role="status"></div>
+<div id="sheet" class="sheet hide"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ICON={play:'<svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg>',slow:'<svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 1 16 0h-2a6 6 0 1 0-6 6v2a8 8 0 0 1-8-8zm7-5h2v5l3 3-1.4 1.4L11 12.8z"/></svg>',star:'<svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg>',mic:'<svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V5a3 3 0 0 1 3-3zm-6 9h2a4 4 0 0 0 8 0h2a6 6 0 0 1-5 5.9V20h3v2H8v-2h3v-3.1A6 6 0 0 1 6 11z"/></svg>',plus:'<svg viewBox="0 0 24 24"><path d="M11 4h2v7h7v2h-7v7h-2v-7H4v-2h7z"/></svg>',next:'<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7-1.4-1.4 5.6-5.6-5.6-5.6z"/></svg>'};
+const REG={F:'Formal',N:'Neutral',C:'Casual'};
+const IV=[0,1,3,7,16,35];
+let INST=null,DATA=null,BY={},CATN={},T=null,D=null,SMP=null,REF=null,sync='device',pushing=false,again=false,saveT=0,lineCb=null,abort=0,speaking=false;
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>ymd(new Date());
+const addDays=(s,n)=>{const[y,m,d]=s.split('-').map(Number);return ymd(new Date(y,m-1,d+n))};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const def=()=>({v:1,t:0,srs:{},cycle:[],day:null,custom:[],fav:{},log:{},prefs:{voice:'',rate:1,daily:5,mine:2}});
+let S=def();
+try{const j=JSON.parse(localStorage.getItem('fasaha')||'null');if(j)S=Object.assign(def(),j,{prefs:Object.assign(def().prefs,j.prefs||{})})}catch(e){}
+function save(){S.t=Date.now();try{localStorage.setItem('fasaha',JSON.stringify(S))}catch(e){}clearTimeout(saveT);saveT=setTimeout(push,1200)}
+async function push(){if(!REF)return;if(pushing){again=true;return}pushing=true;try{await REF.set(JSON.parse(JSON.stringify(S)));sync='cloud'}catch(e){sync='device'}pushing=false;if(again){again=false;push()}}
+const all=()=>DATA?DATA.phrases.concat(S.custom):[];
+function index(){BY={};for(const p of all())BY[p.id]=p}
+function logInc(k){const d=today();S.log[d]=S.log[d]||{};S.log[d][k]=(S.log[d][k]||0)+1}
+function streak(){let n=0,d=today();if(!S.log[d])d=addDays(d,-1);while(S.log[d]){n++;d=addDays(d,-1)}return n}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.remove('hide');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.add('hide'),3200)}
+function keyOf(p){return p.split(/[\/…]/)[0].replace(/^(a|an|the) /i,'').replace(/[.,;:!?'"“”]+$/,'').trim()}
+function hl(text,keys){let s=esc(text);for(const k of keys.slice().sort((a,b)=>b.length-a.length)){const ek=esc(k);if(ek.length<3)continue;const re=new RegExp(ek.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'i');s=s.replace(re,m=>'<mark>'+m+'</mark>')}return s}
+
+/* ---------- audio ---------- */
+function setLive(on){speaking=on;document.body.classList.toggle('live',on);$('#now').classList.toggle('hide',!on)}
+function vopt(x){const o={rate:S.prefs.rate};if(S.prefs.voice)o.voice=S.prefs.voice;return Object.assign(o,x||{})}
+function enVoices(){try{return speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang))}catch(e){return[]}}
+const ROLEK=['buttery','rounded','airy','glassy'],PITCH={buttery:1,rounded:.85,airy:1.2,glassy:1.1};
+function voiceFor(k){const vs=enVoices();if(!vs.length)return{v:null,p:PITCH[k]||1};const mine=vs.find(v=>v.name===S.prefs.voice)||vs.find(v=>/en[-_]GB/i.test(v.lang))||vs[0];if(!k||k==='buttery')return{v:mine,p:1};const others=vs.filter(v=>v!==mine),i=Math.max(0,ROLEK.indexOf(k)-1);return others.length?{v:others[i%others.length],p:i<others.length?1:PITCH[k]}:{v:mine,p:PITCH[k]||1}}
+function synth(text,rate,k){return new Promise(res=>{if(!('speechSynthesis' in window)){toast('Audio is not available on this browser.');return res()}const u=new SpeechSynthesisUtterance(text),{v,p}=voiceFor(k);u.rate=rate||S.prefs.rate;u.pitch=p;u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.onend=u.onerror=()=>{setLive(false);res()};setLive(true);speechSynthesis.speak(u)})}
+function audErr(e){}
+async function say(text,o){stopAll(true);await synth(text,(o&&o.rate)||S.prefs.rate,o&&o.voice)}
+async function sayLines(lines){stopAll(true);const my=abort;for(const l of lines){if(abort!==my)break;lineCb&&lineCb('L'+l.i);await synth(l.text,S.prefs.rate,l.voice)}}
+function stopAll(keep){if(!keep)abort++;try{T&&T.stop()}catch(e){}try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}setLive(false)}
+
+/* ---------- dictation ---------- */
+let micFor=null;
+function makeDict(){const Rc=window.SpeechRecognition||window.webkitSpeechRecognition;if(!Rc)return null;let r=null,cbP,cbF,cbS;
+  return{start(){return new Promise((res,rej)=>{try{r=new Rc();r.lang='en-GB';r.interimResults=true;r.continuous=false;
+    r.onresult=e=>{let im='';for(let i=e.resultIndex;i<e.results.length;i++){const x=e.results[i];if(x.isFinal)cbF&&cbF({text:x[0].transcript.trim()});else im+=x[0].transcript}cbP&&cbP({text:im})};
+    r.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed')rej({code:'not_granted'});else if(e.error!=='no-speech'&&e.error!=='aborted')toast('Could not hear clearly — please try again.')};
+    r.onend=()=>{cbP&&cbP({text:''});cbS&&cbS({state:'idle'})};r.onstart=()=>{cbS&&cbS({state:'listening'});res()};r.start()}catch(e){rej(e)}})},
+   stop(){try{r&&r.stop()}catch(e){}return Promise.resolve()},onPartial(f){cbP=f},onFinal(f){cbF=f},onState(f){cbS=f}}}
+const FULL='https://claude.ai/artifact/LCbTTqGsszNJ29ZNKRmJBL';
+function toClaude(prompt){const url='https://claude.ai/new?q='+encodeURIComponent(prompt);try{navigator.clipboard.writeText(prompt).catch(()=>{})}catch(e){}const w=window.open(url,'_blank');if(!w)location.href=url;toast('Opening Claude. The prompt is also copied — paste it if the box is empty.')}
+function micBtn(id){return D?`<button type="button" class="iconb mic${micFor===id?' on':''}" data-act="mic" data-for="${id}" aria-label="Speak instead of typing">${ICON.mic}</button>`:''}
+function micHint(){return D?'Tap the microphone and speak — your words appear as text.':'Tip: tap the microphone on your phone keyboard to speak your answer.'}
+
+/* ---------- coach (Claude) ---------- */
+const COACH='You are Fasāḥah, a warm but exacting English speaking coach for Sadiq, a Nigerian professional in Abuja (compliance officer and fund manager in Islamic capital markets; a Muslim father of three). Goal: fluent, natural, polished spoken English at an international standard for both formal and informal settings. Use British spelling. Be encouraging and honest: correct real errors in grammar, tense, word choice and collocation, and flag Nigerian-English usages an international listener may misread, without being pedantic. Keep every explanation short and practical.';
+function parseJ(t){t=String(t||'').trim().replace(/^```(?:json)?/i,'').replace(/```$/,'').trim();const a=t.indexOf('{'),b=t.lastIndexOf('}');return JSON.parse(a>=0?t.slice(a,b+1):t)}
+async function ask(input){if(!SMP)throw{code:'none'};let r;try{r=await SMP(input,{modelTier:'default'})}catch(e){throw e}logInc('c');save();return parseJ(r.text)}
+function coachErr(e){const c=e&&e.code;if(c==='not_granted')return'Coach access was declined. The library, scenes and reviews still work fully.';if(c==='rate_limited')return'The coach needs a moment. Try again in a minute.';if(c==='none')return'The coach isn\'t available in this view. Open the app inside Claude to use it.';return'Something went wrong reaching the coach. Please try again.'}
+
+/* ---------- shared phrase pieces ---------- */
+function playB(text,label,cls){return `<button type="button" class="${cls||'iconb'}" data-act="say" data-t="${esc(text)}" aria-label="${esc(label||'Listen')}">${ICON.play}${cls?esc(label):''}</button>`}
+function detail(p){const k=[keyOf(p.p)];return `${p.h?`<p class="heard">You noted: “${esc(p.h)}”</p>`:''}
+  ${(p.e||[]).map(x=>`<div class="ex">${playB(x,'Listen to example')}<p>${hl(x,k)}</p></div>`).join('')}
+  ${p.t?`<div class="note"><b>Coach's note</b>${esc(p.t)}</div>`:''}${p.s?`<div class="src">Source: ${esc(p.s)}</div>`:''}`}
+
+/* ---------- TODAY ---------- */
+let RQ=null,revealed=false,fbHTML='',MINE='';
+function pickDay(){
+  if(S.day&&S.day.date===today())return;
+  const n=S.prefs.daily,mn=Math.min(S.prefs.mine,n);let seen=new Set(S.cycle);
+  let pool=all().filter(p=>!seen.has(p.id)&&!S.srs[p.id]);
+  if(pool.length<n){S.cycle=[];pool=all().filter(p=>!S.srs[p.id]);if(pool.length<n)pool=all()}
+  const a=shuffle(pool.filter(p=>p.mine)),b=shuffle(pool.filter(p=>!p.mine));
+  let ids=a.slice(0,mn).concat(b.slice(0,n-Math.min(mn,a.length))).map(p=>p.id);
+  if(ids.length<n)ids=ids.concat(shuffle(pool.filter(p=>!ids.includes(p.id))).slice(0,n-ids.length).map(p=>p.id));
+  S.day={date:today(),ids:shuffle(ids),idx:0};S.cycle.push(...ids);RQ=null;save();
+}
+function dueList(){const t=today();return Object.keys(S.srs).filter(id=>BY[id]&&S.srs[id].d<=t)}
+function hello(){const h=new Date().getHours();return(h<12?'Good morning':h<17?'Good afternoon':'Good evening')+', Sadiq'}
+function wave(){let s='';for(let i=0;i<46;i++){const h=18+Math.round(70*Math.abs(Math.sin(i*.55)*Math.cos(i*.21)));s+=`<i style="--h:${h}px;--dl:${(i%9)*-.11}s"></i>`}return`<div class="wave" aria-hidden="true">${s}</div>`}
+function renderToday(){
+  const el=$('#v-today');if(!DATA){el.innerHTML='<div class="wrap"><p class="think">Opening your phrasebook…</p></div>';return}
+  pickDay();const d=S.day,ids=d.ids.filter(id=>BY[id]);
+  if(d.idx<ids.length)return learnView(el,BY[ids[d.idx]],ids);
+  if(!RQ)RQ=shuffle(dueList().filter(id=>!(S.srs[id].first===today())));
+  if(RQ.length)return reviewView(el,BY[RQ[0]]);
+  doneView(el,ids);
+}
+function learnView(el,p,ids){
+  const d=S.day,dots=ids.map((x,i)=>`<i class="${i<d.idx?'done':i===d.idx?'on':''}"></i>`).join('');
+  const due=dueList().filter(id=>S.srs[id].first!==today()).length;
+  el.innerHTML=`<section class="stage">${wave()}<div class="wrap" style="position:relative">
+   <p class="hello">${esc(hello())} · phrase ${d.idx+1} of ${ids.length}${due?` · ${due} to review after`:''}</p>
+   <div class="dots">${dots}</div>
+   <div class="chips">${p.mine?'<span class="chip mine">From your notes</span>':''}<span class="chip">${esc(CATN[p.c]||'My notes')}</span><span class="chip">${REG[p.r]||'Neutral'}</span></div>
+   <h1 class="phrase serif">${esc(p.p)}</h1>
+   <p class="mean">${esc(p.m)}</p>
+   <div class="row">${playB(p.p,'Listen','btn pri')}<button type="button" class="btn" data-act="saySlow" data-t="${esc(p.p)}">${ICON.slow}Slowly</button><button type="button" class="btn" data-act="sayAll" data-id="${p.id}">Phrase + examples</button><button type="button" class="btn" data-act="fav" data-id="${p.id}" aria-pressed="${!!S.fav[p.id]}">${ICON.star}${S.fav[p.id]?'Saved':'Save'}</button></div>
+  </div></section>
+  <div class="wrap">
+   <div class="sec"><h2>How it sounds in real conversation</h2>${detail(p)}</div>
+   <div class="sec"><h2>Your turn</h2><p style="margin:0 0 10px">Say a sentence of your own using this expression — about your work, your family or your day. ${micHint()}</p>
+    <div class="field"><textarea id="mine" placeholder="Type or speak your sentence…">${esc(MINE)}</textarea>${micBtn('mine')}</div><div class="partial" id="p-mine"></div>
+    <div class="row"><button type="button" class="btn pri" data-act="checkClaude" data-id="${p.id}">Check with Claude</button><button type="button" class="btn" data-act="sayMine">Hear my sentence</button></div>
+    <div id="fb">${fbHTML}</div></div>
+   <div class="foot"><button type="button" class="btn ghost" data-act="back" ${d.idx?'':'disabled'}>Back</button><span class="row"><button type="button" class="btn" data-act="skip">Skip</button><button type="button" class="btn pri" data-act="learn" data-id="${p.id}">I've got it ${ICON.next}</button></span></div>
+  </div>`;
+}
+function cloze(p){const ex=(p.e||[])[0]||'',k=keyOf(p.p),i=ex.toLowerCase().indexOf(k.toLowerCase());return i>=0&&k.length>2?esc(ex.slice(0,i))+'<b>______</b>'+esc(ex.slice(i+k.length)):''}
+function reviewView(el,p){
+  const box=S.srs[p.id].b;
+  el.innerHTML=`<section class="stage">${wave()}<div class="wrap" style="position:relative"><p class="hello">Review · ${RQ.length} left</p><p class="mean" style="margin:0">Recall the expression, say it aloud, then reveal.</p></div></section>
+  <div class="wrap"><div class="card" style="margin-top:-14px;position:relative">
+   <div class="chips"><span class="chip">${REG[p.r]||'Neutral'}</span><span class="chip">Level ${box} of 5</span></div>
+   <p class="cloze" style="margin:12px 0 4px"><b>Meaning:</b> ${esc(p.m)}</p>${cloze(p)?`<p class="cloze" style="margin:8px 0 0">${cloze(p)}</p>`:''}
+   ${revealed?`<h2 class="big serif">${esc(p.p)}</h2><div class="row">${playB(p.p,'Listen','btn pri')}</div>${detail(p)}
+   <div class="rate"><button type="button" class="btn" data-act="rate" data-g="0">Again</button><button type="button" class="btn" data-act="rate" data-g="1">Hard</button><button type="button" class="btn" data-act="rate" data-g="2">Good</button><button type="button" class="btn pri" data-act="rate" data-g="3">Easy</button></div>`
+   :`<div class="row" style="margin-top:16px"><button type="button" class="btn pri" data-act="reveal">Show the expression</button></div>`}
+  </div></div>`;
+}
+function doneView(el,ids){
+  el.innerHTML=`<section class="stage">${wave()}<div class="wrap" style="position:relative"><p class="hello">${esc(hello())}</p><h1 class="phrase serif">Today's session is complete.</h1><p class="mean">${ids.length} expressions studied · ${streak()} day streak. Tomorrow brings ${S.prefs.daily} new ones, and nothing repeats until you have seen the whole library.</p>
+  <div class="row"><a class="btn pri" href="#coach" style="text-decoration:none">Practise in a role-play</a><button type="button" class="btn" data-act="more">Learn 3 more</button></div></div></section>
+  <div class="wrap"><div class="sec"><h2>Today's expressions</h2>${ids.map(id=>{const p=BY[id];return`<div class="ex">${playB(p.p)}<p><b>${esc(p.p)}</b><br><span style="color:var(--mut)">${esc(p.m)}</span></p></div>`}).join('')}</div></div>`;
+}
+function rate(g){const id=RQ.shift(),s=S.srs[id],t=today();
+  if(g===0){s.b=1;s.d=t;RQ.push(id)}else if(g===1){s.d=addDays(t,Math.max(1,Math.round(IV[s.b]/2)))}else{s.b=Math.min(5,s.b+(g===3?2:1));s.d=addDays(t,IV[s.b])}
+  logInc('r');revealed=false;save();renderToday();scrollTo(0,0)}
+
+/* ---------- LIBRARY ---------- */
+const LF={q:'',cat:'all',reg:'',lim:40,open:{}};
+function libList(){const q=LF.q.toLowerCase();return all().filter(p=>(LF.cat==='all'||(LF.cat==='mine'?p.mine:LF.cat==='fav'?S.fav[p.id]:p.c===LF.cat))&&(!LF.reg||p.r===LF.reg)&&(!q||(p.p+' '+p.m+' '+(p.h||'')+' '+(p.e||[]).join(' ')).toLowerCase().includes(q)))}
+function renderLib(){
+  const el=$('#lib');if(!DATA)return;
+  const cats=[['all','All'],['mine','My notes'],['fav','Saved']].concat(DATA.cats.map(c=>[c.id,c.name]));
+  if(!el.querySelector('#lq'))el.innerHTML=`<div class="tools"><input type="search" id="lq" placeholder="Search expressions, meanings, examples…" aria-label="Search">
+   <div class="scroll" id="lcat"></div><div class="scroll" id="lreg"></div>
+   <div class="row"><button type="button" class="btn pri" data-act="add">${ICON.plus}Add a phrase I heard</button></div></div><div id="llist"></div>`;
+  $('#lcat').innerHTML=cats.map(([k,n])=>`<button type="button" class="fchip" data-act="lcat" data-k="${k}" aria-pressed="${LF.cat===k}">${esc(n)}</button>`).join('');
+  $('#lreg').innerHTML=[['','Any register'],['F','Formal'],['N','Neutral'],['C','Casual']].map(([k,n])=>`<button type="button" class="fchip" data-act="lreg" data-k="${k}" aria-pressed="${LF.reg===k}">${n}</button>`).join('');
+  const L=libList();
+  $('#llist').innerHTML=`<p class="count">${L.length} expression${L.length===1?'':'s'}${LF.cat==='mine'?' from your notes':''}</p>`+(L.length?'':'<p>No expressions match. Try another word or filter.</p>')+
+   L.slice(0,LF.lim).map(p=>{const s=S.srs[p.id];return`<article class="li${LF.open[p.id]?' open':''}"><button type="button" data-act="ltog" data-id="${p.id}" aria-expanded="${!!LF.open[p.id]}"><div class="pp serif">${esc(p.p)}<span class="reg">${REG[p.r]||'Neutral'}</span>${p.mine?'<span class="dot" title="From your notes"></span>':''}</div><div class="mm">${esc(p.m)}${s?` · level ${s.b}/5`:''}</div></button>
+   <div class="body">${LF.open[p.id]?`<div class="row" style="margin-bottom:6px">${playB(p.p,'Listen','btn sm pri')}<button type="button" class="btn sm" data-act="fav" data-id="${p.id}">${ICON.star}${S.fav[p.id]?'Saved':'Save'}</button>${p.id[0]==='u'?`<button type="button" class="btn sm" data-act="del" data-id="${p.id}">Remove</button>`:''}</div>${detail(p)}`:''}</div></article>`}).join('')+
+   (L.length>LF.lim?`<div class="foot"><button type="button" class="btn" data-act="lmore">Show more (${L.length-LF.lim})</button></div>`:'');
+}
+function addSheet(pre){
+  const c=DATA.cats.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join('');
+  sheet(`<h3 class="serif">Add a phrase you heard</h3><p style="color:var(--mut);margin:0 0 8px">Write it exactly as you heard it. The coach will correct it, explain it and give examples.</p>
+   <div class="set"><label for="ah">What you heard</label><div class="field"><textarea id="ah" placeholder="e.g. we need to keep our powder dry">${esc(pre||'')}</textarea>${micBtn('ah')}</div><div class="partial" id="p-ah"></div></div>
+   <div class="set"><label for="ax">Where you heard it (optional)</label><input type="text" id="ax" placeholder="A podcast on leadership, a board meeting…"></div>
+   <div class="row"><button type="button" class="btn pri" data-act="manualNew">Continue</button><button type="button" class="btn" data-act="askNew">Ask Claude to correct it</button><button type="button" class="btn ghost" data-act="closeSheet">Cancel</button></div>
+   <div id="aprev"></div><select id="acat" class="hide">${c}</select>`);
+}
+function previewForm(o){$('#aprev').innerHTML=`<div class="sec"><h2>Check and save</h2>
+  <div class="set"><label for="fp">Expression</label><input type="text" id="fp" value="${esc(o.p)}"></div>
+  <div class="set"><label for="fm">Meaning</label><input type="text" id="fm" value="${esc(o.m)}"></div>
+  <div class="set"><label for="fe1">Example (formal)</label><input type="text" id="fe1" value="${esc((o.e||[])[0]||'')}"></div>
+  <div class="set"><label for="fe2">Example (everyday)</label><input type="text" id="fe2" value="${esc((o.e||[])[1]||'')}"></div>
+  <div class="set"><label for="ft">Coach's note</label><input type="text" id="ft" value="${esc(o.t||'')}"></div>
+  <div class="set"><label for="fr">Register</label><select id="fr">${Object.entries(REG).map(([k,v])=>`<option value="${k}"${o.r===k?' selected':''}>${v}</option>`).join('')}</select></div>
+  <div class="set"><label for="fc">Category</label><select id="fc">${DATA.cats.map(c=>`<option value="${c.id}"${o.c===c.id?' selected':''}>${esc(c.name)}</option>`).join('')}</select></div>
+  <div class="row"><button type="button" class="btn pri" data-act="saveNew" data-h="${esc(o.h||'')}">Save to my notes</button></div></div>`}
+
+/* ---------- SCENES ---------- */
+let SC=null,cur=null,rehearsing=false,waitRes=null;
+function renderScenes(){
+  const el=$('#scn');if(!DATA)return;
+  if(!SC){el.innerHTML=`<div class="sec"><h2>Listen, then rehearse your part</h2><p style="margin:0">Real conversations voiced by different speakers. Target expressions are highlighted. In rehearsal mode the app plays the other person and pauses for you to speak your lines.</p></div><div class="sgrid">${DATA.scenes.map(s=>`<button type="button" class="scard" data-act="scene" data-id="${s.id}"><span class="chips"><span class="chip">${REG[s.reg]}</span></span><h3 class="serif">${esc(s.title)}</h3><p>${esc(s.setting)}</p><p>${s.lines.length} lines · ${s.focus.length} expressions</p></button>`).join('')}</div>`;return}
+  const s=SC;
+  el.innerHTML=`<div class="sec"><button type="button" class="btn sm ghost" data-act="sceneBack">← All scenes</button><h1 class="big serif">${esc(s.title)}</h1><p style="margin:0 0 12px">${esc(s.setting)} You play <b>${esc(s.roles[s.you].name)}</b>.</p>
+   <div class="row"><button type="button" class="btn pri" data-act="playScene">${ICON.play}Play conversation</button><button type="button" class="btn" data-act="rehearse">Rehearse my part</button><button type="button" class="btn" data-act="rehearse" data-blind="1">Rehearse from memory</button></div></div>
+   <div id="lines">${s.lines.map(([r,t],i)=>`<div class="line${r===s.you?' me':''}${cur===i?' cur':''}${rehearsing&&rehearsing.blind&&r===s.you&&!(rehearsing.shown||{})[i]?' blur':''}" id="L${i}"><button type="button" class="iconb" data-act="sayLine" data-i="${i}" aria-label="Play line">${ICON.play}</button><div><div class="who">${esc(s.roles[r].name)}</div><p>${hl(t,s.focus)}</p></div></div>`).join('')}</div>
+   <div id="turn"></div>
+   <div class="sec"><h2>Expressions in this scene</h2><div class="chips">${s.focus.map(f=>`<span class="chip">${esc(f)}</span>`).join('')}</div></div>
+   <div class="foot"><button type="button" class="btn" data-act="sceneCoach">Role-play this live with Claude</button></div>`;
+}
+function markLine(i){cur=i;document.querySelectorAll('#lines .line').forEach((n,k)=>n.classList.toggle('cur',k===i));const n=document.getElementById('L'+i);n&&n.scrollIntoView({block:'nearest',behavior:'smooth'})}
+async function rehearse(blind){
+  const s=SC,my=++abort;rehearsing={blind,shown:{}};renderScenes();
+  for(let i=0;i<s.lines.length;i++){if(abort!==my)break;const[r,t]=s.lines[i];markLine(i);
+    if(r===s.you){$('#turn').innerHTML=`<div class="turn"><span style="flex:1;min-width:160px"><b>Your line.</b> Say it aloud${blind?' from memory':''}, then continue.</span><button type="button" class="btn sm" data-act="hearMine" data-i="${i}">${blind?'Reveal and hear':'Hear it'}</button><button type="button" class="btn sm pri" data-act="nextLine">Next ${ICON.next}</button></div>`;
+      await new Promise(res=>waitRes=res);waitRes=null;if(blind){rehearsing.shown[i]=1;const n=document.getElementById('L'+i);n&&n.classList.remove('blur')}$('#turn').innerHTML=''}
+    else{await say(t,{voice:s.roles[r].voice,language:'en'});if(abort!==my)break}}
+  if(abort===my){$('#turn').innerHTML=`<div class="turn"><span style="flex:1"><b>Well done.</b> Run it again from memory until it flows.</span></div>`}
+  rehearsing=false;
+}
+
+/* ---------- COACH ---------- */
+const CH={mode:'role',sit:'',reg:'F',msgs:[],log:[],busy:false,err:'',auto:true,pol:null,disc:null,theme:'Boardroom'};
+const SITS=['Presenting to the Board','A call from the regulator','Pitching to an investor','Disagreeing with the CEO','Networking at a conference','Handling an upset investor','Asking for a deadline extension','Small talk at a wedding','Catching up with an old friend','Free conversation about my day'];
+const THEMES={'Boardroom':'board','Leadership':'board','Negotiation':'diplo','Difficult conversations':'diplo','Storytelling':'present','Persuasion':'present','Small talk':'social','Encouragement':'social','Faith and reflection':'wisdom','Vivid idioms':'idiom','Smooth transitions':'link'};
+function renderCoach(){
+  const el=$('#cch');
+  const seg=`<div class="seg" role="group" aria-label="Coach mode">${[['role','Role-play'],['pol','Polish'],['disc','Discover']].map(([k,n])=>`<button type="button" data-act="cmode" data-k="${k}" aria-pressed="${CH.mode===k}">${n}</button>`).join('')}</div>`;
+  let body='';
+  if(CH.mode==='role')body=`<div class="sec"><h2>Choose a situation</h2><div class="chips">${SITS.map(s=>`<button type="button" class="fchip" data-act="sit" data-k="${esc(s)}" aria-pressed="${CH.sit===s}">${esc(s)}</button>`).join('')}</div>
+      <div class="set"><label for="csit">Or describe your own</label><input type="text" id="csit" value="${esc(SITS.includes(CH.sit)?'':CH.sit)}" placeholder="e.g. Explaining a delayed distribution to my principal"></div>
+      <div class="set"><label for="creg">Tone</label><select id="creg"><option value="F"${CH.reg==='F'?' selected':''}>Formal and professional</option><option value="C"${CH.reg==='C'?' selected':''}>Relaxed and casual</option></select></div>
+      <div class="row"><button type="button" class="btn pri" data-act="roleClaude">Start role-play in Claude</button></div>
+      <div class="note"><b>Make it spoken</b>When Claude opens, send the prompt, then tap the voice-mode button so you speak and Claude answers aloud. After each of your lines, Claude shows a smoother version. Say “finish” for a review.</div></div>`;
+  else if(CH.mode==='pol')body=`<div class="sec"><h2>Say it any way it comes out</h2><p style="margin:0 0 10px">Claude returns a formal, a neutral and a casual version, with what changed and one upgrade expression. ${micHint()}</p>
+     <div class="field"><textarea id="pin" placeholder="e.g. I want to tell my boss that the report will be late because the data is not complete">${esc(CH.pin||'')}</textarea>${micBtn('pin')}</div><div class="partial" id="p-pin"></div>
+     <div class="row"><button type="button" class="btn pri" data-act="polClaude">Polish it in Claude</button></div></div>`;
+  else body=`<div class="sec"><h2>Fresh expressions you may not have heard</h2><div class="chips">${Object.keys(THEMES).map(t=>`<button type="button" class="fchip" data-act="theme" data-k="${esc(t)}" aria-pressed="${CH.theme===t}">${esc(t)}</button>`).join('')}</div>
+     <div class="row" style="margin-top:12px"><button type="button" class="btn pri" data-act="discClaude">Find 5 new expressions in Claude</button></div>
+     <p class="src">Found one you like? Add it here with “Add a phrase I heard” in the Library.</p></div>`;
+  el.innerHTML=seg+body+`<p class="sync">Want the coach built into the app, with instant feedback? <a href="${FULL}" target="_blank" rel="noopener">Open Fasāḥah inside Claude</a>.</p>`;
+}
+async function coachCall(fn){CH.busy=true;CH.err='';renderCoach();try{await fn()}catch(e){CH.err=coachErr(e)}CH.busy=false;renderCoach()}
+function roleIntro(){return`${COACH}\n\nROLE-PLAY. Situation: ${CH.sit}. Tone: ${CH.reg==='F'?'formal, professional':'relaxed, casual'}. You play the other person in this situation (give yourself a fitting role and Nigerian or international name). Sadiq plays himself. Speak naturally in 1–3 sentences per turn, use rich but natural expressions, and move the conversation forward with questions. Always answer ONLY with JSON.`}
+const TURN='Reply ONLY with JSON: {"reply":"your next line in character (1-3 sentences)","feedback":{"better":"a more natural, polished version of Sadiq\'s last line, or empty string if it was already excellent","note":"one short coaching note on grammar, word choice or tone","phrase":"optional advanced expression he could have used, else empty"}}';
+function speakCoach(t){if(CH.auto)say(t)}
+
+/* ---------- PROGRESS ---------- */
+function renderProg(){
+  const el=$('#prg');if(!DATA)return;const A=all(),ids=Object.keys(S.srs).filter(id=>BY[id]);
+  const mast=ids.filter(id=>S.srs[id].b>=4).length,due=dueList().length,mine=A.filter(p=>p.mine),mineSeen=mine.filter(p=>S.srs[p.id]).length;
+  let heat='';for(let i=27;i>=0;i--){const d=addDays(today(),-i),l=S.log[d],n=l?(l.n||0)+(l.r||0)+(l.c||0):0;heat+=`<i class="${n>8?'b':n?'a':''}" title="${d}: ${n} activities"></i>`}
+  el.innerHTML=`<div class="stats"><div class="stat"><b>${streak()}</b><span>day streak</span></div><div class="stat"><b>${ids.length}</b><span>expressions learned</span></div><div class="stat"><b>${mast}</b><span>mastered (level 4+)</span></div><div class="stat"><b>${due}</b><span>due for review today</span></div></div>
+  <div class="sec"><h2>Last four weeks</h2><div class="heat">${heat}</div></div>
+  <div class="sec"><h2>Coverage</h2>
+   <div class="brow"><div><div style="font-size:14px;margin-bottom:4px">Your own notes</div><div class="bar"><i style="width:${mine.length?mineSeen/mine.length*100:0}%"></i></div></div><span>${mineSeen} / ${mine.length}</span></div>
+   ${DATA.cats.map(c=>{const t=A.filter(p=>p.c===c.id),k=t.filter(p=>S.srs[p.id]).length;return`<div class="brow"><div><div style="font-size:14px;margin-bottom:4px">${esc(c.name)}</div><div class="bar"><i style="width:${t.length?k/t.length*100:0}%"></i></div></div><span>${k} / ${t.length}</span></div>`}).join('')}</div>
+  <div class="sec"><h2>Settings</h2>
+   <div class="set"><label for="sv">Your coach's voice</label><select id="sv" data-pref="voice"><option value="">Best British voice available</option>${enVoices().map(v=>`<option value="${esc(v.name)}"${S.prefs.voice===v.name?' selected':''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}</select><span class="src" style="margin:0">Scenes use other English voices on your phone for the other speakers. More voices: phone Settings → Text-to-speech.</span></div>
+   <div class="set"><label for="sr">Speaking pace: <span id="srv">${S.prefs.rate.toFixed(2)}×</span></label><input type="range" id="sr" data-pref="rate" min="0.7" max="1.3" step="0.05" value="${S.prefs.rate}"></div>
+   <div class="set"><label for="sd">New expressions per day</label><select id="sd" data-pref="daily">${[3,5,8,10].map(n=>`<option${S.prefs.daily===n?' selected':''}>${n}</option>`).join('')}</select></div>
+   <div class="set"><label for="sm">Of which from your own notes</label><select id="sm" data-pref="mine">${[1,2,3,5].map(n=>`<option${S.prefs.mine===n?' selected':''}>${n}</option>`).join('')}</select></div>
+   <div class="row"><button type="button" class="btn sm" data-act="testVoice">Test voice</button></div>
+   ${INST?'<div class="row" style="margin-top:14px"><button type="button" class="btn pri" data-act="install">Install on this phone</button></div>':''}</div>
+  <div class="sec"><h2>Backup</h2><p style="margin:0 0 10px">Progress is saved on this phone. Download a backup now and then, or to move to a new phone or laptop.</p>
+   <div class="row"><button type="button" class="btn" data-act="backup">Download backup</button><button type="button" class="btn" data-act="restore">Restore from backup</button><input type="file" id="rfile" accept="application/json,.json" class="hide"></div></div>
+  <p class="sync">Version 1 · ${all().length} expressions · ${S.custom.length} added by you</p>`;
+}
+
+/* ---------- sheet / routing ---------- */
+function sheet(html){const s=$('#sheet');s.innerHTML=`<div class="in" role="dialog" aria-modal="true">${html}</div>`;s.classList.remove('hide')}
+function closeSheet(){$('#sheet').classList.add('hide');$('#sheet').innerHTML=''}
+const VIEWS={today:renderToday,library:renderLib,scenes:renderScenes,coach:renderCoach,progress:renderProg};
+function route(){let v=(location.hash||'#today').slice(1);if(!VIEWS[v])v='today';for(const k in VIEWS)$('#v-'+k).classList.toggle('hide',k!==v);document.querySelectorAll('.tabs a').forEach(a=>{if(a.dataset.tab===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});VIEWS[v]();$('#streakN').textContent=streak()}
+function rerender(){route()}
+addEventListener('hashchange',()=>{stopAll();if(waitRes)waitRes();route();scrollTo(0,0)});
+
+/* ---------- events ---------- */
+document.addEventListener('click',async ev=>{
+  const b=ev.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,id=b.dataset.id;
+  if(a==='mic'){const f=b.dataset.for;if(!D)return;if(micFor===f){D.stop().catch(()=>{});return}micFor=f;document.querySelectorAll('.mic').forEach(m=>m.classList.toggle('on',m.dataset.for===f));D.start().catch(e=>{micFor=null;document.querySelectorAll('.mic').forEach(m=>m.classList.remove('on'));if(e&&e.code==='not_granted'){D=null;toast('Microphone declined — you can still type.')}});return}
+  if(a==='say')return say(b.dataset.t);
+  if(a==='saySlow')return say(b.dataset.t,{rate:Math.max(.7,S.prefs.rate-.25)});
+  if(a==='sayAll'){const p=BY[id];if(T){stopAll(true);try{await T.speak([p.p,...(p.e||[])].map(text=>vopt({text,language:'en'})))}catch(e){audErr(e)}}else{for(const t of [p.p,...(p.e||[])])await synth(t)}return}
+  if(a==='sayMine'){const t=($('#mine')||{}).value;if(t&&t.trim())say(t);else toast('Write or speak a sentence first.');return}
+  if(a==='stop'){stopAll();if(waitRes)waitRes();return}
+  if(a==='fav'){S.fav[id]?delete S.fav[id]:S.fav[id]=1;save();rerender();return}
+  if(a==='learn'){if(!S.srs[id])S.srs[id]={b:1,d:addDays(today(),1),first:today()};logInc('n');S.day.idx++;fbHTML='';MINE='';save();stopAll();renderToday();scrollTo(0,0);return}
+  if(a==='skip'){S.day.idx++;fbHTML='';MINE='';save();stopAll();renderToday();scrollTo(0,0);return}
+  if(a==='back'){S.day.idx=Math.max(0,S.day.idx-1);fbHTML='';MINE='';save();renderToday();return}
+  if(a==='reveal'){revealed=true;renderToday();return}
+  if(a==='rate')return rate(+b.dataset.g);
+  if(a==='more'){const have=new Set(S.cycle);const pool=shuffle(all().filter(p=>!have.has(p.id)&&!S.srs[p.id])).slice(0,3);if(!pool.length){toast('You have seen every expression in this cycle.');return}S.day.ids.push(...pool.map(p=>p.id));S.cycle.push(...pool.map(p=>p.id));save();renderToday();scrollTo(0,0);return}
+  if(a==='check'){const p=BY[id],t=$('#mine').value.trim();if(!t)return toast('Write or speak your sentence first.');
+    $('#fb').innerHTML='<p class="think">Coach is listening…</p>';
+    try{const r=await ask(`${COACH}\n\nTarget expression: "${p.p}" (meaning: ${p.m}). Sadiq tried to use it in this sentence:\n"""${t}"""\nAssess whether he used the expression correctly and naturally, and whether the sentence is grammatical. Reply ONLY with JSON: {"verdict":"Excellent"|"Good"|"Nearly there"|"Needs work","corrected":"the best version of his sentence (same meaning, his voice)","why":"1-2 short sentences on what changed and why","another":"one more model sentence using the expression in a different setting"}`);
+      fbHTML=`<div class="fb"><p class="v${/Excellent|Good/.test(r.verdict)?' good':''}">${esc(r.verdict)}</p>${r.corrected&&r.corrected.trim()!==t?`<p><b>Polished:</b> ${esc(r.corrected)}</p>`:''}<p>${esc(r.why)}</p>${r.another?`<p><b>Another way:</b> ${esc(r.another)}</p>`:''}<div class="row">${r.corrected?playB(r.corrected,'Hear the polished version','btn sm'):''}</div></div>`}
+    catch(e){fbHTML=`<div class="fb"><p>${esc(coachErr(e))}</p></div>`}
+    $('#fb').innerHTML=fbHTML;return}
+  if(a==='lcat'){LF.cat=b.dataset.k;LF.lim=40;renderLib();return}
+  if(a==='lreg'){LF.reg=b.dataset.k;LF.lim=40;renderLib();return}
+  if(a==='ltog'){LF.open[id]=!LF.open[id];renderLib();return}
+  if(a==='lmore'){LF.lim+=40;renderLib();return}
+  if(a==='del'){S.custom=S.custom.filter(p=>p.id!==id);delete S.srs[id];index();save();renderLib();toast('Removed.');return}
+  if(a==='add')return addSheet();
+  if(a==='closeSheet'){stopAll();if(D&&micFor)D.stop().catch(()=>{});return closeSheet()}
+  if(a==='polishNew'){const h=$('#ah').value.trim(),x=$('#ax').value.trim();if(!h)return toast('Write what you heard first.');$('#aprev').innerHTML='<p class="think">Coach is polishing…</p>';
+    try{const r=await ask(`${COACH}\n\nSadiq heard this English expression and noted it (possibly misheard or misspelled):\n"""${h}"""${x?`\nContext where he heard it: ${x}`:''}\nIdentify the correct standard form. Reply ONLY with JSON: {"p":"the correct expression","m":"plain meaning in under 16 words","r":"F"|"N"|"C" (register),"c":one of ${JSON.stringify(DATA.cats.map(c=>c.id))},"e":["a formal/work example sentence","an everyday example sentence"],"t":"short coach's note: any correction of what he wrote, usage warnings, or the origin/author if it is a quotation; empty if none"}`);
+      r.h=r.p&&r.p.toLowerCase()!==h.toLowerCase()?h:'';previewForm(r)}catch(e){previewForm({p:h,m:'',e:[],r:'N',c:'idiom'});$('#aprev').insertAdjacentHTML('afterbegin',`<div class="fb"><p>${esc(coachErr(e))}</p></div>`)}return}
+  if(a==='saveNew'){const p={id:'u'+Date.now().toString(36),mine:1,p:$('#fp').value.trim(),m:$('#fm').value.trim(),r:$('#fr').value,c:$('#fc').value,e:[$('#fe1').value.trim(),$('#fe2').value.trim()].filter(Boolean),t:$('#ft').value.trim()};if(b.dataset.h)p.h=b.dataset.h;if(!p.p)return toast('The expression is empty.');
+    S.custom.push(p);index();save();closeSheet();toast('Saved to your notes. It will appear in your daily sessions.');LF.cat='mine';rerender();return}
+  if(a==='scene'){SC=DATA.scenes.find(s=>s.id===id);cur=null;renderScenes();scrollTo(0,0);return}
+  if(a==='sceneBack'){stopAll();if(waitRes)waitRes();SC=null;rehearsing=false;renderScenes();return}
+  if(a==='playScene'){const s=SC;rehearsing=false;renderScenes();lineCb=lid=>markLine(+lid.slice(1));await sayLines(s.lines.map(([r,t],i)=>({text:t,voice:s.roles[r].voice,i})));return}
+  if(a==='sayLine'){const s=SC,[r,t]=s.lines[+b.dataset.i];markLine(+b.dataset.i);return say(t,{voice:s.roles[r].voice,language:'en'})}
+  if(a==='rehearse')return rehearse(!!b.dataset.blind);
+  if(a==='hearMine'){const i=+b.dataset.i;if(rehearsing&&rehearsing.blind){rehearsing.shown[i]=1;document.getElementById('L'+i).classList.remove('blur')}return say(SC.lines[i][1],{voice:SC.roles[SC.you].voice,language:'en'})}
+  if(a==='nextLine'){stopAll(true);if(waitRes)waitRes();return}
+  if(a==='sceneCoach'){CH.mode='role';CH.sit=SC.title+' — '+SC.setting;CH.reg=SC.reg==='C'?'C':'F';location.hash='#coach';return}
+  if(a==='cmode'){CH.mode=b.dataset.k;CH.err='';renderCoach();return}
+  if(a==='sit'){CH.sit=b.dataset.k;renderCoach();return}
+  if(a==='startRole'){const c=$('#csit').value.trim();if(c)CH.sit=c;CH.reg=$('#creg').value;if(!CH.sit)return toast('Choose or describe a situation.');
+    return coachCall(async()=>{CH.msgs=[{role:'user',content:roleIntro()+'\nOpen the conversation with your first line, in character. Reply ONLY with JSON: {"reply":"your opening line (1-3 sentences)"}'}];const r=await ask(CH.msgs);CH.msgs.push({role:'assistant',content:JSON.stringify({reply:r.reply})});CH.log.push({who:'coach',text:r.reply});speakCoach(r.reply)})}
+  if(a==='sendRole'){const t=$('#cin').value.trim();if(!t)return toast('Say or type your reply first.');CH.log.push({who:'me',text:t});const me=CH.log[CH.log.length-1];
+    return coachCall(async()=>{CH.msgs.push({role:'user',content:'Sadiq says: '+JSON.stringify(t)+'\n'+TURN});const r=await ask(CH.msgs);CH.msgs.push({role:'assistant',content:JSON.stringify(r)});me.fb=r.feedback||null;CH.log.push({who:'coach',text:r.reply});speakCoach(r.reply)})}
+  if(a==='wrapRole')return coachCall(async()=>{const r=await ask(CH.msgs.concat([{role:'user',content:'End the role-play now and step out of character as his coach. Review all of Sadiq\'s lines. Reply ONLY with JSON: {"summary":"2 sentences on how he did","strengths":["up to 3 short strengths"],"fixes":[{"said":"a phrase he used","better":"the polished version"}],"phrases":[{"p":"advanced expression for this situation","m":"meaning"}]} with at most 4 fixes and 3 phrases.'}]));CH.sum=r;stopAll()});
+  if(a==='resetRole'){stopAll();CH.log=[];CH.msgs=[];CH.sum=null;CH.err='';renderCoach();return}
+  if(a==='polish'){const t=$('#pin').value.trim();if(!t)return toast('Say or type what you want to express.');CH.pin=t;
+    return coachCall(async()=>{CH.pol=await ask(`${COACH}\n\nSadiq wants to express this:\n"""${t}"""\nRewrite it three ways that a fluent, articulate speaker would actually say aloud. Reply ONLY with JSON: {"formal":"boardroom / regulator version","neutral":"everyday professional version","casual":"relaxed spoken version with friends or family","notes":["2-4 short notes on grammar, word choice or tone that changed"],"phrase":{"p":"one advanced idiom or expression that fits this message","m":"its meaning","e":"a sentence using it for his situation"}}`)})}
+  if(a==='keepPol'){const P=CH.pol.phrase;S.custom.push({id:'u'+Date.now().toString(36),mine:1,p:P.p,m:P.m,r:'N',c:'idiom',e:[P.e].filter(Boolean)});index();save();toast('Added to your notes.');return}
+  if(a==='theme'){CH.theme=b.dataset.k;renderCoach();return}
+  if(a==='discover'){const have=all().map(p=>p.p);
+    return coachCall(async()=>{const r=await ask(`${COACH}\n\nTheme: ${CH.theme}. Offer 5 English expressions (idioms, phrases, rhetorical moves or well-attributed quotations) that are genuinely used by articulate native speakers, sound impressive but natural, and that Sadiq probably has not heard. Avoid clichés and anything in this list he already has: ${JSON.stringify(have)}. Reply ONLY with JSON: {"items":[{"p":"expression","m":"meaning under 16 words","r":"F"|"N"|"C","e":["work or formal example","everyday example"],"t":"short note: nuance, pitfall or origin"}]}`);CH.disc=(r.items||[]).slice(0,5)})}
+  if(a==='keepDisc'){const p=CH.disc[+b.dataset.i];S.custom.push({id:'u'+Date.now().toString(36)+b.dataset.i,mine:1,p:p.p,m:p.m,r:p.r||'N',c:THEMES[CH.theme]||'idiom',e:p.e||[],t:p.t||''});p.kept=1;index();save();renderCoach();return}
+  if(a==='checkClaude'){const p=BY[id],t=($('#mine')||{}).value||'';if(!t.trim())return toast('Write or speak your sentence first.');return toClaude(`${COACH}\n\nTarget expression: "${p.p}" (meaning: ${p.m}). I tried to use it in this sentence:\n"${t.trim()}"\nTell me whether I used it correctly and naturally, give the best version of my sentence, explain briefly what changed, and give one more model sentence using it in a different setting.`)}
+  if(a==='roleClaude'){const c=$('#csit').value.trim();if(c)CH.sit=c;CH.reg=$('#creg').value;if(!CH.sit)return toast('Choose or describe a situation.');logInc('c');save();
+    return toClaude(`${COACH}\n\nLet's do a spoken English role-play. Situation: ${CH.sit}. Tone: ${CH.reg==='F'?'formal and professional':'relaxed and casual'}. You play the other person (give yourself a fitting name and role); I play myself. Keep each of your turns to 1–3 natural sentences and move things forward with questions. After each of my lines, first add one short line in brackets: "Smoother: …" with a more polished version of what I said (or "Excellent" if it needed nothing) and one quick tip; then continue in character. When I say "finish", step out of character and review my strengths, my top fixes and three expressions that suit this situation. Start now with your opening line.`)}
+  if(a==='polClaude'){const t=$('#pin').value.trim();if(!t)return toast('Say or type what you want to express.');CH.pin=t;logInc('c');save();
+    return toClaude(`${COACH}\n\nHere is something I want to say:\n"${t}"\nGive me three versions a fluent, articulate speaker would actually say aloud: formal (boardroom or regulator), neutral (everyday professional) and casual (friends or family). Then give 2–4 short notes on what changed in grammar, word choice or tone, and one advanced expression that fits this message, with its meaning and an example.`)}
+  if(a==='discClaude'){const cat=THEMES[CH.theme],have=all().filter(p=>p.c===cat).map(p=>p.p);logInc('c');save();
+    return toClaude(`${COACH}\n\nTheme: ${CH.theme}. Give me 5 English expressions (idioms, phrases, rhetorical moves or well-attributed quotations) that articulate native speakers genuinely use, that sound impressive but natural, and that I probably have not heard. Avoid clichés and these, which I already know: ${have.join('; ')}. For each, give the expression, its meaning, whether it is formal, neutral or casual, a work example, an everyday example and a short note on nuance or origin.`)}
+  if(a==='manualNew'){const h=$('#ah').value.trim();if(!h)return toast('Write what you heard first.');previewForm({p:h,m:'',e:[],r:'N',c:'idiom'});return}
+  if(a==='askNew'){const h=$('#ah').value.trim(),x=$('#ax').value.trim();if(!h)return toast('Write what you heard first.');previewForm({p:h,m:'',e:[],r:'N',c:'idiom'});
+    return toClaude(`${COACH}\n\nI heard this English expression and noted it (I may have misheard or misspelled it):\n"${h}"${x?`\nWhere I heard it: ${x}`:''}\nGive me: the correct standard form; its meaning in under 16 words; whether it is formal, neutral or casual; one work example and one everyday example; and a short note on any correction, usage warning or origin.`)}
+  if(a==='backup'){const blob=new Blob([JSON.stringify(S)],{type:'application/json'}),u=URL.createObjectURL(blob),l=document.createElement('a');l.href=u;l.download='fasahah-backup-'+today()+'.json';document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);return}
+  if(a==='restore'){$('#rfile').click();return}
+  if(a==='install'){if(!INST)return;INST.prompt();INST.userChoice.finally(()=>{INST=null;renderProg()});return}
+  if(a==='testVoice')return say('Good evening, Sadiq. Let us begin with the end in mind.');
+});
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.act==='auto'){CH.auto=t.checked;return}const k=t.dataset.pref;if(!k)return;S.prefs[k]=k==='voice'?t.value:+t.value;if(k==='daily'||k==='mine'){}save();if(k!=='rate')renderProg()});
+document.addEventListener('input',e=>{const t=e.target;if(t.id==='lq'){LF.q=t.value;LF.lim=40;renderLib()}if(t.id==='sr'){S.prefs.rate=+t.value;$('#srv').textContent=(+t.value).toFixed(2)+'×';if(T)try{T.setRate(+t.value)}catch(x){}}if(t.id==='pin')CH.pin=t.value;if(t.id==='mine')MINE=t.value});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#sheet').classList.contains('hide'))closeSheet()});
+$('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});
+
+/* ---------- start ---------- */
+route();
+fetch('data.json').then(r=>r.json()).then(j=>{DATA=j;for(const c of j.cats)CATN[c.id]=c.name;index();rerender()}).catch(()=>{$('#v-today').innerHTML='<div class="wrap"><p>Could not load the phrase library. Please reload the page.</p></div>'});
+D=makeDict();
+if(D){D.onPartial(({text})=>{const p=document.getElementById('p-'+micFor);if(p)p.textContent=text});
+  D.onFinal(({text})=>{const f=document.getElementById(micFor);if(f){f.value=(f.value.trim()?f.value.trim()+' ':'')+text;if(micFor==='pin')CH.pin=f.value;if(micFor==='mine')MINE=f.value}});
+  D.onState(({state})=>{if(state!=='listening'){document.querySelectorAll('.mic').forEach(m=>m.classList.remove('on'));micFor=null}})}
+try{speechSynthesis.onvoiceschanged=()=>{if(location.hash==='#progress')renderProg()}}catch(e){}
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();INST=e;if(location.hash==='#progress')renderProg()});
+document.addEventListener('change',e=>{if(e.target.id!=='rfile')return;const f=e.target.files[0];if(!f)return;f.text().then(t=>{const j=JSON.parse(t);if(!j||typeof j!=='object'||!j.srs||!j.prefs)throw 0;S=Object.assign(def(),j,{prefs:Object.assign(def().prefs,j.prefs)});index();RQ=null;save();toast('Progress restored.');rerender()}).catch(()=>toast('That file is not a Fasāḥah backup.'))});
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+rerender();
+}
+</script>
+</body>
+</html>
