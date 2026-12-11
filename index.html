@@ -196,8 +196,26 @@ input[type=range]{width:100%;accent-color:var(--coral)}
 <main id="v-progress" class="view hide"><div class="wrap" id="prg"></div></main>
 
 <style>
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0}
+.pcard h4{margin:0 0 4px;font-size:17px}.pcard p{margin:4px 0}
+.ok h4::before{content:"✓ ";color:var(--ok)}
+.ba{display:grid;gap:8px;margin-top:10px}.ba div{border-radius:12px;padding:10px 12px;font-size:14.5px}
+.ba .bf{background:color-mix(in srgb,var(--mut) 12%,transparent)}.ba .af{background:color-mix(in srgb,var(--coral) 14%,transparent)}
+.ba small{display:block;font-weight:800;font-size:12px;color:var(--mut);margin-bottom:2px}
+.brief{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.brief .L{width:52px;height:52px;border-radius:14px;background:var(--coral);color:#fff;display:grid;place-items:center;font:400 30px/1 "DM Serif Display",serif}
+.brief p{margin:2px 0}.brief em{color:var(--mut);font-size:14px}
+details.pr{border-top:1px solid var(--line);padding:10px 0}details.pr summary{cursor:pointer;font-weight:700;min-height:28px}
+details.pr p{margin:6px 0}
+pre.tpl{white-space:pre-wrap;font:14px/1.5 Manrope,sans-serif;background:var(--lil);border-radius:12px;padding:12px;margin:8px 0;overflow-wrap:anywhere}
+.score{display:grid;gap:6px;margin-top:10px}.score div{display:flex;gap:8px;align-items:flex-start;font-size:14.5px}
+.score b.y{color:var(--ok)}.score b.n{color:var(--coralInk)}
+</style>
+<main id="v-prompts" class="view hide"><div class="wrap" id="prm"></div></main>
+
+<style>
 .tabs{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:20}
-.tabs .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:0 4px}
+.tabs .wrap{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:0 2px}.tabs a{font-size:11.5px!important}
 .tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 0 10px;font-size:12px;font-weight:700;color:var(--mut);text-decoration:none;min-height:56px}
 .tabs svg{width:22px;height:22px;fill:currentColor}
 .tabs a[aria-current=page]{color:var(--coralInk)}
@@ -214,6 +232,7 @@ input[type=range]{width:100%;accent-color:var(--coral)}
   <a href="#library" data-tab="library"><svg viewBox="0 0 24 24"><path d="M4 3h7a3 3 0 0 1 2 1 3 3 0 0 1 2-1h5v17h-6a2 2 0 0 0-1 .5 2 2 0 0 0-1-.5H4zm2 2v13h5l1 .3V6a1 1 0 0 0-1-1zm12 0h-3a1 1 0 0 0-1 1v12.3l1-.3h3z"/></svg>Library</a>
   <a href="#scenes" data-tab="scenes"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-9 9v6a3 3 0 0 0 3 3h2v-8H5v-1a7 7 0 0 1 14 0v1h-3v8h2a3 3 0 0 0 3-3v-6a9 9 0 0 0-9-9z"/></svg>Dramas</a>
   <a href="#coach" data-tab="coach"><svg viewBox="0 0 24 24"><path d="M12 2a4 4 0 0 1 4 4v5a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4zm-7 9h2a5 5 0 0 0 10 0h2a7 7 0 0 1-6 6.9V21h-2v-3.1A7 7 0 0 1 5 11z"/></svg>Coach</a>
+  <a href="#prompts" data-tab="prompts"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zm9 1.5V8h3.5zM8 11h8v1.6H8zm0 3.2h8v1.6H8zm0 3.2h5v1.6H8z"/></svg>Prompts</a>
   <a href="#progress" data-tab="progress"><svg viewBox="0 0 24 24"><path d="M4 20V10h3v10zm6.5 0V4h3v16zM17 20v-7h3v7z"/></svg>Progress</a>
 </div></nav>
 <div id="now" class="now hide"><span>Speaking…</span><button type="button" data-act="stop">Stop</button></div>
@@ -232,7 +251,7 @@ const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+Stri
 const today=()=>ymd(new Date());
 const addDays=(s,n)=>{const[y,m,d]=s.split('-').map(Number);return ymd(new Date(y,m-1,d+n))};
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const def=()=>({v:1,t:0,srs:{},cycle:[],day:null,custom:[],fav:{},log:{},heard:{},lastEp:'',prefs:{voice:'',rate:1,daily:5,mine:2,autonext:true}});
+const def=()=>({v:1,t:0,srs:{},cycle:[],day:null,custom:[],fav:{},log:{},heard:{},lastEp:'',prompts:[],prefs:{voice:'',rate:1,daily:5,mine:2,autonext:true}});
 let S=def();
 try{const j=JSON.parse(localStorage.getItem('fasaha')||'null');if(j)S=Object.assign(def(),j,{prefs:Object.assign(def().prefs,j.prefs||{})})}catch(e){}
 function save(){S.t=Date.now();try{localStorage.setItem('fasaha',JSON.stringify(S))}catch(e){}clearTimeout(saveT);saveT=setTimeout(push,1200)}
@@ -456,7 +475,7 @@ function renderScenes(){const el=$('#scn');if(!DATA)return;if(DR.mode==='reh')re
    ${last&&!S.heard[last.id]?`<button type="button" class="eprow" data-act="ep" data-id="${last.id}" style="border:0"><span class="num on" style="background:var(--coral);color:#fff">${ICON.play}</span><span><b>Continue: ${esc(last.title)}</b><small>${esc(DRM.series.find(x=>x.id===last.s).title)} · Episode ${last.n}</small></span><span></span></button>`:''}
    <div class="scroll" style="margin-top:8px">${[['all','All settings'],['F','Formal'],['C','Informal'],['M','Mixed']].map(([k,n])=>`<button type="button" class="fchip" data-act="dset" data-k="${k}" aria-pressed="${DR.set===k}">${n}</button>`).join('')}</div>
    ${DRM.series.map(se=>{const eps=L.filter(e=>e.s===se.id);if(!eps.length)return'';const h=DRM.episodes.filter(e=>e.s===se.id&&S.heard[e.id]).length;
-     return`<section class="ser"><span class="chips"><span class="chip">Series ${se.id}</span><span class="chip">${h}/3 heard</span></span><h3 class="serif" style="margin-top:8px">${esc(se.title)}</h3><p>${esc(se.blurb)}</p>
+     return`<section class="ser"><span class="chips"><span class="chip">Series ${se.id}</span><span class="chip">${h}/${DRM.episodes.filter(e=>e.s===se.id).length} heard</span></span><h3 class="serif" style="margin-top:8px">${esc(se.title)}</h3><p>${esc(se.blurb)}</p>
      ${eps.map(e=>`<button type="button" class="eprow" data-act="ep" data-id="${e.id}"><span class="num${S.heard[e.id]?' done':''}">${S.heard[e.id]?'✓':e.n}</span><span><b>${esc(e.title)}</b><small>${esc(e.log)}</small></span><span class="chip">${SETN[e.set]} · ${epMins(e)} min</span></button>`).join('')}</section>`}).join('')}
    <div style="height:12px"></div>`}
 function epView(el,e){epLoad(e.id);const se=DRM.series.find(x=>x.id===e.s),cast=Object.entries(e.cast).filter(([k])=>k!=='H'),keys=e.lessons.map(l=>l.p.replace(/…|\.\.\.|\?$/g,'').trim()),nx=nextEp(e);
@@ -477,6 +496,59 @@ function epView(el,e){epLoad(e.id);const se=DRM.series.find(x=>x.id===e.s),cast=
    <label style="display:flex;gap:8px;align-items:center;font-size:14.5px;margin:6px 0"><input type="checkbox" data-act="autonext" ${S.prefs.autonext?'checked':''}> Play the next episode automatically</label>
    ${nx?`<div class="foot"><span></span><button type="button" class="btn" data-act="ep" data-id="${nx.id}">Next: ${esc(nx.title)} ${ICON.next}</button></div>`:'<div style="height:12px"></div>'}`;
   plUI()}
+
+
+/* ---------- PROMPTS ---------- */
+let PRM=null;const PM={mode:'review',cat:'All',b:{B:'',R:'',I:'',E:'',F:''},ask:true,plan:false,chk:'',res:null};
+function copyText(t){const done=()=>toast('Copied. Paste it into Claude or any AI.');try{navigator.clipboard.writeText(t).then(done,fallback)}catch(e){fallback()}function fallback(){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(x){toast('Select the text and copy it manually.')}a.remove()}}
+function built(){const b=PM.b,L=[];if(b.B.trim())L.push('Background: '+b.B.trim());if(b.R.trim())L.push('What I want back: '+b.R.trim());if(b.I.trim())L.push('Inputs to use: '+b.I.trim());if(b.E.trim())L.push('Reader, tone and standard: '+b.E.trim());if(b.F.trim())L.push('Rules: '+b.F.trim());
+  if(PM.plan)L.push('This is a big job: first give me a short plan and wait for my OK.');if(PM.ask)L.push('Ask me up to three questions before you start if anything is unclear.');return L.join('\n\n')}
+function checkPrompt(t){const x=' '+t.toLowerCase()+' ',w=t.trim().split(/\s+/).filter(Boolean).length;
+  const has=(re)=>re.test(x);
+  return[
+   {k:'Background',ok:w>=35&&has(/\b(i am|i'm|we are|our |my |context|background|situation|because|currently)\b/),tip:'Say who you are, the situation and why it matters.'},
+   {k:'Result',ok:has(/\b(write|draft|create|build|prepare|produce|give me|list|summar|table|report|letter|deck|slides|email|memo|plan|review|analy[sz]e)/)&&has(/\b(\d+|one|two|three|five|ten|page|pages|words|bullets|slides|table|paragraph|lines|minutes)\b/),tip:'State exactly what you want back, with a format and length or number.'},
+   {k:'Inputs',ok:has(/\b(attached|below|above|document|file|data|source|sources|based on|using|use the|from the|notes)\b/),tip:'Point Claude to the material to use (and what to avoid).'},
+   {k:'Expectations',ok:has(/\b(audience|reader|for the board|regulator|tone|formal|casual|warm|style|standard|skill|like the|voice|register)\b/),tip:'Name the reader and the tone, or the standard/skill to follow.'},
+   {k:'Fences',ok:has(/\b(must|must not|do not|don't|avoid|only|no more than|under \d+|deadline|by (monday|tuesday|wednesday|thursday|friday|tomorrow|\d))/),tip:'State your must and must-not rules up front.'},
+   {k:'Clarity check',ok:has(/\b(ask me|questions|plan first|wait for my ok|before you start|clarif)/),tip:'Invite questions, or ask for a plan first on big jobs.'}]}
+function renderPrompts(){const el=$('#prm');
+  const seg=`<div class="seg" style="grid-template-columns:repeat(4,minmax(0,1fr))" role="group" aria-label="Prompts section">${[['review','Review'],['method','Method'],['tpl','Templates'],['build','Builder']].map(([k,n])=>`<button type="button" data-act="pmode" data-k="${k}" aria-pressed="${PM.mode===k}">${n}</button>`).join('')}</div>`;
+  if(!PRM){el.innerHTML=seg+'<p class="think">Loading the guide…</p>';return}
+  const R=PRM.review;let body='';
+  if(PM.mode==='review')body=`<div class="sec"><h1 class="big serif">How you work with Claude</h1><p>${esc(R.intro)}</p></div>
+    <h3 class="secth">What you use Claude for</h3>${R.areas.map(a=>`<div class="pcard"><h4>${esc(a.t)}</h4><p style="color:var(--mut)">${esc(a.d)}</p></div>`).join('')}
+    <h3 class="secth">What you already do well</h3>${R.strengths.map(a=>`<div class="pcard ok"><h4>${esc(a.t)}</h4><p>${esc(a.d)}</p></div>`).join('')}
+    <h3 class="secth">Seven habits that will lift your results</h3>${R.lifts.map((a,i)=>`<div class="pcard"><h4>${i+1}. ${esc(a.t)}</h4><p>${esc(a.why)}</p><div class="ba"><div class="bf"><small>Before</small>${esc(a.before)}</div><div class="af"><small>After</small>${esc(a.after)}</div></div><div class="row" style="margin-top:8px"><button type="button" class="btn sm" data-act="pcopy" data-t="${esc(a.after)}">Copy the better version</button></div></div>`).join('')}
+    <div class="foot"><span></span><button type="button" class="btn pri" data-act="pmode" data-k="method">Learn the BRIEF method ${ICON.next}</button></div>`;
+  else if(PM.mode==='method'){const M=PRM.method;body=`<div class="sec"><h1 class="big serif">The ${esc(M.name)} method</h1><p>${esc(M.tag)}</p></div>
+    ${M.steps.map(s=>`<div class="brief"><span class="L">${esc(s.l)}</span><div><b>${esc(s.t)}</b><p>${esc(s.q)}</p><p><em>Example: ${esc(s.ex)}</em></p></div></div>`).join('')}
+    <div class="note"><b>Plus one line</b>${esc(M.plus)}</div>
+    <h3 class="secth">Before you press send</h3>${PRM.checklist.map((c,i)=>`<label style="display:flex;gap:10px;align-items:flex-start;padding:6px 0"><input type="checkbox" style="width:20px;height:20px;margin-top:2px;accent-color:var(--coral)"> <span>${esc(c)}</span></label>`).join('')}
+    <h3 class="secth">${PRM.principles.length} principles of strong prompts</h3>${PRM.principles.map((p,i)=>`<details class="pr"><summary>${i+1}. ${esc(p.t)}</summary><p>${esc(p.d)}</p><p style="color:var(--mut)">${esc(p.ex)}</p></details>`).join('')}
+    <h3 class="secth">Quick follow-ups that fix any answer</h3>${PRM.followups.map(f=>`<div class="ver"><button type="button" class="iconb" data-act="pcopy" data-t="${esc(f.p)}" aria-label="Copy">⧉</button><div><small>${esc(f.t)}</small><p style="margin:2px 0 0">${esc(f.p)}</p></div></div>`).join('')}
+    <h3 class="secth">Using these skills on other AI platforms</h3>${PRM.platforms.map(p=>`<div class="pcard"><h4>${esc(p.t)}</h4><p>${esc(p.d)}</p></div>`).join('')}`}
+  else if(PM.mode==='tpl'){const cats=['All',...new Set(PRM.templates.map(t=>t.cat))],L=PRM.templates.filter(t=>PM.cat==='All'||t.cat===PM.cat);
+    body=`<div class="sec"><h1 class="big serif">Templates for your work</h1><p>Fill in the [brackets], then copy or open in Claude. Each follows the BRIEF method.</p></div>
+    <div class="scroll">${cats.map(c=>`<button type="button" class="fchip" data-act="pcat" data-k="${esc(c)}" aria-pressed="${PM.cat===c}">${esc(c)}</button>`).join('')}</div>
+    ${L.map(t=>{const i=PRM.templates.indexOf(t);return`<div class="pcard"><span class="chips"><span class="chip">${esc(t.cat)}</span></span><h4 style="margin-top:8px">${esc(t.t)}</h4><p style="color:var(--mut)">${esc(t.when)}</p><pre class="tpl">${esc(t.tpl)}</pre><p class="src" style="margin:0">Example start: ${esc(t.ex)}</p>
+     <div class="row" style="margin-top:10px"><button type="button" class="btn sm pri" data-act="pfill" data-i="${i}">Fill in</button><button type="button" class="btn sm" data-act="pcopy" data-t="${esc(t.tpl)}">Copy</button></div></div>`}).join('')}`}
+  else{const res=PM.res;body=`<div class="sec"><h1 class="big serif">Prompt builder</h1><p>Answer the five BRIEF questions. Your prompt assembles below as you type. ${micHint()}</p></div>
+    ${PRM.method.steps.map(st=>`<div class="set"><label for="pb${st.l}"><span style="color:var(--coralInk)">${st.l}</span> · ${esc(st.t)} — ${esc(st.q)}</label><div class="field"><textarea id="pb${st.l}" data-pb="${st.l}" placeholder="${esc(st.ex)}" style="min-height:76px">${esc(PM.b[st.l])}</textarea>${micBtn('pb'+st.l)}</div><div class="partial" id="p-pb${st.l}"></div></div>`).join('')}
+    <label style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="pbask" ${PM.ask?'checked':''}> Invite Claude to ask questions first</label>
+    <label style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="pbplan" ${PM.plan?'checked':''}> Big job: ask for a plan first</label>
+    <h3 class="secth">Your prompt</h3><pre class="tpl" id="pbout">${esc(built())||'Start typing above…'}</pre>
+    <div class="row"><button type="button" class="btn pri" data-act="pbcopy">Copy</button><button type="button" class="btn" data-act="pbclaude">Open in Claude</button><button type="button" class="btn" data-act="pbsave">Save</button><button type="button" class="btn ghost" data-act="pbclear">Clear</button></div>
+    <h3 class="secth">Check any prompt</h3><p style="margin:0 0 8px">Paste a prompt you've written — the checker shows which BRIEF parts are missing.</p>
+    <div class="field"><textarea id="pchk" placeholder="Paste or dictate a prompt…">${esc(PM.chk)}</textarea>${micBtn('pchk')}</div><div class="partial" id="p-pchk"></div>
+    <div class="row"><button type="button" class="btn pri" data-act="pcheck">Check it</button><button type="button" class="btn" data-act="pimprove">Improve it with Claude</button></div>
+    ${res?`<div class="pcard"><h4>${res.filter(r=>r.ok).length} of ${res.length} in place</h4><div class="score">${res.map(r=>`<div><b class="${r.ok?'y':'n'}">${r.ok?'✓':'○'}</b><span><b>${r.k}</b>${r.ok?'':' — '+esc(r.tip)}</span></div>`).join('')}</div></div>`:''}
+    <h3 class="secth">My saved prompts</h3>${S.prompts.length?S.prompts.map((p,i)=>`<div class="pcard"><h4>${esc(p.t)}</h4><p class="src" style="margin:0">${esc(p.d)}</p><pre class="tpl">${esc(p.text)}</pre><div class="row"><button type="button" class="btn sm" data-act="pcopy" data-t="${esc(p.text)}">Copy</button><button type="button" class="btn sm" data-act="psaved" data-i="${i}">Open in Claude</button><button type="button" class="btn sm ghost" data-act="pdel" data-i="${i}">Delete</button></div></div>`).join(''):'<p style="color:var(--mut)">Prompts you save from the builder or a template appear here.</p>'}`}
+  el.innerHTML=seg+body+'<div style="height:16px"></div>'}
+function fillSheet(i){const t=PRM.templates[i];sheet(`<h3 class="serif">${esc(t.t)}</h3><p style="color:var(--mut);margin:0 0 8px">Replace each [bracket] with your details. ${micHint()}</p>
+  <div class="field"><textarea id="pfillt" style="min-height:280px">${esc(t.tpl)}</textarea>${micBtn('pfillt')}</div><div class="partial" id="p-pfillt"></div>
+  <div class="row"><button type="button" class="btn pri" data-act="pfcopy">Copy</button><button type="button" class="btn" data-act="pfclaude">Open in Claude</button><button type="button" class="btn" data-act="pfsave" data-n="${esc(t.t)}">Save</button><button type="button" class="btn ghost" data-act="closeSheet">Close</button></div>`)}
+function savePrompt(t,text){if(!text.trim())return toast('Nothing to save yet.');S.prompts.unshift({t,text,d:new Date().toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})});save();toast('Saved to My saved prompts.')}
 
 /* ---------- COACH ---------- */
 const CH={mode:'role',sit:'',reg:'F',msgs:[],log:[],busy:false,err:'',auto:true,pol:null,disc:null,theme:'Boardroom'};
@@ -523,13 +595,13 @@ function renderProg(){
    ${INST?'<div class="row" style="margin-top:14px"><button type="button" class="btn pri" data-act="install">Install on this phone</button></div>':''}</div>
   <div class="sec"><h2>Backup</h2><p style="margin:0 0 10px">Progress is saved on this phone. Download a backup now and then, or to move to a new phone or laptop.</p>
    <div class="row"><button type="button" class="btn" data-act="backup">Download backup</button><button type="button" class="btn" data-act="restore">Restore from backup</button><input type="file" id="rfile" accept="application/json,.json" class="hide"></div></div>
-  <p class="sync">Version 3 · ${all().length} expressions · ${S.custom.length} added by you</p>`;
+  <p class="sync">Version 4 · ${all().length} expressions · ${S.custom.length} added by you</p>`;
 }
 
 /* ---------- sheet / routing ---------- */
 function sheet(html){const s=$('#sheet');s.innerHTML=`<div class="in" role="dialog" aria-modal="true">${html}</div>`;s.classList.remove('hide')}
 function closeSheet(){$('#sheet').classList.add('hide');$('#sheet').innerHTML=''}
-const VIEWS={today:renderToday,library:renderLib,scenes:renderScenes,coach:renderCoach,progress:renderProg};
+const VIEWS={today:renderToday,library:renderLib,scenes:renderScenes,coach:renderCoach,prompts:renderPrompts,progress:renderProg};
 function route(){let v=(location.hash||'#today').slice(1);if(!VIEWS[v])v='today';for(const k in VIEWS)$('#v-'+k).classList.toggle('hide',k!==v);document.querySelectorAll('.tabs a').forEach(a=>{if(a.dataset.tab===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});VIEWS[v]();$('#streakN').textContent=streak()}
 function rerender(){route()}
 addEventListener('hashchange',()=>{if(location.hash!=='#scenes')plStop();stopAll();if(waitRes)waitRes();route();scrollTo(0,0)});
@@ -568,6 +640,21 @@ document.addEventListener('click',async ev=>{
       r.h=r.p&&r.p.toLowerCase()!==h.toLowerCase()?h:'';previewForm(r)}catch(e){previewForm({p:h,m:'',e:[],r:'N',c:'idiom'});$('#aprev').insertAdjacentHTML('afterbegin',`<div class="fb"><p>${esc(coachErr(e))}</p></div>`)}return}
   if(a==='saveNew'){const p={id:'u'+Date.now().toString(36),mine:1,p:$('#fp').value.trim(),m:$('#fm').value.trim(),r:$('#fr').value,c:$('#fc').value,e:[$('#fe1').value.trim(),$('#fe2').value.trim()].filter(Boolean),t:$('#ft').value.trim()};if(b.dataset.h)p.h=b.dataset.h;if(!p.p)return toast('The expression is empty.');
     S.custom.push(p);index();save();closeSheet();toast('Saved to your notes. It will appear in your daily sessions.');LF.cat='mine';rerender();return}
+  if(a==='pmode'){PM.mode=b.dataset.k;renderPrompts();scrollTo(0,0);return}
+  if(a==='pcat'){PM.cat=b.dataset.k;renderPrompts();return}
+  if(a==='pcopy')return copyText(b.dataset.t);
+  if(a==='pfill')return fillSheet(+b.dataset.i);
+  if(a==='pfcopy')return copyText($('#pfillt').value);
+  if(a==='pfclaude')return toClaude($('#pfillt').value);
+  if(a==='pfsave'){savePrompt(b.dataset.n,$('#pfillt').value);return}
+  if(a==='pbcopy'){const t=built();if(!t)return toast('Fill in at least one part first.');return copyText(t)}
+  if(a==='pbclaude'){const t=built();if(!t)return toast('Fill in at least one part first.');return toClaude(t)}
+  if(a==='pbsave'){savePrompt((PM.b.R||'My prompt').slice(0,60),built());renderPrompts();return}
+  if(a==='pbclear'){PM.b={B:'',R:'',I:'',E:'',F:''};renderPrompts();return}
+  if(a==='pcheck'){PM.chk=$('#pchk').value;if(!PM.chk.trim())return toast('Paste a prompt first.');PM.res=checkPrompt(PM.chk);renderPrompts();return}
+  if(a==='pimprove'){const t=$('#pchk').value.trim();if(!t)return toast('Paste a prompt first.');return toClaude(`Improve the prompt below using the BRIEF method (Background, Result, Inputs, Expectations, Fences). First ask me up to three questions about anything important that is missing. Then give me the improved prompt in a copyable block, and list the changes you made and why.\n\nMy prompt:\n"""${t}"""`)}
+  if(a==='psaved')return toClaude(S.prompts[+b.dataset.i].text);
+  if(a==='pdel'){S.prompts.splice(+b.dataset.i,1);save();renderPrompts();return}
   if(a==='goto'){S.day.idx=+b.dataset.i;fbHTML='';MINE='';save();stopAll();renderToday();scrollTo(0,0);return}
   if(a==='dmode'){DR.mode=b.dataset.k;if(DR.mode==='reh')plStop();renderScenes();return}
   if(a==='dset'){DR.set=b.dataset.k;renderScenes();return}
@@ -620,8 +707,8 @@ document.addEventListener('click',async ev=>{
   if(a==='testVoice')return say(DATA.phrases[0].e[0]);
   if(a==='offline'){if(!AUD)return;const fs=[...new Set(Object.values(AUD.f))];let n=0;b.disabled=true;for(let i=0;i<fs.length;i+=6){await Promise.all(fs.slice(i,i+6).map(f=>fetch('a/'+f+'.mp3').then(()=>n++).catch(()=>{})));b.textContent='Downloading… '+Math.round(n/fs.length*100)+'%'}b.textContent='Audio saved for offline ✓';try{localStorage.setItem('fasaha-offline','1')}catch(e){}return}
 });
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.act==='auto'){CH.auto=t.checked;return}if(t.dataset.act==='autonext'){S.prefs.autonext=t.checked;save();return}const k=t.dataset.pref;if(!k)return;S.prefs[k]=k==='voice'?t.value:+t.value;if(k==='daily'||k==='mine'){}save();if(k!=='rate')renderProg()});
-document.addEventListener('input',e=>{const t=e.target;if(t.id==='lq'){LF.q=t.value;LF.lim=40;renderLib()}if(t.id==='sr'){S.prefs.rate=+t.value;$('#srv').textContent=(+t.value).toFixed(2)+'×';if(T)try{T.setRate(+t.value)}catch(x){}}if(t.id==='pin')CH.pin=t.value;if(t.id==='mine')MINE=t.value});
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.act==='auto'){CH.auto=t.checked;return}if(t.dataset.act==='autonext'){S.prefs.autonext=t.checked;save();return}if(t.dataset.act==='pbask'||t.dataset.act==='pbplan'){PM[t.dataset.act==='pbask'?'ask':'plan']=t.checked;const o=$('#pbout');if(o)o.textContent=built()||'Start typing above…';return}const k=t.dataset.pref;if(!k)return;S.prefs[k]=k==='voice'?t.value:+t.value;if(k==='daily'||k==='mine'){}save();if(k!=='rate')renderProg()});
+document.addEventListener('input',e=>{const t=e.target;if(t.id==='lq'){LF.q=t.value;LF.lim=40;renderLib()}if(t.id==='sr'){S.prefs.rate=+t.value;$('#srv').textContent=(+t.value).toFixed(2)+'×';if(T)try{T.setRate(+t.value)}catch(x){}}if(t.id==='pin')CH.pin=t.value;if(t.dataset.pb){PM.b[t.dataset.pb]=t.value;const o=$('#pbout');if(o)o.textContent=built()||'Start typing above…'}if(t.id==='pchk')PM.chk=t.value;if(t.id==='mine')MINE=t.value});
 let tx=null,ty=null;
 document.addEventListener('touchstart',e=>{const st=e.target.closest('#v-today .stage');if(!st){tx=null;return}tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
 document.addEventListener('touchend',e=>{if(tx==null)return;const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;tx=null;if(Math.abs(dx)<70||Math.abs(dy)>Math.abs(dx))return;const btn=document.querySelector(dx<0?'#v-today [data-act=learn]':'#v-today [data-act=back]:not([disabled])');if(btn)btn.click()},{passive:true});
@@ -631,11 +718,12 @@ $('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()})
 /* ---------- start ---------- */
 route();
 fetch('audio.json').then(r=>r.json()).then(j=>{AUD=j}).catch(()=>{});
+fetch('prompts.json').then(r=>r.json()).then(j=>{PRM=j;if(location.hash==='#prompts')renderPrompts()}).catch(()=>{});
 fetch('dramas.json').then(r=>r.json()).then(j=>{DRM=j;if(location.hash==='#scenes')renderScenes()}).catch(()=>{});
 fetch('data.json').then(r=>r.json()).then(j=>{DATA=j;for(const c of j.cats)CATN[c.id]=c.name;index();rerender()}).catch(()=>{$('#v-today').innerHTML='<div class="wrap"><p>Could not load the phrase library. Please reload the page.</p></div>'});
 D=makeDict();
 if(D){D.onPartial(({text})=>{const p=document.getElementById('p-'+micFor);if(p)p.textContent=text});
-  D.onFinal(({text})=>{const f=document.getElementById(micFor);if(f){f.value=(f.value.trim()?f.value.trim()+' ':'')+text;if(micFor==='pin')CH.pin=f.value;if(micFor==='mine')MINE=f.value}});
+  D.onFinal(({text})=>{const f=document.getElementById(micFor);if(f){f.value=(f.value.trim()?f.value.trim()+' ':'')+text;if(micFor==='pin')CH.pin=f.value;if(micFor==='mine')MINE=f.value;if(f.dataset.pb){PM.b[f.dataset.pb]=f.value;const o=$('#pbout');if(o)o.textContent=built()}if(micFor==='pchk')PM.chk=f.value}});
   D.onState(({state})=>{if(state!=='listening'){document.querySelectorAll('.mic').forEach(m=>m.classList.remove('on'));micFor=null}})}
 try{speechSynthesis.onvoiceschanged=()=>{if(location.hash==='#progress')renderProg()}}catch(e){}
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();INST=e;if(location.hash==='#progress')renderProg()});

@@ -1,286 +1,4003 @@
 {
 "cats": [
- {"id":"board","name":"Boardroom & business"},
- {"id":"present","name":"Presenting & persuading"},
- {"id":"diplo","name":"Diplomacy & tough talks"},
- {"id":"social","name":"Everyday & social"},
- {"id":"idiom","name":"Idioms & figures of speech"},
- {"id":"wisdom","name":"Wisdom & quotations"},
- {"id":"link","name":"Linking & signposting"}
+{
+"id": "board",
+"name": "Boardroom & business"
+},
+{
+"id": "present",
+"name": "Presenting & persuading"
+},
+{
+"id": "diplo",
+"name": "Diplomacy & tough talks"
+},
+{
+"id": "social",
+"name": "Everyday & social"
+},
+{
+"id": "idiom",
+"name": "Idioms & figures of speech"
+},
+{
+"id": "wisdom",
+"name": "Wisdom & quotations"
+},
+{
+"id": "link",
+"name": "Linking & signposting"
+}
 ],
 "phrases": [
-{"id":"m1","mine":1,"c":"wisdom","p":"Begin with the end in mind","m":"Start any task with a clear picture of the result you want.","r":"N","e":["Before we draft the programme, let us begin with the end in mind: what must the regulator see by December?","Begin with the end in mind — where do you want the boys to be in five years?"],"s":"Stephen R. Covey, The 7 Habits of Highly Effective People"},
-{"id":"m2","mine":1,"c":"idiom","p":"wear many hats","h":"A man of many hats","m":"To hold several roles or responsibilities at the same time.","r":"N","e":["As Compliance Officer and Strategy Lead, I wear many hats in this firm.","My uncle is a man of many hats — engineer, farmer and community leader."],"t":"The standard idiom is “wear many hats”. “A man of many hats” works as a description of a person."},
-{"id":"m3","mine":1,"c":"wisdom","p":"Wasting time is spiritual theft.","m":"Idle time robs the soul of what it could have gained.","r":"N","e":["I remind my team that wasting time is spiritual theft, not just poor productivity.","Scrolling for two hours? Wasting time is spiritual theft, my friend."]},
-{"id":"m4","mine":1,"c":"wisdom","p":"Wasting time is worse than death, for death cuts you off from this world, while wasting time cuts you off from Allah.","h":"Ibn Qayyum: wasting is worst than death…","m":"Lost time costs more than life itself, because it costs your nearness to Allah.","r":"F","e":["Ibn al-Qayyim taught that wasting time is worse than death — a sobering thought for any planner.","When I feel lazy, I recall that wasting time is worse than death."],"t":"Spell it Ibn al-Qayyim. Use “worse than” (comparing two things), not “worst than”.","s":"Ibn al-Qayyim al-Jawziyyah, al-Fawāʾid"},
-{"id":"m5","mine":1,"c":"wisdom","p":"Don't chase time. Align with it.","m":"Work in harmony with time and seasons rather than racing against them.","r":"N","e":["We will not rush this fund launch; we will not chase time — we will align with it.","Don't chase time, align with it: plan your day around the prayers."]},
-{"id":"m6","mine":1,"c":"wisdom","p":"Advice given in public is a rebuke.","h":"An advise given in public is a blame","m":"Correcting someone in front of others shames them; counsel them privately.","r":"F","e":["I will raise it with him privately; advice given in public is a rebuke.","Don't correct your brother at the table — advice given in public is a rebuke."],"t":"“Advice” is the noun; “advise” is the verb. “Rebuke” is more precise than “blame”.","s":"Attributed to Ali ibn Abi Talib; similar words are reported from Imam al-Shafiʿi"},
-{"id":"m7","mine":1,"c":"wisdom","p":"Success is not to be pursued; it is to be attracted by the person you become.","m":"Grow yourself, and success will come to you.","r":"N","e":["Rather than chasing the promotion, focus on growth — success is attracted by the person you become.","Jim Rohn said success is not pursued but attracted. That changed how I set goals."],"s":"Jim Rohn"},
-{"id":"m8","mine":1,"c":"wisdom","p":"The best time to look for a job is when you don't need one.","m":"Search from a position of strength, not desperation.","r":"N","e":["I am building my profile now; the best time to look for a job is when you don't need one.","Update your CV today — the best time to look is when you don't need to."]},
-{"id":"m9","mine":1,"c":"board","p":"A team is only as strong as its weakest member.","h":"A team is as strong as its weakest member","m":"Overall performance is limited by the least capable part.","r":"N","e":["Training must reach everyone; a team is only as strong as its weakest member.","Help him catch up — a team is only as strong as its weakest member."],"t":"Add “only” — it gives the saying its force."},
-{"id":"m10","mine":1,"c":"board","p":"You make your money when you buy.","h":"If you don't know you made money on the day you buy it, then it was a bad deal","m":"A good investment is visible at the price you pay, not hoped for later.","r":"N","e":["The entry valuation is everything; you make your money when you buy.","If you can't see the profit on the day you buy, it was a bad deal."],"t":"A well-known investing maxim, especially in property."},
-{"id":"m11","mine":1,"c":"wisdom","p":"Opportunities don't happen. You create them.","m":"Do not wait for chances; build them.","r":"N","e":["We will not wait for mandates to arrive; opportunities don't happen — we create them.","Stop waiting for a sign. Opportunities don't happen; you create them."],"s":"Chris Grosser"},
-{"id":"m12","mine":1,"c":"wisdom","p":"The body is fed by the earth; the soul must be fed from beyond this world.","h":"The body is made from this earth… your rooh is made from Jannah…","m":"Food nourishes the body, but only remembrance of Allah nourishes the soul.","r":"N","e":["We feed our bodies three times a day; the soul must be fed from beyond this world.","You ate well today — but what did you feed your soul?"]},
-{"id":"m13","mine":1,"c":"wisdom","p":"If you want to speak to Allah, pray. If you want Allah to speak to you, read the Qur'an.","m":"Prayer is our speech to Allah; the Qur'an is His speech to us.","r":"N","e":["I tell my sons: if you want to speak to Allah, pray; if you want Him to speak to you, read the Qur'an.","Before deciding, I prayed and read the Qur'an — speaking, then listening."],"t":"Your note had a typo (“It you want”)."},
-{"id":"m14","mine":1,"c":"wisdom","p":"a rule of divine reciprocity","m":"What you give — mercy, forgiveness, help — Allah returns to you in kind.","r":"F","e":["Ease the burden of the debtor; it is a rule of divine reciprocity that your burden will be eased.","Forgive him. It's a rule of divine reciprocity."]},
-{"id":"m15","mine":1,"c":"wisdom","p":"That's what shock does. It suspends reality.","m":"In shock, people cannot yet accept or process what has happened.","r":"N","e":["The staff were silent after the announcement; that's what shock does — it suspends reality.","She kept laughing at the news. That's what shock does."]},
-{"id":"m16","mine":1,"c":"wisdom","p":"Trials are tied to what we say.","h":"Tests are very much connected to what one says","m":"Careless words can invite hardship, so guard your tongue.","r":"N","e":["Avoid boasting that nothing can go wrong; trials are tied to what we say.","Don't say “this will never happen to me” — trials are tied to our words."],"t":"Echoes the Arabic saying al-balāʾ muwakkal bil-manṭiq."},
-{"id":"m17","mine":1,"c":"wisdom","p":"If you tell the truth, you don't have to remember anything.","m":"Honesty is simple; lies need constant memory.","r":"N","e":["In regulatory correspondence, consistency comes naturally if you tell the truth.","Just tell her what happened — if you tell the truth, you don't have to remember anything."],"s":"Mark Twain"},
-{"id":"m18","mine":1,"c":"board","p":"reach out to","h":"They will usually outreach to many companies","m":"To contact someone, often to offer or ask for help.","r":"N","e":["They will usually reach out to several companies before choosing a manager.","I'll reach out to him after Jumu'ah."],"t":"“Outreach” is a noun (an outreach programme). The verb is “reach out to”."},
-{"id":"m19","mine":1,"c":"board","p":"if our assumptions hold","h":"…if you hit your assumptions…","m":"If the conditions we expected turn out to be true.","r":"F","e":["If our assumptions hold, the fund will reach break-even in the third quarter.","If my assumptions hold, I'll be home by six."],"t":"You hit targets; assumptions hold, or prove correct."},
-{"id":"m20","mine":1,"c":"board","p":"hands-on / hands-off","m":"Closely involved in the detail / leaving others to handle it.","r":"N","e":["The CEO is hands-on with strategy but hands-off with day-to-day operations.","I'm a hands-on father, even from a distance."]},
-{"id":"m21","mine":1,"c":"board","p":"keep the lights on","m":"Keep a business or effort running at a basic level.","r":"N","e":["This advisory mandate keeps the lights on while the new fund grows.","My side job just keeps the lights on."]},
-{"id":"m22","mine":1,"c":"present","p":"The jobs of the future have arrived early.","m":"Changes we expected later are already here.","r":"N","e":["With AI in every office, the jobs of the future have arrived early.","My son codes at ten. The jobs of the future have arrived early."]},
-{"id":"m23","mine":1,"c":"idiom","p":"a smoking gun","m":"Clear, undeniable proof of wrongdoing.","r":"N","e":["Even if we never find the smoking gun, the pattern of transactions is troubling.","No smoking gun yet, but someone ate my suya."]},
-{"id":"m24","mine":1,"c":"idiom","p":"throw the baby out with the bathwater","m":"Discard something valuable while getting rid of what is bad.","r":"N","e":["Let us fix the weak controls without throwing the baby out with the bathwater.","The app has bugs, but don't throw the baby out with the bathwater."]},
-{"id":"m25","mine":1,"c":"board","p":"a race to the bottom","m":"Competition in which rivals keep lowering standards or prices, harming everyone.","r":"N","e":["Cutting fees to win mandates is a race to the bottom.","These cheap contractors are in a race to the bottom on quality."]},
-{"id":"m26","mine":1,"c":"wisdom","p":"The absence of desire leaves one free to pursue other things.","m":"When you want less, you gain freedom for what matters.","r":"N","e":["Contentment is strategic: the absence of desire leaves one free to pursue other things.","I stopped craving a new car — the absence of desire freed me."]},
-{"id":"m27","mine":1,"c":"idiom","p":"Some things need a jolt to come alive.","h":"When a baby is born, it needs to be shaken to become alive","m":"Change often needs a sudden push to begin.","r":"N","e":["The unit was dormant for a year; it needed a jolt to come alive.","Our family group chat needed a jolt to come alive."],"t":"Keep this one figurative — the image is a newborn's first cry."},
-{"id":"m28","mine":1,"c":"idiom","p":"lick someone's boots","h":"You have been leaking his boots…","m":"To flatter someone powerful in a servile way.","r":"C","e":["He has been licking the director's boots for months.","Stop licking his boots — just do good work."],"t":"“Lick”, not “leak”. Someone who does this is a “bootlicker”. It is insulting, so avoid it in formal settings."},
-{"id":"m29","mine":1,"c":"idiom","p":"The conspiracy has been growing.","m":"A secret plan is gaining people or momentum.","r":"N","e":["Behind the scenes, the conspiracy has been growing.","The kids are whispering again — the conspiracy has been growing."]},
-{"id":"m30","mine":1,"c":"social","p":"turn heads","m":"To attract attention or admiration.","r":"C","e":["Our sukuk structure turned heads at the conference.","He was turning heads in that agbada."]},
-{"id":"m31","mine":1,"c":"board","p":"value-chain investment","m":"Investing across the stages that take a product from raw material to customer.","r":"F","e":["We favour value-chain investment in agriculture: inputs, processing and distribution.","Instead of one farm, think value chain — storage, transport, sales."]},
-{"id":"m32","mine":1,"c":"wisdom","p":"There are 360 degrees, so why stick to just one?","m":"Look at problems from every angle.","r":"N","e":["Before we decide, remember there are 360 degrees — why stick to just one view?","Try another approach. There are 360 degrees!"],"s":"Zaha Hadid"},
-{"id":"m33","mine":1,"c":"wisdom","p":"You cannot overtake fifteen cars in sunny weather, but you can when it is raining.","m":"Hard times create openings for the prepared and the bold.","r":"N","e":["This downturn is our rain: you cannot overtake fifteen cars in sunny weather.","Rough season? That's when you overtake."],"s":"Ayrton Senna"},
-{"id":"m34","mine":1,"c":"board","p":"guardrails","m":"Limits that keep action safe without stopping it.","r":"N","e":["The policy sets clear guardrails for related-party transactions.","Give the kids freedom, but with guardrails."]},
-{"id":"m35","mine":1,"c":"wisdom","p":"Pressure doesn't always create diamonds; sometimes it creates cracks.","m":"Stress can break people as easily as it strengthens them.","r":"N","e":["We need realistic deadlines; pressure doesn't always create diamonds.","Rest a little — pressure sometimes creates cracks, not diamonds."]},
-{"id":"m36","mine":1,"c":"idiom","p":"practise what you preach","h":"Practicing your key preach","m":"Do what you tell others to do.","r":"N","e":["As Compliance Officer, I must practise what I preach on disclosures.","You tell the kids to sleep early — practise what you preach!"]},
-{"id":"m37","mine":1,"c":"social","p":"a broken home","h":"Broken family","m":"A family split by divorce, separation or conflict.","r":"N","e":["Many of the children in the programme come from broken homes.","He grew up in a broken home but turned out kind."],"t":"“Broken home” is the more common phrase; “broken family” is also understood."},
-{"id":"m38","mine":1,"c":"link","p":"in an instant","m":"Immediately; in a very short time.","r":"N","e":["A reputation built over years can be lost in an instant.","The rain came in an instant."]},
-{"id":"m39","mine":1,"c":"wisdom","p":"When the rich think about the poor, they have poor ideas.","m":"Policies made far from people's reality usually fail them.","r":"N","e":["Talk to the beneficiaries; when the rich think about the poor, they have poor ideas.","Ask the market women themselves — outsiders have poor ideas about the poor."],"s":"Commonly attributed to Eva Perón"},
-{"id":"m40","mine":1,"c":"idiom","p":"dip a toe in the water","m":"Try something cautiously before committing fully.","r":"N","e":["Many first-time investors have dipped a toe in the water and may be ready to invest more.","I'm just dipping a toe in the water with coding."]},
-{"id":"m41","mine":1,"c":"idiom","p":"kick the tyres","m":"Inspect something carefully before committing to it.","r":"N","e":["It is good to have someone come in periodically to kick the tyres and confirm all is well.","Let me kick the tyres on this car before we pay."],"t":"British spelling “tyres”; American “tires”."},
-{"id":"m42","mine":1,"c":"idiom","p":"He won't let you walk away with a branch without leaves.","h":"…wake away with a branch without leaves","m":"He makes sure you never leave empty-handed.","r":"C","e":["Visit the Chairman — he won't let you walk away with a branch without leaves.","My mother won't let you walk away with a branch without leaves."],"t":"“Walk away”, not “wake away”."},
-{"id":"m43","mine":1,"c":"idiom","p":"a bloody nose","m":"A painful defeat or setback.","r":"N","e":["The party has not yet recovered from the bloody nose of the last election.","Arsenal took a bloody nose at Anfield."]},
-{"id":"m44","mine":1,"c":"board","p":"The burden of proof is on…","m":"That party must prove its claim.","r":"F","e":["The burden of proof is on the complainant to show the loss was caused by us.","You say it was me? The burden of proof is on you."]},
-{"id":"m45","mine":1,"c":"present","p":"take it to the next level","m":"Improve something significantly.","r":"N","e":["This planner takes the to-do list to the next level.","Let's take our Sunday football to the next level."]},
-{"id":"m46","mine":1,"c":"wisdom","p":"Blind belief is the death of reason.","h":"Belief is the death of reason…","m":"Accepting things without thought kills good judgement.","r":"N","e":["Test every rumour; blind belief is the death of reason.","Don't forward that message without checking."],"t":"Usually phrased with “blind” — faith with understanding is a different thing."},
-{"id":"m47","mine":1,"c":"social","p":"I implored him to …, but he would not.","m":"Implore = to beg earnestly.","r":"F","e":["I implored him to reconsider, but he would not.","I implored him to visit, but he would not."]},
-{"id":"m48","mine":1,"c":"diplo","p":"A smart commander does not abandon a defensive advantage.","m":"Don't give up a strong position without good reason.","r":"N","e":["We hold the stronger contract; a smart commander does not abandon a defensive advantage.","You have the high ground in this argument — keep it."]},
-{"id":"m49","mine":1,"c":"social","p":"I figured you'd be hungry.","h":"I figured you are hungry","m":"I guessed you would be hungry.","r":"C","e":["I figured you'd be hungry, so I ordered lunch for the team.","I figured you'd be hungry after the trip."],"t":"After a past tense (“figured”), shift the next verb back: “you'd be” or “you were”."},
-{"id":"m50","mine":1,"c":"social","p":"I hope your journey was trouble-free.","m":"A polite welcome to a traveller.","r":"F","e":["Welcome to Abuja, sir. I hope your journey was trouble-free.","Welcome! I hope the journey wasn't too stressful."]},
-{"id":"m51","mine":1,"c":"social","p":"without breaking a sweat","m":"Easily, with no visible effort.","r":"C","e":["She handled the audit without breaking a sweat.","How do you climb all those steps without breaking a sweat?"]},
-{"id":"m52","mine":1,"c":"social","p":"Men can be fickle, but birds I always trust.","m":"Fickle = changeable and unreliable.","r":"N","e":["Market sentiment is fickle; fundamentals are not.","Men can be fickle, but birds I always trust."]},
-{"id":"m53","mine":1,"c":"present","p":"Does that only come for the wicked and leave the decent behind?","m":"A rhetorical question that challenges an assumption.","r":"F","e":["Hardship — does it only come for the wicked and leave the decent behind?","Bad luck doesn't only come for the wicked."]},
-{"id":"m54","mine":1,"c":"present","p":"Now our story makes a time jump…","m":"A storyteller's transition to a later point.","r":"N","e":["Now our story makes a time jump to 2025, when the fund was licensed.","Now our story makes a time jump — ten years later, the boy is an engineer."]},
-{"id":"m55","mine":1,"c":"idiom","p":"put the cart before the horse","m":"Do things in the wrong order.","r":"N","e":["Hiring staff before securing the licence would be putting the cart before the horse.","Buying furniture before the house? That's the cart before the horse."]},
-{"id":"m56","mine":1,"c":"social","p":"at your earliest convenience / whenever suits you","h":"Your convenience is what am looking for","m":"Polite ways to let someone choose the time.","r":"F","e":["Kindly let us have your response at your earliest convenience.","Let's meet whenever suits you."],"t":"“Your convenience is what I am looking for” sounds unusual. “I'll work around your schedule” is natural."},
-{"id":"m57","mine":1,"c":"diplo","p":"read nonverbal cues","m":"Understand body language, tone and expression.","r":"N","e":["In negotiations, learn to read nonverbal cues — the pause before a yes.","We have learned to read cues that are nonverbal."]},
-{"id":"m58","mine":1,"c":"wisdom","p":"If you won't put in the work, keep the target small.","h":"If you will not raise the work, then keep the target small","m":"Ambition must match effort.","r":"N","e":["Big targets need big effort; if we won't put in the work, keep the target small.","You want an A? Then put in the work."]},
-{"id":"m59","mine":1,"c":"idiom","p":"Don't let your mouth overload your back.","m":"Don't promise more than you can carry.","r":"C","e":["Be careful with commitments to the client — don't let your mouth overload your back.","Don't let your mouth overload your back."],"t":"Similar English idiom: “Don't let your mouth write a cheque your body can't cash.”"},
-{"id":"m60","mine":1,"c":"wisdom","p":"The function of money is to buy time.","m":"Money's real value is freedom over how you spend your time.","r":"N","e":["Our savings plan is really a time plan; the function of money is to buy time.","I paid for the cleaner — money buys time."]},
-{"id":"m61","mine":1,"c":"present","p":"The first rule of scale is to solve a big problem; the second, to know how to distribute the solution; the third, to know how to collect your money.","m":"Scaling needs a big problem, distribution and collection.","r":"N","e":["Before we pitch, check the three rules of scale: problem, distribution, collection.","Great idea — but how will you collect your money?"]},
-{"id":"m62","mine":1,"c":"board","p":"Needs far exceed available resources.","m":"Demand is much greater than what we have.","r":"F","e":["Across the region, needs far exceed available resources.","Everyone wants the car this weekend — needs far exceed resources!"]},
-{"id":"m63","mine":1,"c":"present","p":"The cost of our inaction will be measured in…","m":"A powerful opener that warns what doing nothing will cost.","r":"F","e":["The cost of our inaction will be measured in sanctions and lost trust.","The cost of our inaction will be measured in the landmines we step on."]},
-{"id":"m64","mine":1,"c":"present","p":"The modern environment doesn't reward contemplation. It rewards speed, emotion and conformity.","m":"Today's world favours quick reactions over deep thought.","r":"N","e":["Board decisions need time; the modern environment rewards speed, not contemplation.","Put the phone down. The modern world doesn't reward thinking."]},
-{"id":"m65","mine":1,"c":"present","p":"the manufacturing of consent","m":"Shaping public opinion so people agree without understanding.","r":"F","e":["Advertising can become the manufacturing of consent.","When people agree without understanding, they are easy to manage and easier to deceive."],"s":"From Herman and Chomsky's book Manufacturing Consent, after Walter Lippmann"},
-{"id":"m66","mine":1,"c":"present","p":"The problem runs deep.","m":"The issue has deep, underlying causes.","r":"N","e":["The late filings are a symptom; the problem runs deep.","It's not just the phone — the problem runs deep."]},
-{"id":"m67","mine":1,"c":"present","p":"We take in about five times as much information as people did a few decades ago.","h":"The average people processes 5x more information…","m":"A striking statistic on information overload.","r":"F","e":["According to neuroscientist Daniel Levitin, we take in five times as much information as in 1986.","No wonder we're tired — five times more information!"],"t":"“The average person processes…” (singular). The name is Levitin.","s":"Daniel Levitin"},
-{"id":"m68","mine":1,"c":"wisdom","p":"Whenever the people are well informed, they can be trusted with their own government.","m":"An informed public governs itself wisely.","r":"F","e":["Transparency matters: whenever the people are well informed, they can be trusted with their own government.","Explain the decision — informed people can be trusted."],"s":"Thomas Jefferson"},
-{"id":"m69","mine":1,"c":"wisdom","p":"When people can no longer tell truth from illusion, society decays.","m":"Confusion between truth and falsehood ruins a society.","r":"F","e":["Fake news is dangerous: when people can no longer tell truth from illusion, society decays.","If no one knows what's true, everything falls apart."],"t":"Spelled Nietzsche. The quote is widely attributed to him but hard to source.","s":"Commonly attributed to Friedrich Nietzsche"},
-{"id":"m70","mine":1,"c":"wisdom","p":"Thinking is difficult; that's why most people judge.","m":"Judging is the lazy substitute for thinking.","r":"N","e":["Before we condemn the vendor, let's think — most people judge because thinking is difficult.","Don't judge him so fast."],"s":"Commonly attributed to Carl Jung"},
-{"id":"m71","mine":1,"c":"diplo","p":"Whoever shouts the loudest gets heard the most.","m":"Noise, not merit, often wins attention.","r":"N","e":["We must not assume that whoever yells the loudest deserves to be heard the most.","In this house, the loudest child is not always right."]},
-{"id":"m72","mine":1,"c":"wisdom","p":"What we need are not more facts, but more meaningful ways to interpret them.","m":"Understanding matters more than information.","r":"F","e":["Our reports have data; what we need is a meaningful way to interpret it.","We don't need more facts — we need sense."],"s":"Commonly attributed to Neil Postman"},
-{"id":"m73","mine":1,"c":"wisdom","p":"We are drowning in data but starved for sense.","m":"Lots of information, little understanding.","r":"N","e":["Our dashboards show everything; we are drowning in data but starved for sense.","So many WhatsApp messages — drowning in data, starved for sense."],"t":"“Starved for”, not “fir”. It echoes John Naisbitt: “drowning in information but starved for knowledge”."},
-{"id":"m74","mine":1,"c":"wisdom","p":"What you choose to focus on shapes who you become.","m":"Attention forms character.","r":"N","e":["Choose your team's priorities carefully; focus shapes who we become.","Watch what you feed your mind."],"t":"“Choose” (present), not “chose”."},
-{"id":"m75","mine":1,"c":"idiom","p":"no longer black and white","m":"No longer simple or clear-cut.","r":"N","e":["Once we saw the contracts, the situation was no longer black and white.","Who's right? It's not black and white."]},
-{"id":"m76","mine":1,"c":"idiom","p":"go through the roof","h":"Household expenditure has hit the roof","m":"Rise very sharply (prices, costs).","r":"N","e":["Household expenditure has gone through the roof this year.","Fuel prices have gone through the roof!"],"t":"Careful: “hit the roof” means to become very angry. Prices “go through the roof”."},
-{"id":"m77","mine":1,"c":"present","p":"Although your ears are hearing me, I ask that you grant him your heart's attention.","m":"A graceful way to ask an audience to listen deeply.","r":"F","e":["As I introduce our guest: although your ears are hearing me, grant him your heart's attention.","Listen with your heart, not just your ears."]},
-{"id":"m78","mine":1,"c":"link","p":"as you'll come to see later in my presentation","m":"Signposting that a point will be developed later.","r":"F","e":["The risks are manageable, as you'll come to see later in my presentation.","You'll see why later."]},
-{"id":"m79","mine":1,"c":"idiom","p":"gather dust","m":"Be neglected and unused.","r":"N","e":["The policy was approved in 2023 and has gathered dust ever since.","My publishing dream gathered dust for years."]},
-{"id":"m80","mine":1,"c":"social","p":"I can't put my finger on it.","h":"I can put my finger on it. But…","m":"I can't identify exactly what is wrong.","r":"C","e":["Something in the numbers feels off, but I can't put my finger on it.","He's changed — I can't put my finger on it."],"t":"The idiom is almost always negative: “I can't put my finger on it.”"},
-{"id":"m81","mine":1,"c":"social","p":"I feel blessed to have crossed paths with you.","m":"A warm way to say meeting someone mattered.","r":"N","e":["I feel blessed to have crossed paths with you during this programme.","So glad our paths crossed!"],"t":"“Paths” — plural."},
-{"id":"m82","mine":1,"c":"board","p":"think in trade-offs","m":"Weigh what you gain against what you give up.","r":"N","e":["Let's think through the framework of trade-offs: speed versus control.","Every yes is a no to something else."]},
-{"id":"m83","mine":1,"c":"wisdom","p":"Show off the inside of your house, not the outside.","m":"Invest in substance, not appearances.","r":"N","e":["Spend on systems and people, not branding alone — show off the inside of the house.","Invest in your family, not in showing off."]},
-{"id":"m84","mine":1,"c":"wisdom","p":"The best thing to spend money on is independence.","m":"Savings buy freedom.","r":"N","e":["Our reserve policy buys independence — the best thing money can buy.","Save first — independence is the best purchase."]},
-{"id":"m85","mine":1,"c":"wisdom","p":"There are two ways to get wealthier: earn more, or want less.","h":"…sacrifice more or want less","m":"Wealth grows from income or from contentment.","r":"N","e":["Wealth has two levers: earn more, or want less.","You can't earn more this month? Then want less."]},
-{"id":"m86","mine":1,"c":"wisdom","p":"Things can compound slowly.","m":"Small gains grow quietly into big results.","r":"N","e":["Culture compounds slowly — expect results in years, not weeks.","Read ten pages a day. It compounds."]},
-{"id":"m87","mine":1,"c":"wisdom","p":"Self-control is empathy with your future self.","m":"Discipline is kindness to who you will be.","r":"N","e":["Budgeting is self-control, and self-control is empathy with your future self.","Skip the extra plate — your future self will thank you."]},
-{"id":"m88","mine":1,"c":"social","p":"a digital detox","m":"A break from phones and screens.","r":"C","e":["The retreat includes a weekend digital detox.","I need a digital detox this Saturday."]},
-{"id":"m89","mine":1,"c":"board","p":"If you're not the best option, say so and point them to a better fit.","m":"Honesty builds trust even when you lose the sale.","r":"N","e":["If we are not the right manager for this mandate, we will say so and point them to a better fit.","I'm not the best mechanic for that — try Musa."]},
-{"id":"m90","mine":1,"c":"board","p":"move the needle","h":"Nothing moved the needle forward","m":"Make a noticeable difference.","r":"N","e":["None of the campaigns moved the needle on subscriptions.","That small change really moved the needle."],"t":"“Move the needle” already means progress, so drop “forward”."},
-{"id":"m91","mine":1,"c":"board","p":"Stop resisting change; start embracing it.","h":"Stop resisting changes start empowering it","m":"Welcome change rather than fighting it.","r":"N","e":["To our staff: stop resisting change; start embracing it.","New phone, new habits — embrace it."],"t":"“Change” here is uncountable; “embrace” fits better than “empower”."},
-{"id":"m92","mine":1,"c":"social","p":"savour the moment","h":"That's for the enjoyment of the moment","m":"Enjoy the present fully.","r":"C","e":["We hit our target — let's savour the moment before the next one.","Put the camera down and savour the moment."]},
-{"id":"m93","mine":1,"c":"social","p":"Your reputation precedes you.","h":"Your reputation proceeds you","m":"People have heard about you before meeting you.","r":"N","e":["Mr Sule, your reputation precedes you — the SEC speaks well of your team.","Your reputation precedes you, chef!"],"t":"“Precedes” (comes before), not “proceeds” (continues)."},
-{"id":"m94","mine":1,"c":"board","p":"Your brand is what people say about you when you're not in the room.","h":"…when you are not their","m":"Reputation is what others say in your absence.","r":"N","e":["Remember, our brand is what clients say about us when we are not in the room.","Your brand is what people say when you're not there."],"t":"“There”, not “their”.","s":"Jeff Bezos"},
-{"id":"m95","mine":1,"c":"link","p":"This document is not meant to be read linearly.","m":"Readers can jump to the parts they need (selective reading).","r":"F","e":["This manual is not meant to be read linearly; use the index for selective reading.","Skip to chapter five if you like."]},
-{"id":"m96","mine":1,"c":"wisdom","p":"The ego feeds on attention and starves on patience.","h":"The ego feeds on conscience, and staves on patience","m":"Patience weakens pride; attention feeds it.","r":"N","e":["Let the results speak; the ego feeds on attention and starves on patience.","Be patient — it starves the ego."],"t":"“Starves”, not “staves”. Your note says “conscience”; “attention” is the likelier word, so check your source."},
-{"id":"m97","mine":1,"c":"wisdom","p":"Personal transformation is the seed of collective renewal.","m":"Society changes when individuals change.","r":"F","e":["Our culture programme starts with each person: personal transformation is the seed of collective renewal.","Change yourself first."]},
-{"id":"m98","mine":1,"c":"wisdom","p":"What exhausts the mind most is endless calculation — judging the past, planning the future.","m":"Overthinking drains you more than work does.","r":"N","e":["Rest your mind; what exhausts it most is endless calculation.","Stop replaying yesterday."],"t":"“Exhausts” — the subject “what” is singular."},
-{"id":"m99","mine":1,"c":"diplo","p":"beyond the reach of reason","m":"Impossible to persuade with logic.","r":"F","e":["On this issue, he is beyond the reach of reason.","Don't argue with him tonight — he's beyond reason."]},
-{"id":"m100","mine":1,"c":"wisdom","p":"Only when the tide goes out do you discover who's been swimming naked.","h":"Ita only when the tide is down…","m":"Hard times expose those who took hidden risks.","r":"N","e":["The downturn will show us who has been swimming naked.","When money is tight, you see who was pretending."],"s":"Warren Buffett"},
-{"id":"m101","mine":1,"c":"idiom","p":"the elephant in the room","m":"An obvious problem nobody wants to mention.","r":"N","e":["Let's talk about the elephant in the room: the delayed returns.","The elephant in the room is who will pay."],"t":"“Let's talk” (let us), not “Let talk”."},
-
-{"id":"n1","c":"board","p":"For the avoidance of doubt","m":"To make something completely clear.","r":"F","e":["For the avoidance of doubt, the fund does not hold any interest-bearing instruments.","For the avoidance of doubt, I'm not paying for dinner!"]},
-{"id":"n2","c":"board","p":"On balance","m":"Having considered everything.","r":"F","e":["On balance, we recommend approval subject to two conditions.","On balance, I think we should stay home."]},
-{"id":"n3","c":"board","p":"The bottom line is…","m":"The most important point or outcome.","r":"N","e":["The bottom line is that we remain fully compliant.","The bottom line is, we can't afford it."]},
-{"id":"n4","c":"board","p":"We're not out of the woods yet.","m":"The danger or difficulty is not fully over.","r":"N","e":["Liquidity has improved, but we're not out of the woods yet.","His fever is down, but he's not out of the woods yet."]},
-{"id":"n5","c":"board","p":"low-hanging fruit","m":"Easy wins that need little effort.","r":"N","e":["Automating the filing reminders is low-hanging fruit.","Cleaning the garage is the low-hanging fruit."]},
-{"id":"n6","c":"board","p":"circle back","m":"Return to a topic later.","r":"N","e":["Let me circle back to the budget after the risk update.","I'll circle back on that tomorrow."]},
-{"id":"n7","c":"board","p":"a non-starter","m":"An idea that has no chance of success.","r":"N","e":["Any structure involving riba is a non-starter for us.","Driving to Lagos tonight is a non-starter."]},
-{"id":"n8","c":"board","p":"move the goalposts","m":"Unfairly change the rules or targets midway.","r":"N","e":["The client keeps moving the goalposts on deliverables.","You said one game, now three? Stop moving the goalposts."]},
-{"id":"n9","c":"board","p":"table an item","m":"In British English: bring forward for discussion. In American English: postpone.","r":"F","e":["I would like to table the revised AML policy for approval.","Let's table that until after lunch."],"t":"Opposite meanings in UK and US English — add context when your audience is mixed."},
-{"id":"n10","c":"board","p":"take it under advisement","m":"Consider something carefully before deciding.","r":"F","e":["We will take your recommendation under advisement.","I'll take that under advisement."]},
-{"id":"n11","c":"board","p":"a paper trail","m":"Written records that show what happened.","r":"N","e":["Ensure a clear paper trail for every approval.","Keep the receipts — leave a paper trail."]},
-{"id":"n12","c":"board","p":"a tall order","m":"A very difficult request.","r":"N","e":["Full onboarding in two weeks is a tall order, but achievable.","Cooking for forty guests is a tall order."]},
-{"id":"n13","c":"board","p":"a level playing field","m":"Fair conditions for everyone.","r":"N","e":["The new rules create a level playing field for smaller fund managers.","Give both boys the same time — a level playing field."]},
-{"id":"n14","c":"board","p":"the lion's share","m":"The largest part.","r":"N","e":["Real estate accounts for the lion's share of the portfolio.","Musa took the lion's share of the cake."]},
-{"id":"n15","c":"board","p":"bring to the table","m":"Contribute something of value.","r":"N","e":["What we bring to the table is deep Shariah expertise.","What do you bring to the table, apart from appetite?"]},
-{"id":"n16","c":"board","p":"on the same page","m":"In agreement; sharing the same understanding.","r":"N","e":["Before the board meeting, let's make sure we're on the same page.","Are we on the same page about the holiday?"]},
-{"id":"n17","c":"board","p":"a red flag","m":"A warning sign.","r":"N","e":["Cash deposits just below the threshold are a red flag.","Him never answering calls is a red flag."]},
-{"id":"n18","c":"board","p":"front-load","m":"Put most of the effort or cost at the beginning.","r":"N","e":["We front-loaded the training so staff are ready before launch.","Front-load your reading before exams."]},
-{"id":"n19","c":"board","p":"due diligence","m":"Careful investigation before a decision.","r":"F","e":["We have completed due diligence on the counterparty.","Do your due diligence before buying that land."]},
-{"id":"n20","c":"present","p":"Let me paint a picture.","m":"Let me describe a scene so you can imagine it.","r":"N","e":["Let me paint a picture of where this fund could be in five years.","Let me paint a picture: a quiet beach, no phones."]},
-{"id":"n21","c":"present","p":"The question isn't whether…, but how…","m":"A reframe that moves people from doubt to action.","r":"F","e":["The question isn't whether we digitise compliance, but how fast.","The question isn't whether we travel, but when."]},
-{"id":"n22","c":"present","p":"If you remember one thing from today, let it be this…","m":"A strong way to highlight the key message.","r":"F","e":["If you remember one thing from today, let it be this: compliance protects returns.","If you remember one thing, it's to lock the door."]},
-{"id":"n23","c":"present","p":"Allow me to build on that point.","m":"Politely extend what someone just said.","r":"F","e":["Allow me to build on the Chairman's point about governance.","Can I build on that?"]},
-{"id":"n24","c":"present","p":"What this means in practice is…","m":"Move from an idea to its real effect.","r":"N","e":["What this means in practice is that every investor is screened twice.","In practice, it means less sleep."]},
-{"id":"n25","c":"present","p":"I'd like to draw your attention to…","m":"Formally direct the audience to something.","r":"F","e":["I'd like to draw your attention to the trend on slide four.","Look at this."]},
-{"id":"n26","c":"present","p":"This is where it gets interesting.","m":"Build curiosity before a key point.","r":"N","e":["This is where it gets interesting: returns rose as risk fell.","This is where the story gets interesting."]},
-{"id":"n27","c":"present","p":"The numbers speak for themselves.","m":"The data proves the point without explanation.","r":"N","e":["Twelve months, zero sanctions — the numbers speak for themselves.","Four goals to nil. The numbers speak for themselves."]},
-{"id":"n28","c":"present","p":"Let me put that in perspective.","m":"Compare something to help people grasp its size.","r":"N","e":["Let me put that in perspective: it is twice last year's total.","To put it in perspective, that's a month's rent."]},
-{"id":"n29","c":"present","p":"With that in mind,…","m":"Considering what was just said.","r":"N","e":["With that in mind, I propose three actions.","With that in mind, let's leave early."]},
-{"id":"n30","c":"diplo","p":"I take your point, but…","m":"Acknowledge someone's view before disagreeing.","r":"F","e":["I take your point on cost, but the regulatory risk is higher.","I take your point, but I still prefer rice."]},
-{"id":"n31","c":"diplo","p":"With respect, I see it differently.","m":"Disagree politely with someone senior.","r":"F","e":["With respect, sir, I see it differently.","With respect, I don't think that's fair."]},
-{"id":"n32","c":"diplo","p":"Let's agree to disagree.","m":"Accept that you hold different views and move on.","r":"N","e":["On this one, let's agree to disagree and record both positions.","Arsenal or Chelsea? Let's agree to disagree."]},
-{"id":"n33","c":"diplo","p":"I'd gently push back on that.","m":"Politely resist an idea.","r":"N","e":["I'd gently push back on that timeline; it leaves no room for review.","I'd push back on that — we went last week."]},
-{"id":"n34","c":"diplo","p":"Could I offer a different perspective?","m":"Ask permission before challenging a view.","r":"F","e":["Could I offer a different perspective on the investor's complaint?","Can I see it another way?"]},
-{"id":"n35","c":"diplo","p":"That's a fair challenge.","m":"Acknowledge a valid objection.","r":"N","e":["That's a fair challenge; let me explain our basis.","Fair challenge — I'll prove it."]},
-{"id":"n36","c":"diplo","p":"Let's not get ahead of ourselves.","m":"Don't act or assume too early.","r":"N","e":["We have interest, not a mandate — let's not get ahead of ourselves.","He said hello. Let's not get ahead of ourselves."]},
-{"id":"n37","c":"diplo","p":"I'm not in a position to commit to that today.","m":"Decline firmly without saying no outright.","r":"F","e":["I'm not in a position to commit to that today, but I will revert by Friday.","I can't promise that today."],"t":"“Revert” in Nigerian business English means “reply”; international readers may expect “get back to you”."},
-{"id":"n38","c":"diplo","p":"read the room","m":"Sense the mood of a group and adapt.","r":"N","e":["Read the room before raising the budget issue.","He didn't read the room — wrong joke."]},
-{"id":"n39","c":"diplo","p":"walk on eggshells","m":"Be extremely careful not to upset someone.","r":"N","e":["Staff walk on eggshells around the new director.","I'm tired of walking on eggshells."]},
-{"id":"n40","c":"diplo","p":"bite the bullet","m":"Face something unpleasant that can't be avoided.","r":"N","e":["We must bite the bullet and restate the accounts.","I'll bite the bullet and see the dentist."]},
-{"id":"n41","c":"diplo","p":"clear the air","m":"Talk openly to remove tension.","r":"N","e":["A short meeting to clear the air would help both teams.","Let's clear the air before Eid."]},
-{"id":"n42","c":"social","p":"Long time no see — what have you been up to?","m":"A friendly greeting after a long gap.","r":"C","e":["Long time no see! What have you been up to?","Ah, long time no see!"]},
-{"id":"n43","c":"social","p":"I'll let you get on.","m":"A polite way to end a conversation.","r":"C","e":["I know you're busy, so I'll let you get on.","Anyway, I'll let you get on."]},
-{"id":"n44","c":"social","p":"It's been a pleasure catching up.","m":"A warm way to close a chat with someone you know.","r":"N","e":["It's been a pleasure catching up — let's not leave it so long.","Great catching up!"]},
-{"id":"n45","c":"social","p":"You've outdone yourself.","m":"Praise: this is even better than usual.","r":"C","e":["This report is excellent — you've outdone yourself.","The jollof is amazing — you've outdone yourself."]},
-{"id":"n46","c":"social","p":"I'm all ears.","m":"I'm listening fully.","r":"C","e":["You have a proposal? I'm all ears.","Tell me everything — I'm all ears."]},
-{"id":"n47","c":"social","p":"Fair enough.","m":"That's reasonable; I accept it.","r":"C","e":["Fair enough — we'll do it your way.","You're tired? Fair enough."]},
-{"id":"n48","c":"social","p":"That's a weight off my mind.","m":"I'm relieved.","r":"C","e":["The SEC accepted our filing — that's a weight off my mind.","You arrived safely — a weight off my mind."]},
-{"id":"n49","c":"social","p":"I'm running a bit behind.","m":"I'm late.","r":"C","e":["Apologies, I'm running a bit behind — ten minutes.","Running a bit behind, start without me."]},
-{"id":"n50","c":"social","p":"Let's play it by ear.","m":"Decide as things happen, without a fixed plan.","r":"C","e":["We'll play it by ear and adjust after the first session.","Weekend plans? Let's play it by ear."]},
-{"id":"n51","c":"social","p":"Don't mention it.","m":"A warm reply to thanks.","r":"C","e":["Thank you for covering — “Don't mention it.”","Don't mention it, anytime."]},
-{"id":"n52","c":"social","p":"Make yourself at home.","m":"Welcome a guest to relax.","r":"C","e":["Please, make yourself at home while I fetch the documents.","Make yourself at home!"]},
-{"id":"n53","c":"idiom","p":"the tip of the iceberg","m":"A small visible part of a much bigger problem.","r":"N","e":["These two complaints may be the tip of the iceberg.","That bill is just the tip of the iceberg."]},
-{"id":"n54","c":"idiom","p":"a double-edged sword","m":"Something with both benefits and dangers.","r":"N","e":["Rapid growth is a double-edged sword for compliance.","Social media is a double-edged sword for kids."]},
-{"id":"n55","c":"idiom","p":"back to the drawing board","m":"Start planning again after a failure.","r":"N","e":["The regulator rejected the structure, so it's back to the drawing board.","The cake failed — back to the drawing board."]},
-{"id":"n56","c":"idiom","p":"burn the midnight oil","m":"Work late into the night.","r":"N","e":["The team burned the midnight oil to meet the filing deadline.","I burned the midnight oil on that app."]},
-{"id":"n57","c":"idiom","p":"cut corners","m":"Do something cheaply or carelessly, ignoring rules.","r":"N","e":["We will not cut corners on KYC.","Don't cut corners on the roof."]},
-{"id":"n58","c":"idiom","p":"a blessing in disguise","m":"A setback that turns out well.","r":"N","e":["Losing that client was a blessing in disguise.","The cancelled flight was a blessing in disguise."]},
-{"id":"n59","c":"idiom","p":"hit the ground running","m":"Start working effectively immediately.","r":"N","e":["I'm ready to hit the ground running from day one.","New school? He hit the ground running."]},
-{"id":"n60","c":"idiom","p":"on thin ice","m":"In a risky or precarious position.","r":"N","e":["After two late filings, we are on thin ice with the regulator.","You're on thin ice, young man."]},
-{"id":"n61","c":"idiom","p":"The writing is on the wall.","m":"Signs clearly show something bad will happen.","r":"N","e":["With falling volumes, the writing is on the wall for that product.","The writing's on the wall for that old car."]},
-{"id":"n62","c":"idiom","p":"barking up the wrong tree","m":"Looking for a cause or answer in the wrong place.","r":"C","e":["If you blame operations, you're barking up the wrong tree.","Asking me for money? Wrong tree."]},
-{"id":"n63","c":"idiom","p":"a drop in the ocean","m":"Too small to make a difference.","r":"N","e":["Our donation is a drop in the ocean, but it matters.","Ten naira? A drop in the ocean."]},
-{"id":"n64","c":"idiom","p":"The ball is in your court.","m":"It's your turn to act or decide.","r":"N","e":["We've sent our proposal; the ball is in your court.","I apologised. Ball's in her court."]},
-{"id":"n65","c":"idiom","p":"go the extra mile","m":"Do more than is expected.","r":"N","e":["Our team goes the extra mile for investors.","He always goes the extra mile for his mum."]},
-{"id":"n66","c":"idiom","p":"between a rock and a hard place","m":"Facing two bad choices.","r":"N","e":["We are between a rock and a hard place: delay or overspend.","Between a rock and a hard place this month."]},
-{"id":"n67","c":"idiom","p":"Rome wasn't built in a day.","m":"Great things take time.","r":"N","e":["A compliance culture takes years — Rome wasn't built in a day.","Keep practising your English; Rome wasn't built in a day."]},
-{"id":"n68","c":"wisdom","p":"We are what we repeatedly do. Excellence, then, is not an act but a habit.","m":"Habits, not single acts, define us.","r":"F","e":["Daily practice matters: excellence is not an act but a habit.","Five minutes daily — that's how excellence becomes a habit."],"s":"Will Durant, summarising Aristotle"},
-{"id":"n69","c":"wisdom","p":"The best of you are those who are best in character.","m":"Character is the true measure of a person.","r":"F","e":["In hiring, remember: the best of you are those best in character.","Be kind, boys — the best are the best in character."],"s":"Hadith, Sahih al-Bukhari"},
-{"id":"n70","c":"wisdom","p":"Let him speak good or remain silent.","m":"Say what is beneficial, or say nothing.","r":"F","e":["Before replying to that email, recall: speak good or remain silent.","If you can't say something kind, stay quiet."],"s":"Hadith, al-Bukhari and Muslim"},
-{"id":"n71","c":"wisdom","p":"Well done is better than well said.","m":"Actions count more than words.","r":"N","e":["Our results will speak; well done is better than well said.","Less talk, more work."],"s":"Benjamin Franklin"},
-{"id":"n72","c":"wisdom","p":"The single biggest problem in communication is the illusion that it has taken place.","m":"We often think we've been understood when we haven't.","r":"F","e":["Confirm in writing — the biggest problem in communication is the illusion that it happened.","Did she really hear you?"],"s":"William H. Whyte (often credited to George Bernard Shaw)"},
-{"id":"n73","c":"wisdom","p":"If you can't explain it simply, you don't understand it well enough.","m":"Clarity proves understanding.","r":"N","e":["Explain the sukuk to a ten-year-old; if you can't, you don't understand it well enough.","Explain it simply."],"s":"Commonly attributed to Albert Einstein"},
-{"id":"n74","c":"wisdom","p":"Measure twice, cut once.","m":"Check carefully before acting.","r":"N","e":["Review the letter again before sending — measure twice, cut once.","Measure twice, cut once, boys."]},
-{"id":"n75","c":"wisdom","p":"When the music changes, so does the dance.","m":"Adapt when circumstances change.","r":"N","e":["The regulator has new rules; when the music changes, so does the dance.","New school, new habits."],"s":"Hausa proverb"},
-{"id":"n76","c":"wisdom","p":"If you want to go fast, go alone; if you want to go far, go together.","m":"Collaboration is slower but lasts longer.","r":"N","e":["This programme needs every unit; if we want to go far, we go together.","Let's do the project together."],"s":"African proverb"},
-{"id":"n77","c":"wisdom","p":"Until the lion learns to write, every story will glorify the hunter.","m":"History favours whoever tells it.","r":"F","e":["Document your own achievements — until the lion learns to write, every story glorifies the hunter.","Tell your own story."],"s":"African proverb, popularised by Chinua Achebe"},
-{"id":"n78","c":"wisdom","p":"When the roots are deep, there is no reason to fear the wind.","m":"Strong foundations give security in hard times.","r":"N","e":["Strong governance is our root; we need not fear the wind.","Raise them with deep roots."],"s":"African proverb"},
-{"id":"n79","c":"link","p":"That said,…","m":"Introduces a contrast after a point.","r":"N","e":["The results are strong. That said, costs need attention.","It's expensive. That said, it's worth it."]},
-{"id":"n80","c":"link","p":"By the same token","m":"For the same reason; similarly.","r":"F","e":["Investors expect transparency; by the same token, they must disclose their source of funds.","You want trust; by the same token, give it."]},
-{"id":"n81","c":"link","p":"Be that as it may","m":"Even if that is true.","r":"F","e":["The deadline is tight. Be that as it may, we must comply.","Be that as it may, we're going."]},
-{"id":"n82","c":"link","p":"Notwithstanding","m":"In spite of.","r":"F","e":["Notwithstanding the delay, the transaction closed successfully.","Notwithstanding the rain, we went."]},
-{"id":"n83","c":"link","p":"In light of","m":"Because of; considering.","r":"F","e":["In light of the new circular, we have revised our procedures.","In light of the traffic, leave early."]},
-{"id":"n84","c":"link","p":"To that end","m":"In order to achieve that goal.","r":"F","e":["We aim to be best in class. To that end, we have hired two analysts.","I want to be fit. To that end, I walk daily."]},
-{"id":"n85","c":"link","p":"By and large","m":"On the whole; mostly.","r":"N","e":["By and large, staff have embraced the new process.","By and large, the trip went well."]},
-{"id":"n86","c":"link","p":"not least because","m":"Partly and importantly because.","r":"F","e":["The deal matters, not least because it opens the northern market.","I love Abuja, not least because of the weather."]},
-{"id":"n87","c":"link","p":"Which brings me to my next point.","m":"A smooth transition between ideas.","r":"N","e":["Costs are rising, which brings me to my next point: pricing.","Which brings me to dinner."]},
-{"id":"n88","c":"link","p":"In a nutshell","m":"In summary, very briefly.","r":"N","e":["In a nutshell, we are compliant, profitable and growing.","In a nutshell, it was a great day."]},
-{"id":"n89","c":"link","p":"On the flip side","m":"Looking at the opposite aspect.","r":"C","e":["Higher yield; on the flip side, more risk.","On the flip side, we'll save time."]}
+{
+"id": "m1",
+"mine": 1,
+"c": "wisdom",
+"p": "Begin with the end in mind",
+"m": "Start any task with a clear picture of the result you want.",
+"r": "N",
+"e": [
+"Before we draft the programme, let us begin with the end in mind: what must the regulator see by December?",
+"Begin with the end in mind — where do you want the boys to be in five years?"
+],
+"s": "Stephen R. Covey, The 7 Habits of Highly Effective People"
+},
+{
+"id": "m2",
+"mine": 1,
+"c": "idiom",
+"p": "wear many hats",
+"h": "A man of many hats",
+"m": "To hold several roles or responsibilities at the same time.",
+"r": "N",
+"e": [
+"As Compliance Officer and Strategy Lead, I wear many hats in this firm.",
+"My uncle is a man of many hats — engineer, farmer and community leader."
+],
+"t": "The standard idiom is “wear many hats”. “A man of many hats” works as a description of a person."
+},
+{
+"id": "m3",
+"mine": 1,
+"c": "wisdom",
+"p": "Wasting time is spiritual theft.",
+"m": "Idle time robs the soul of what it could have gained.",
+"r": "N",
+"e": [
+"I remind my team that wasting time is spiritual theft, not just poor productivity.",
+"Scrolling for two hours? Wasting time is spiritual theft, my friend."
+]
+},
+{
+"id": "m4",
+"mine": 1,
+"c": "wisdom",
+"p": "Wasting time is worse than death, for death cuts you off from this world, while wasting time cuts you off from Allah.",
+"h": "Ibn Qayyum: wasting is worst than death…",
+"m": "Lost time costs more than life itself, because it costs your nearness to Allah.",
+"r": "F",
+"e": [
+"Ibn al-Qayyim taught that wasting time is worse than death — a sobering thought for any planner.",
+"When I feel lazy, I recall that wasting time is worse than death."
+],
+"t": "Spell it Ibn al-Qayyim. Use “worse than” (comparing two things), not “worst than”.",
+"s": "Ibn al-Qayyim al-Jawziyyah, al-Fawāʾid"
+},
+{
+"id": "m5",
+"mine": 1,
+"c": "wisdom",
+"p": "Don't chase time. Align with it.",
+"m": "Work in harmony with time and seasons rather than racing against them.",
+"r": "N",
+"e": [
+"We will not rush this fund launch; we will not chase time — we will align with it.",
+"Don't chase time, align with it: plan your day around the prayers."
+]
+},
+{
+"id": "m6",
+"mine": 1,
+"c": "wisdom",
+"p": "Advice given in public is a rebuke.",
+"h": "An advise given in public is a blame",
+"m": "Correcting someone in front of others shames them; counsel them privately.",
+"r": "F",
+"e": [
+"I will raise it with him privately; advice given in public is a rebuke.",
+"Don't correct your brother at the table — advice given in public is a rebuke."
+],
+"t": "“Advice” is the noun; “advise” is the verb. “Rebuke” is more precise than “blame”.",
+"s": "Attributed to Ali ibn Abi Talib; similar words are reported from Imam al-Shafiʿi"
+},
+{
+"id": "m7",
+"mine": 1,
+"c": "wisdom",
+"p": "Success is not to be pursued; it is to be attracted by the person you become.",
+"m": "Grow yourself, and success will come to you.",
+"r": "N",
+"e": [
+"Rather than chasing the promotion, focus on growth — success is attracted by the person you become.",
+"Jim Rohn said success is not pursued but attracted. That changed how I set goals."
+],
+"s": "Jim Rohn"
+},
+{
+"id": "m8",
+"mine": 1,
+"c": "wisdom",
+"p": "The best time to look for a job is when you don't need one.",
+"m": "Search from a position of strength, not desperation.",
+"r": "N",
+"e": [
+"I am building my profile now; the best time to look for a job is when you don't need one.",
+"Update your CV today — the best time to look is when you don't need to."
+]
+},
+{
+"id": "m9",
+"mine": 1,
+"c": "board",
+"p": "A team is only as strong as its weakest member.",
+"h": "A team is as strong as its weakest member",
+"m": "Overall performance is limited by the least capable part.",
+"r": "N",
+"e": [
+"Training must reach everyone; a team is only as strong as its weakest member.",
+"Help him catch up — a team is only as strong as its weakest member."
+],
+"t": "Add “only” — it gives the saying its force."
+},
+{
+"id": "m10",
+"mine": 1,
+"c": "board",
+"p": "You make your money when you buy.",
+"h": "If you don't know you made money on the day you buy it, then it was a bad deal",
+"m": "A good investment is visible at the price you pay, not hoped for later.",
+"r": "N",
+"e": [
+"The entry valuation is everything; you make your money when you buy.",
+"If you can't see the profit on the day you buy, it was a bad deal."
+],
+"t": "A well-known investing maxim, especially in property."
+},
+{
+"id": "m11",
+"mine": 1,
+"c": "wisdom",
+"p": "Opportunities don't happen. You create them.",
+"m": "Do not wait for chances; build them.",
+"r": "N",
+"e": [
+"We will not wait for mandates to arrive; opportunities don't happen — we create them.",
+"Stop waiting for a sign. Opportunities don't happen; you create them."
+],
+"s": "Chris Grosser"
+},
+{
+"id": "m12",
+"mine": 1,
+"c": "wisdom",
+"p": "The body is fed by the earth; the soul must be fed from beyond this world.",
+"h": "The body is made from this earth… your rooh is made from Jannah…",
+"m": "Food nourishes the body, but only remembrance of Allah nourishes the soul.",
+"r": "N",
+"e": [
+"We feed our bodies three times a day; the soul must be fed from beyond this world.",
+"You ate well today — but what did you feed your soul?"
+]
+},
+{
+"id": "m13",
+"mine": 1,
+"c": "wisdom",
+"p": "If you want to speak to Allah, pray. If you want Allah to speak to you, read the Qur'an.",
+"m": "Prayer is our speech to Allah; the Qur'an is His speech to us.",
+"r": "N",
+"e": [
+"I tell my sons: if you want to speak to Allah, pray; if you want Him to speak to you, read the Qur'an.",
+"Before deciding, I prayed and read the Qur'an — speaking, then listening."
+],
+"t": "Your note had a typo (“It you want”)."
+},
+{
+"id": "m14",
+"mine": 1,
+"c": "wisdom",
+"p": "a rule of divine reciprocity",
+"m": "What you give — mercy, forgiveness, help — Allah returns to you in kind.",
+"r": "F",
+"e": [
+"Ease the burden of the debtor; it is a rule of divine reciprocity that your burden will be eased.",
+"Forgive him. It's a rule of divine reciprocity."
+]
+},
+{
+"id": "m15",
+"mine": 1,
+"c": "wisdom",
+"p": "That's what shock does. It suspends reality.",
+"m": "In shock, people cannot yet accept or process what has happened.",
+"r": "N",
+"e": [
+"The staff were silent after the announcement; that's what shock does — it suspends reality.",
+"She kept laughing at the news. That's what shock does."
+]
+},
+{
+"id": "m16",
+"mine": 1,
+"c": "wisdom",
+"p": "Trials are tied to what we say.",
+"h": "Tests are very much connected to what one says",
+"m": "Careless words can invite hardship, so guard your tongue.",
+"r": "N",
+"e": [
+"Avoid boasting that nothing can go wrong; trials are tied to what we say.",
+"Don't say “this will never happen to me” — trials are tied to our words."
+],
+"t": "Echoes the Arabic saying al-balāʾ muwakkal bil-manṭiq."
+},
+{
+"id": "m17",
+"mine": 1,
+"c": "wisdom",
+"p": "If you tell the truth, you don't have to remember anything.",
+"m": "Honesty is simple; lies need constant memory.",
+"r": "N",
+"e": [
+"In regulatory correspondence, consistency comes naturally if you tell the truth.",
+"Just tell her what happened — if you tell the truth, you don't have to remember anything."
+],
+"s": "Mark Twain"
+},
+{
+"id": "m18",
+"mine": 1,
+"c": "board",
+"p": "reach out to",
+"h": "They will usually outreach to many companies",
+"m": "To contact someone, often to offer or ask for help.",
+"r": "N",
+"e": [
+"They will usually reach out to several companies before choosing a manager.",
+"I'll reach out to him after Jumu'ah."
+],
+"t": "“Outreach” is a noun (an outreach programme). The verb is “reach out to”."
+},
+{
+"id": "m19",
+"mine": 1,
+"c": "board",
+"p": "if our assumptions hold",
+"h": "…if you hit your assumptions…",
+"m": "If the conditions we expected turn out to be true.",
+"r": "F",
+"e": [
+"If our assumptions hold, the fund will reach break-even in the third quarter.",
+"If my assumptions hold, I'll be home by six."
+],
+"t": "You hit targets; assumptions hold, or prove correct."
+},
+{
+"id": "m20",
+"mine": 1,
+"c": "board",
+"p": "hands-on / hands-off",
+"m": "Closely involved in the detail / leaving others to handle it.",
+"r": "N",
+"e": [
+"The CEO is hands-on with strategy but hands-off with day-to-day operations.",
+"I'm a hands-on father, even from a distance."
+]
+},
+{
+"id": "m21",
+"mine": 1,
+"c": "board",
+"p": "keep the lights on",
+"m": "Keep a business or effort running at a basic level.",
+"r": "N",
+"e": [
+"This advisory mandate keeps the lights on while the new fund grows.",
+"My side job just keeps the lights on."
+]
+},
+{
+"id": "m22",
+"mine": 1,
+"c": "present",
+"p": "The jobs of the future have arrived early.",
+"m": "Changes we expected later are already here.",
+"r": "N",
+"e": [
+"With AI in every office, the jobs of the future have arrived early.",
+"My son codes at ten. The jobs of the future have arrived early."
+]
+},
+{
+"id": "m23",
+"mine": 1,
+"c": "idiom",
+"p": "a smoking gun",
+"m": "Clear, undeniable proof of wrongdoing.",
+"r": "N",
+"e": [
+"Even if we never find the smoking gun, the pattern of transactions is troubling.",
+"No smoking gun yet, but someone ate my suya."
+]
+},
+{
+"id": "m24",
+"mine": 1,
+"c": "idiom",
+"p": "throw the baby out with the bathwater",
+"m": "Discard something valuable while getting rid of what is bad.",
+"r": "N",
+"e": [
+"Let us fix the weak controls without throwing the baby out with the bathwater.",
+"The app has bugs, but don't throw the baby out with the bathwater."
+]
+},
+{
+"id": "m25",
+"mine": 1,
+"c": "board",
+"p": "a race to the bottom",
+"m": "Competition in which rivals keep lowering standards or prices, harming everyone.",
+"r": "N",
+"e": [
+"Cutting fees to win mandates is a race to the bottom.",
+"These cheap contractors are in a race to the bottom on quality."
+]
+},
+{
+"id": "m26",
+"mine": 1,
+"c": "wisdom",
+"p": "The absence of desire leaves one free to pursue other things.",
+"m": "When you want less, you gain freedom for what matters.",
+"r": "N",
+"e": [
+"Contentment is strategic: the absence of desire leaves one free to pursue other things.",
+"I stopped craving a new car — the absence of desire freed me."
+]
+},
+{
+"id": "m27",
+"mine": 1,
+"c": "idiom",
+"p": "Some things need a jolt to come alive.",
+"h": "When a baby is born, it needs to be shaken to become alive",
+"m": "Change often needs a sudden push to begin.",
+"r": "N",
+"e": [
+"The unit was dormant for a year; it needed a jolt to come alive.",
+"Our family group chat needed a jolt to come alive."
+],
+"t": "Keep this one figurative — the image is a newborn's first cry."
+},
+{
+"id": "m28",
+"mine": 1,
+"c": "idiom",
+"p": "lick someone's boots",
+"h": "You have been leaking his boots…",
+"m": "To flatter someone powerful in a servile way.",
+"r": "C",
+"e": [
+"He has been licking the director's boots for months.",
+"Stop licking his boots — just do good work."
+],
+"t": "“Lick”, not “leak”. Someone who does this is a “bootlicker”. It is insulting, so avoid it in formal settings."
+},
+{
+"id": "m29",
+"mine": 1,
+"c": "idiom",
+"p": "The conspiracy has been growing.",
+"m": "A secret plan is gaining people or momentum.",
+"r": "N",
+"e": [
+"Behind the scenes, the conspiracy has been growing.",
+"The kids are whispering again — the conspiracy has been growing."
+]
+},
+{
+"id": "m30",
+"mine": 1,
+"c": "social",
+"p": "turn heads",
+"m": "To attract attention or admiration.",
+"r": "C",
+"e": [
+"Our sukuk structure turned heads at the conference.",
+"He was turning heads in that agbada."
+]
+},
+{
+"id": "m31",
+"mine": 1,
+"c": "board",
+"p": "value-chain investment",
+"m": "Investing across the stages that take a product from raw material to customer.",
+"r": "F",
+"e": [
+"We favour value-chain investment in agriculture: inputs, processing and distribution.",
+"Instead of one farm, think value chain — storage, transport, sales."
+]
+},
+{
+"id": "m32",
+"mine": 1,
+"c": "wisdom",
+"p": "There are 360 degrees, so why stick to just one?",
+"m": "Look at problems from every angle.",
+"r": "N",
+"e": [
+"Before we decide, remember there are 360 degrees — why stick to just one view?",
+"Try another approach. There are 360 degrees!"
+],
+"s": "Zaha Hadid"
+},
+{
+"id": "m33",
+"mine": 1,
+"c": "wisdom",
+"p": "You cannot overtake fifteen cars in sunny weather, but you can when it is raining.",
+"m": "Hard times create openings for the prepared and the bold.",
+"r": "N",
+"e": [
+"This downturn is our rain: you cannot overtake fifteen cars in sunny weather.",
+"Rough season? That's when you overtake."
+],
+"s": "Ayrton Senna"
+},
+{
+"id": "m34",
+"mine": 1,
+"c": "board",
+"p": "guardrails",
+"m": "Limits that keep action safe without stopping it.",
+"r": "N",
+"e": [
+"The policy sets clear guardrails for related-party transactions.",
+"Give the kids freedom, but with guardrails."
+]
+},
+{
+"id": "m35",
+"mine": 1,
+"c": "wisdom",
+"p": "Pressure doesn't always create diamonds; sometimes it creates cracks.",
+"m": "Stress can break people as easily as it strengthens them.",
+"r": "N",
+"e": [
+"We need realistic deadlines; pressure doesn't always create diamonds.",
+"Rest a little — pressure sometimes creates cracks, not diamonds."
+]
+},
+{
+"id": "m36",
+"mine": 1,
+"c": "idiom",
+"p": "practise what you preach",
+"h": "Practicing your key preach",
+"m": "Do what you tell others to do.",
+"r": "N",
+"e": [
+"As Compliance Officer, I must practise what I preach on disclosures.",
+"You tell the kids to sleep early — practise what you preach!"
+]
+},
+{
+"id": "m37",
+"mine": 1,
+"c": "social",
+"p": "a broken home",
+"h": "Broken family",
+"m": "A family split by divorce, separation or conflict.",
+"r": "N",
+"e": [
+"Many of the children in the programme come from broken homes.",
+"He grew up in a broken home but turned out kind."
+],
+"t": "“Broken home” is the more common phrase; “broken family” is also understood."
+},
+{
+"id": "m38",
+"mine": 1,
+"c": "link",
+"p": "in an instant",
+"m": "Immediately; in a very short time.",
+"r": "N",
+"e": [
+"A reputation built over years can be lost in an instant.",
+"The rain came in an instant."
+]
+},
+{
+"id": "m39",
+"mine": 1,
+"c": "wisdom",
+"p": "When the rich think about the poor, they have poor ideas.",
+"m": "Policies made far from people's reality usually fail them.",
+"r": "N",
+"e": [
+"Talk to the beneficiaries; when the rich think about the poor, they have poor ideas.",
+"Ask the market women themselves — outsiders have poor ideas about the poor."
+],
+"s": "Commonly attributed to Eva Perón"
+},
+{
+"id": "m40",
+"mine": 1,
+"c": "idiom",
+"p": "dip a toe in the water",
+"m": "Try something cautiously before committing fully.",
+"r": "N",
+"e": [
+"Many first-time investors have dipped a toe in the water and may be ready to invest more.",
+"I'm just dipping a toe in the water with coding."
+]
+},
+{
+"id": "m41",
+"mine": 1,
+"c": "idiom",
+"p": "kick the tyres",
+"m": "Inspect something carefully before committing to it.",
+"r": "N",
+"e": [
+"It is good to have someone come in periodically to kick the tyres and confirm all is well.",
+"Let me kick the tyres on this car before we pay."
+],
+"t": "British spelling “tyres”; American “tires”."
+},
+{
+"id": "m42",
+"mine": 1,
+"c": "idiom",
+"p": "He won't let you walk away with a branch without leaves.",
+"h": "…wake away with a branch without leaves",
+"m": "He makes sure you never leave empty-handed.",
+"r": "C",
+"e": [
+"Visit the Chairman — he won't let you walk away with a branch without leaves.",
+"My mother won't let you walk away with a branch without leaves."
+],
+"t": "“Walk away”, not “wake away”."
+},
+{
+"id": "m43",
+"mine": 1,
+"c": "idiom",
+"p": "a bloody nose",
+"m": "A painful defeat or setback.",
+"r": "N",
+"e": [
+"The party has not yet recovered from the bloody nose of the last election.",
+"Arsenal took a bloody nose at Anfield."
+]
+},
+{
+"id": "m44",
+"mine": 1,
+"c": "board",
+"p": "The burden of proof is on…",
+"m": "That party must prove its claim.",
+"r": "F",
+"e": [
+"The burden of proof is on the complainant to show the loss was caused by us.",
+"You say it was me? The burden of proof is on you."
+]
+},
+{
+"id": "m45",
+"mine": 1,
+"c": "present",
+"p": "take it to the next level",
+"m": "Improve something significantly.",
+"r": "N",
+"e": [
+"This planner takes the to-do list to the next level.",
+"Let's take our Sunday football to the next level."
+]
+},
+{
+"id": "m46",
+"mine": 1,
+"c": "wisdom",
+"p": "Blind belief is the death of reason.",
+"h": "Belief is the death of reason…",
+"m": "Accepting things without thought kills good judgement.",
+"r": "N",
+"e": [
+"Test every rumour; blind belief is the death of reason.",
+"Don't forward that message without checking."
+],
+"t": "Usually phrased with “blind” — faith with understanding is a different thing."
+},
+{
+"id": "m47",
+"mine": 1,
+"c": "social",
+"p": "I implored him to …, but he would not.",
+"m": "Implore = to beg earnestly.",
+"r": "F",
+"e": [
+"I implored him to reconsider, but he would not.",
+"I implored him to visit, but he would not."
+]
+},
+{
+"id": "m48",
+"mine": 1,
+"c": "diplo",
+"p": "A smart commander does not abandon a defensive advantage.",
+"m": "Don't give up a strong position without good reason.",
+"r": "N",
+"e": [
+"We hold the stronger contract; a smart commander does not abandon a defensive advantage.",
+"You have the high ground in this argument — keep it."
+]
+},
+{
+"id": "m49",
+"mine": 1,
+"c": "social",
+"p": "I figured you'd be hungry.",
+"h": "I figured you are hungry",
+"m": "I guessed you would be hungry.",
+"r": "C",
+"e": [
+"I figured you'd be hungry, so I ordered lunch for the team.",
+"I figured you'd be hungry after the trip."
+],
+"t": "After a past tense (“figured”), shift the next verb back: “you'd be” or “you were”."
+},
+{
+"id": "m50",
+"mine": 1,
+"c": "social",
+"p": "I hope your journey was trouble-free.",
+"m": "A polite welcome to a traveller.",
+"r": "F",
+"e": [
+"Welcome to Abuja, sir. I hope your journey was trouble-free.",
+"Welcome! I hope the journey wasn't too stressful."
+]
+},
+{
+"id": "m51",
+"mine": 1,
+"c": "social",
+"p": "without breaking a sweat",
+"m": "Easily, with no visible effort.",
+"r": "C",
+"e": [
+"She handled the audit without breaking a sweat.",
+"How do you climb all those steps without breaking a sweat?"
+]
+},
+{
+"id": "m52",
+"mine": 1,
+"c": "social",
+"p": "Men can be fickle, but birds I always trust.",
+"m": "Fickle = changeable and unreliable.",
+"r": "N",
+"e": [
+"Market sentiment is fickle; fundamentals are not.",
+"Men can be fickle, but birds I always trust."
+]
+},
+{
+"id": "m53",
+"mine": 1,
+"c": "present",
+"p": "Does that only come for the wicked and leave the decent behind?",
+"m": "A rhetorical question that challenges an assumption.",
+"r": "F",
+"e": [
+"Hardship — does it only come for the wicked and leave the decent behind?",
+"Bad luck doesn't only come for the wicked."
+]
+},
+{
+"id": "m54",
+"mine": 1,
+"c": "present",
+"p": "Now our story makes a time jump…",
+"m": "A storyteller's transition to a later point.",
+"r": "N",
+"e": [
+"Now our story makes a time jump to 2025, when the fund was licensed.",
+"Now our story makes a time jump — ten years later, the boy is an engineer."
+]
+},
+{
+"id": "m55",
+"mine": 1,
+"c": "idiom",
+"p": "put the cart before the horse",
+"m": "Do things in the wrong order.",
+"r": "N",
+"e": [
+"Hiring staff before securing the licence would be putting the cart before the horse.",
+"Buying furniture before the house? That's the cart before the horse."
+]
+},
+{
+"id": "m56",
+"mine": 1,
+"c": "social",
+"p": "at your earliest convenience / whenever suits you",
+"h": "Your convenience is what am looking for",
+"m": "Polite ways to let someone choose the time.",
+"r": "F",
+"e": [
+"Kindly let us have your response at your earliest convenience.",
+"Let's meet whenever suits you."
+],
+"t": "“Your convenience is what I am looking for” sounds unusual. “I'll work around your schedule” is natural."
+},
+{
+"id": "m57",
+"mine": 1,
+"c": "diplo",
+"p": "read nonverbal cues",
+"m": "Understand body language, tone and expression.",
+"r": "N",
+"e": [
+"In negotiations, learn to read nonverbal cues — the pause before a yes.",
+"We have learned to read cues that are nonverbal."
+]
+},
+{
+"id": "m58",
+"mine": 1,
+"c": "wisdom",
+"p": "If you won't put in the work, keep the target small.",
+"h": "If you will not raise the work, then keep the target small",
+"m": "Ambition must match effort.",
+"r": "N",
+"e": [
+"Big targets need big effort; if we won't put in the work, keep the target small.",
+"You want an A? Then put in the work."
+]
+},
+{
+"id": "m59",
+"mine": 1,
+"c": "idiom",
+"p": "Don't let your mouth overload your back.",
+"m": "Don't promise more than you can carry.",
+"r": "C",
+"e": [
+"Be careful with commitments to the client — don't let your mouth overload your back.",
+"Don't let your mouth overload your back."
+],
+"t": "Similar English idiom: “Don't let your mouth write a cheque your body can't cash.”"
+},
+{
+"id": "m60",
+"mine": 1,
+"c": "wisdom",
+"p": "The function of money is to buy time.",
+"m": "Money's real value is freedom over how you spend your time.",
+"r": "N",
+"e": [
+"Our savings plan is really a time plan; the function of money is to buy time.",
+"I paid for the cleaner — money buys time."
+]
+},
+{
+"id": "m61",
+"mine": 1,
+"c": "present",
+"p": "The first rule of scale is to solve a big problem; the second, to know how to distribute the solution; the third, to know how to collect your money.",
+"m": "Scaling needs a big problem, distribution and collection.",
+"r": "N",
+"e": [
+"Before we pitch, check the three rules of scale: problem, distribution, collection.",
+"Great idea — but how will you collect your money?"
+]
+},
+{
+"id": "m62",
+"mine": 1,
+"c": "board",
+"p": "Needs far exceed available resources.",
+"m": "Demand is much greater than what we have.",
+"r": "F",
+"e": [
+"Across the region, needs far exceed available resources.",
+"Everyone wants the car this weekend — needs far exceed resources!"
+]
+},
+{
+"id": "m63",
+"mine": 1,
+"c": "present",
+"p": "The cost of our inaction will be measured in…",
+"m": "A powerful opener that warns what doing nothing will cost.",
+"r": "F",
+"e": [
+"The cost of our inaction will be measured in sanctions and lost trust.",
+"The cost of our inaction will be measured in the landmines we step on."
+]
+},
+{
+"id": "m64",
+"mine": 1,
+"c": "present",
+"p": "The modern environment doesn't reward contemplation. It rewards speed, emotion and conformity.",
+"m": "Today's world favours quick reactions over deep thought.",
+"r": "N",
+"e": [
+"Board decisions need time; the modern environment rewards speed, not contemplation.",
+"Put the phone down. The modern world doesn't reward thinking."
+]
+},
+{
+"id": "m65",
+"mine": 1,
+"c": "present",
+"p": "the manufacturing of consent",
+"m": "Shaping public opinion so people agree without understanding.",
+"r": "F",
+"e": [
+"Advertising can become the manufacturing of consent.",
+"When people agree without understanding, they are easy to manage and easier to deceive."
+],
+"s": "From Herman and Chomsky's book Manufacturing Consent, after Walter Lippmann"
+},
+{
+"id": "m66",
+"mine": 1,
+"c": "present",
+"p": "The problem runs deep.",
+"m": "The issue has deep, underlying causes.",
+"r": "N",
+"e": [
+"The late filings are a symptom; the problem runs deep.",
+"It's not just the phone — the problem runs deep."
+]
+},
+{
+"id": "m67",
+"mine": 1,
+"c": "present",
+"p": "We take in about five times as much information as people did a few decades ago.",
+"h": "The average people processes 5x more information…",
+"m": "A striking statistic on information overload.",
+"r": "F",
+"e": [
+"According to neuroscientist Daniel Levitin, we take in five times as much information as in 1986.",
+"No wonder we're tired — five times more information!"
+],
+"t": "“The average person processes…” (singular). The name is Levitin.",
+"s": "Daniel Levitin"
+},
+{
+"id": "m68",
+"mine": 1,
+"c": "wisdom",
+"p": "Whenever the people are well informed, they can be trusted with their own government.",
+"m": "An informed public governs itself wisely.",
+"r": "F",
+"e": [
+"Transparency matters: whenever the people are well informed, they can be trusted with their own government.",
+"Explain the decision — informed people can be trusted."
+],
+"s": "Thomas Jefferson"
+},
+{
+"id": "m69",
+"mine": 1,
+"c": "wisdom",
+"p": "When people can no longer tell truth from illusion, society decays.",
+"m": "Confusion between truth and falsehood ruins a society.",
+"r": "F",
+"e": [
+"Fake news is dangerous: when people can no longer tell truth from illusion, society decays.",
+"If no one knows what's true, everything falls apart."
+],
+"t": "Spelled Nietzsche. The quote is widely attributed to him but hard to source.",
+"s": "Commonly attributed to Friedrich Nietzsche"
+},
+{
+"id": "m70",
+"mine": 1,
+"c": "wisdom",
+"p": "Thinking is difficult; that's why most people judge.",
+"m": "Judging is the lazy substitute for thinking.",
+"r": "N",
+"e": [
+"Before we condemn the vendor, let's think — most people judge because thinking is difficult.",
+"Don't judge him so fast."
+],
+"s": "Commonly attributed to Carl Jung"
+},
+{
+"id": "m71",
+"mine": 1,
+"c": "diplo",
+"p": "Whoever shouts the loudest gets heard the most.",
+"m": "Noise, not merit, often wins attention.",
+"r": "N",
+"e": [
+"We must not assume that whoever yells the loudest deserves to be heard the most.",
+"In this house, the loudest child is not always right."
+]
+},
+{
+"id": "m72",
+"mine": 1,
+"c": "wisdom",
+"p": "What we need are not more facts, but more meaningful ways to interpret them.",
+"m": "Understanding matters more than information.",
+"r": "F",
+"e": [
+"Our reports have data; what we need is a meaningful way to interpret it.",
+"We don't need more facts — we need sense."
+],
+"s": "Commonly attributed to Neil Postman"
+},
+{
+"id": "m73",
+"mine": 1,
+"c": "wisdom",
+"p": "We are drowning in data but starved for sense.",
+"m": "Lots of information, little understanding.",
+"r": "N",
+"e": [
+"Our dashboards show everything; we are drowning in data but starved for sense.",
+"So many WhatsApp messages — drowning in data, starved for sense."
+],
+"t": "“Starved for”, not “fir”. It echoes John Naisbitt: “drowning in information but starved for knowledge”."
+},
+{
+"id": "m74",
+"mine": 1,
+"c": "wisdom",
+"p": "What you choose to focus on shapes who you become.",
+"m": "Attention forms character.",
+"r": "N",
+"e": [
+"Choose your team's priorities carefully; focus shapes who we become.",
+"Watch what you feed your mind."
+],
+"t": "“Choose” (present), not “chose”."
+},
+{
+"id": "m75",
+"mine": 1,
+"c": "idiom",
+"p": "no longer black and white",
+"m": "No longer simple or clear-cut.",
+"r": "N",
+"e": [
+"Once we saw the contracts, the situation was no longer black and white.",
+"Who's right? It's not black and white."
+]
+},
+{
+"id": "m76",
+"mine": 1,
+"c": "idiom",
+"p": "go through the roof",
+"h": "Household expenditure has hit the roof",
+"m": "Rise very sharply (prices, costs).",
+"r": "N",
+"e": [
+"Household expenditure has gone through the roof this year.",
+"Fuel prices have gone through the roof!"
+],
+"t": "Careful: “hit the roof” means to become very angry. Prices “go through the roof”."
+},
+{
+"id": "m77",
+"mine": 1,
+"c": "present",
+"p": "Although your ears are hearing me, I ask that you grant him your heart's attention.",
+"m": "A graceful way to ask an audience to listen deeply.",
+"r": "F",
+"e": [
+"As I introduce our guest: although your ears are hearing me, grant him your heart's attention.",
+"Listen with your heart, not just your ears."
+]
+},
+{
+"id": "m78",
+"mine": 1,
+"c": "link",
+"p": "as you'll come to see later in my presentation",
+"m": "Signposting that a point will be developed later.",
+"r": "F",
+"e": [
+"The risks are manageable, as you'll come to see later in my presentation.",
+"You'll see why later."
+]
+},
+{
+"id": "m79",
+"mine": 1,
+"c": "idiom",
+"p": "gather dust",
+"m": "Be neglected and unused.",
+"r": "N",
+"e": [
+"The policy was approved in 2023 and has gathered dust ever since.",
+"My publishing dream gathered dust for years."
+]
+},
+{
+"id": "m80",
+"mine": 1,
+"c": "social",
+"p": "I can't put my finger on it.",
+"h": "I can put my finger on it. But…",
+"m": "I can't identify exactly what is wrong.",
+"r": "C",
+"e": [
+"Something in the numbers feels off, but I can't put my finger on it.",
+"He's changed — I can't put my finger on it."
+],
+"t": "The idiom is almost always negative: “I can't put my finger on it.”"
+},
+{
+"id": "m81",
+"mine": 1,
+"c": "social",
+"p": "I feel blessed to have crossed paths with you.",
+"m": "A warm way to say meeting someone mattered.",
+"r": "N",
+"e": [
+"I feel blessed to have crossed paths with you during this programme.",
+"So glad our paths crossed!"
+],
+"t": "“Paths” — plural."
+},
+{
+"id": "m82",
+"mine": 1,
+"c": "board",
+"p": "think in trade-offs",
+"m": "Weigh what you gain against what you give up.",
+"r": "N",
+"e": [
+"Let's think through the framework of trade-offs: speed versus control.",
+"Every yes is a no to something else."
+]
+},
+{
+"id": "m83",
+"mine": 1,
+"c": "wisdom",
+"p": "Show off the inside of your house, not the outside.",
+"m": "Invest in substance, not appearances.",
+"r": "N",
+"e": [
+"Spend on systems and people, not branding alone — show off the inside of the house.",
+"Invest in your family, not in showing off."
+]
+},
+{
+"id": "m84",
+"mine": 1,
+"c": "wisdom",
+"p": "The best thing to spend money on is independence.",
+"m": "Savings buy freedom.",
+"r": "N",
+"e": [
+"Our reserve policy buys independence — the best thing money can buy.",
+"Save first — independence is the best purchase."
+]
+},
+{
+"id": "m85",
+"mine": 1,
+"c": "wisdom",
+"p": "There are two ways to get wealthier: earn more, or want less.",
+"h": "…sacrifice more or want less",
+"m": "Wealth grows from income or from contentment.",
+"r": "N",
+"e": [
+"Wealth has two levers: earn more, or want less.",
+"You can't earn more this month? Then want less."
+]
+},
+{
+"id": "m86",
+"mine": 1,
+"c": "wisdom",
+"p": "Things can compound slowly.",
+"m": "Small gains grow quietly into big results.",
+"r": "N",
+"e": [
+"Culture compounds slowly — expect results in years, not weeks.",
+"Read ten pages a day. It compounds."
+]
+},
+{
+"id": "m87",
+"mine": 1,
+"c": "wisdom",
+"p": "Self-control is empathy with your future self.",
+"m": "Discipline is kindness to who you will be.",
+"r": "N",
+"e": [
+"Budgeting is self-control, and self-control is empathy with your future self.",
+"Skip the extra plate — your future self will thank you."
+]
+},
+{
+"id": "m88",
+"mine": 1,
+"c": "social",
+"p": "a digital detox",
+"m": "A break from phones and screens.",
+"r": "C",
+"e": [
+"The retreat includes a weekend digital detox.",
+"I need a digital detox this Saturday."
+]
+},
+{
+"id": "m89",
+"mine": 1,
+"c": "board",
+"p": "If you're not the best option, say so and point them to a better fit.",
+"m": "Honesty builds trust even when you lose the sale.",
+"r": "N",
+"e": [
+"If we are not the right manager for this mandate, we will say so and point them to a better fit.",
+"I'm not the best mechanic for that — try Musa."
+]
+},
+{
+"id": "m90",
+"mine": 1,
+"c": "board",
+"p": "move the needle",
+"h": "Nothing moved the needle forward",
+"m": "Make a noticeable difference.",
+"r": "N",
+"e": [
+"None of the campaigns moved the needle on subscriptions.",
+"That small change really moved the needle."
+],
+"t": "“Move the needle” already means progress, so drop “forward”."
+},
+{
+"id": "m91",
+"mine": 1,
+"c": "board",
+"p": "Stop resisting change; start embracing it.",
+"h": "Stop resisting changes start empowering it",
+"m": "Welcome change rather than fighting it.",
+"r": "N",
+"e": [
+"To our staff: stop resisting change; start embracing it.",
+"New phone, new habits — embrace it."
+],
+"t": "“Change” here is uncountable; “embrace” fits better than “empower”."
+},
+{
+"id": "m92",
+"mine": 1,
+"c": "social",
+"p": "savour the moment",
+"h": "That's for the enjoyment of the moment",
+"m": "Enjoy the present fully.",
+"r": "C",
+"e": [
+"We hit our target — let's savour the moment before the next one.",
+"Put the camera down and savour the moment."
+]
+},
+{
+"id": "m93",
+"mine": 1,
+"c": "social",
+"p": "Your reputation precedes you.",
+"h": "Your reputation proceeds you",
+"m": "People have heard about you before meeting you.",
+"r": "N",
+"e": [
+"Mr Sule, your reputation precedes you — the SEC speaks well of your team.",
+"Your reputation precedes you, chef!"
+],
+"t": "“Precedes” (comes before), not “proceeds” (continues)."
+},
+{
+"id": "m94",
+"mine": 1,
+"c": "board",
+"p": "Your brand is what people say about you when you're not in the room.",
+"h": "…when you are not their",
+"m": "Reputation is what others say in your absence.",
+"r": "N",
+"e": [
+"Remember, our brand is what clients say about us when we are not in the room.",
+"Your brand is what people say when you're not there."
+],
+"t": "“There”, not “their”.",
+"s": "Jeff Bezos"
+},
+{
+"id": "m95",
+"mine": 1,
+"c": "link",
+"p": "This document is not meant to be read linearly.",
+"m": "Readers can jump to the parts they need (selective reading).",
+"r": "F",
+"e": [
+"This manual is not meant to be read linearly; use the index for selective reading.",
+"Skip to chapter five if you like."
+]
+},
+{
+"id": "m96",
+"mine": 1,
+"c": "wisdom",
+"p": "The ego feeds on attention and starves on patience.",
+"h": "The ego feeds on conscience, and staves on patience",
+"m": "Patience weakens pride; attention feeds it.",
+"r": "N",
+"e": [
+"Let the results speak; the ego feeds on attention and starves on patience.",
+"Be patient — it starves the ego."
+],
+"t": "“Starves”, not “staves”. Your note says “conscience”; “attention” is the likelier word, so check your source."
+},
+{
+"id": "m97",
+"mine": 1,
+"c": "wisdom",
+"p": "Personal transformation is the seed of collective renewal.",
+"m": "Society changes when individuals change.",
+"r": "F",
+"e": [
+"Our culture programme starts with each person: personal transformation is the seed of collective renewal.",
+"Change yourself first."
+]
+},
+{
+"id": "m98",
+"mine": 1,
+"c": "wisdom",
+"p": "What exhausts the mind most is endless calculation — judging the past, planning the future.",
+"m": "Overthinking drains you more than work does.",
+"r": "N",
+"e": [
+"Rest your mind; what exhausts it most is endless calculation.",
+"Stop replaying yesterday."
+],
+"t": "“Exhausts” — the subject “what” is singular."
+},
+{
+"id": "m99",
+"mine": 1,
+"c": "diplo",
+"p": "beyond the reach of reason",
+"m": "Impossible to persuade with logic.",
+"r": "F",
+"e": [
+"On this issue, he is beyond the reach of reason.",
+"Don't argue with him tonight — he's beyond reason."
+]
+},
+{
+"id": "m100",
+"mine": 1,
+"c": "wisdom",
+"p": "Only when the tide goes out do you discover who's been swimming naked.",
+"h": "Ita only when the tide is down…",
+"m": "Hard times expose those who took hidden risks.",
+"r": "N",
+"e": [
+"The downturn will show us who has been swimming naked.",
+"When money is tight, you see who was pretending."
+],
+"s": "Warren Buffett"
+},
+{
+"id": "m101",
+"mine": 1,
+"c": "idiom",
+"p": "the elephant in the room",
+"m": "An obvious problem nobody wants to mention.",
+"r": "N",
+"e": [
+"Let's talk about the elephant in the room: the delayed returns.",
+"The elephant in the room is who will pay."
+],
+"t": "“Let's talk” (let us), not “Let talk”."
+},
+{
+"id": "n1",
+"c": "board",
+"p": "For the avoidance of doubt",
+"m": "To make something completely clear.",
+"r": "F",
+"e": [
+"For the avoidance of doubt, the fund does not hold any interest-bearing instruments.",
+"For the avoidance of doubt, I'm not paying for dinner!"
+]
+},
+{
+"id": "n2",
+"c": "board",
+"p": "On balance",
+"m": "Having considered everything.",
+"r": "F",
+"e": [
+"On balance, we recommend approval subject to two conditions.",
+"On balance, I think we should stay home."
+]
+},
+{
+"id": "n3",
+"c": "board",
+"p": "The bottom line is…",
+"m": "The most important point or outcome.",
+"r": "N",
+"e": [
+"The bottom line is that we remain fully compliant.",
+"The bottom line is, we can't afford it."
+]
+},
+{
+"id": "n4",
+"c": "board",
+"p": "We're not out of the woods yet.",
+"m": "The danger or difficulty is not fully over.",
+"r": "N",
+"e": [
+"Liquidity has improved, but we're not out of the woods yet.",
+"His fever is down, but he's not out of the woods yet."
+]
+},
+{
+"id": "n5",
+"c": "board",
+"p": "low-hanging fruit",
+"m": "Easy wins that need little effort.",
+"r": "N",
+"e": [
+"Automating the filing reminders is low-hanging fruit.",
+"Cleaning the garage is the low-hanging fruit."
+]
+},
+{
+"id": "n6",
+"c": "board",
+"p": "circle back",
+"m": "Return to a topic later.",
+"r": "N",
+"e": [
+"Let me circle back to the budget after the risk update.",
+"I'll circle back on that tomorrow."
+]
+},
+{
+"id": "n7",
+"c": "board",
+"p": "a non-starter",
+"m": "An idea that has no chance of success.",
+"r": "N",
+"e": [
+"Any structure involving riba is a non-starter for us.",
+"Driving to Lagos tonight is a non-starter."
+]
+},
+{
+"id": "n8",
+"c": "board",
+"p": "move the goalposts",
+"m": "Unfairly change the rules or targets midway.",
+"r": "N",
+"e": [
+"The client keeps moving the goalposts on deliverables.",
+"You said one game, now three? Stop moving the goalposts."
+]
+},
+{
+"id": "n9",
+"c": "board",
+"p": "table an item",
+"m": "In British English: bring forward for discussion. In American English: postpone.",
+"r": "F",
+"e": [
+"I would like to table the revised AML policy for approval.",
+"Let's table that until after lunch."
+],
+"t": "Opposite meanings in UK and US English — add context when your audience is mixed."
+},
+{
+"id": "n10",
+"c": "board",
+"p": "take it under advisement",
+"m": "Consider something carefully before deciding.",
+"r": "F",
+"e": [
+"We will take your recommendation under advisement.",
+"I'll take that under advisement."
+]
+},
+{
+"id": "n11",
+"c": "board",
+"p": "a paper trail",
+"m": "Written records that show what happened.",
+"r": "N",
+"e": [
+"Ensure a clear paper trail for every approval.",
+"Keep the receipts — leave a paper trail."
+]
+},
+{
+"id": "n12",
+"c": "board",
+"p": "a tall order",
+"m": "A very difficult request.",
+"r": "N",
+"e": [
+"Full onboarding in two weeks is a tall order, but achievable.",
+"Cooking for forty guests is a tall order."
+]
+},
+{
+"id": "n13",
+"c": "board",
+"p": "a level playing field",
+"m": "Fair conditions for everyone.",
+"r": "N",
+"e": [
+"The new rules create a level playing field for smaller fund managers.",
+"Give both boys the same time — a level playing field."
+]
+},
+{
+"id": "n14",
+"c": "board",
+"p": "the lion's share",
+"m": "The largest part.",
+"r": "N",
+"e": [
+"Real estate accounts for the lion's share of the portfolio.",
+"Musa took the lion's share of the cake."
+]
+},
+{
+"id": "n15",
+"c": "board",
+"p": "bring to the table",
+"m": "Contribute something of value.",
+"r": "N",
+"e": [
+"What we bring to the table is deep Shariah expertise.",
+"What do you bring to the table, apart from appetite?"
+]
+},
+{
+"id": "n16",
+"c": "board",
+"p": "on the same page",
+"m": "In agreement; sharing the same understanding.",
+"r": "N",
+"e": [
+"Before the board meeting, let's make sure we're on the same page.",
+"Are we on the same page about the holiday?"
+]
+},
+{
+"id": "n17",
+"c": "board",
+"p": "a red flag",
+"m": "A warning sign.",
+"r": "N",
+"e": [
+"Cash deposits just below the threshold are a red flag.",
+"Him never answering calls is a red flag."
+]
+},
+{
+"id": "n18",
+"c": "board",
+"p": "front-load",
+"m": "Put most of the effort or cost at the beginning.",
+"r": "N",
+"e": [
+"We front-loaded the training so staff are ready before launch.",
+"Front-load your reading before exams."
+]
+},
+{
+"id": "n19",
+"c": "board",
+"p": "due diligence",
+"m": "Careful investigation before a decision.",
+"r": "F",
+"e": [
+"We have completed due diligence on the counterparty.",
+"Do your due diligence before buying that land."
+]
+},
+{
+"id": "n20",
+"c": "present",
+"p": "Let me paint a picture.",
+"m": "Let me describe a scene so you can imagine it.",
+"r": "N",
+"e": [
+"Let me paint a picture of where this fund could be in five years.",
+"Let me paint a picture: a quiet beach, no phones."
+]
+},
+{
+"id": "n21",
+"c": "present",
+"p": "The question isn't whether…, but how…",
+"m": "A reframe that moves people from doubt to action.",
+"r": "F",
+"e": [
+"The question isn't whether we digitise compliance, but how fast.",
+"The question isn't whether we travel, but when."
+]
+},
+{
+"id": "n22",
+"c": "present",
+"p": "If you remember one thing from today, let it be this…",
+"m": "A strong way to highlight the key message.",
+"r": "F",
+"e": [
+"If you remember one thing from today, let it be this: compliance protects returns.",
+"If you remember one thing, it's to lock the door."
+]
+},
+{
+"id": "n23",
+"c": "present",
+"p": "Allow me to build on that point.",
+"m": "Politely extend what someone just said.",
+"r": "F",
+"e": [
+"Allow me to build on the Chairman's point about governance.",
+"Can I build on that?"
+]
+},
+{
+"id": "n24",
+"c": "present",
+"p": "What this means in practice is…",
+"m": "Move from an idea to its real effect.",
+"r": "N",
+"e": [
+"What this means in practice is that every investor is screened twice.",
+"In practice, it means less sleep."
+]
+},
+{
+"id": "n25",
+"c": "present",
+"p": "I'd like to draw your attention to…",
+"m": "Formally direct the audience to something.",
+"r": "F",
+"e": [
+"I'd like to draw your attention to the trend on slide four.",
+"Look at this."
+]
+},
+{
+"id": "n26",
+"c": "present",
+"p": "This is where it gets interesting.",
+"m": "Build curiosity before a key point.",
+"r": "N",
+"e": [
+"This is where it gets interesting: returns rose as risk fell.",
+"This is where the story gets interesting."
+]
+},
+{
+"id": "n27",
+"c": "present",
+"p": "The numbers speak for themselves.",
+"m": "The data proves the point without explanation.",
+"r": "N",
+"e": [
+"Twelve months, zero sanctions — the numbers speak for themselves.",
+"Four goals to nil. The numbers speak for themselves."
+]
+},
+{
+"id": "n28",
+"c": "present",
+"p": "Let me put that in perspective.",
+"m": "Compare something to help people grasp its size.",
+"r": "N",
+"e": [
+"Let me put that in perspective: it is twice last year's total.",
+"To put it in perspective, that's a month's rent."
+]
+},
+{
+"id": "n29",
+"c": "present",
+"p": "With that in mind,…",
+"m": "Considering what was just said.",
+"r": "N",
+"e": [
+"With that in mind, I propose three actions.",
+"With that in mind, let's leave early."
+]
+},
+{
+"id": "n30",
+"c": "diplo",
+"p": "I take your point, but…",
+"m": "Acknowledge someone's view before disagreeing.",
+"r": "F",
+"e": [
+"I take your point on cost, but the regulatory risk is higher.",
+"I take your point, but I still prefer rice."
+]
+},
+{
+"id": "n31",
+"c": "diplo",
+"p": "With respect, I see it differently.",
+"m": "Disagree politely with someone senior.",
+"r": "F",
+"e": [
+"With respect, sir, I see it differently.",
+"With respect, I don't think that's fair."
+]
+},
+{
+"id": "n32",
+"c": "diplo",
+"p": "Let's agree to disagree.",
+"m": "Accept that you hold different views and move on.",
+"r": "N",
+"e": [
+"On this one, let's agree to disagree and record both positions.",
+"Arsenal or Chelsea? Let's agree to disagree."
+]
+},
+{
+"id": "n33",
+"c": "diplo",
+"p": "I'd gently push back on that.",
+"m": "Politely resist an idea.",
+"r": "N",
+"e": [
+"I'd gently push back on that timeline; it leaves no room for review.",
+"I'd push back on that — we went last week."
+]
+},
+{
+"id": "n34",
+"c": "diplo",
+"p": "Could I offer a different perspective?",
+"m": "Ask permission before challenging a view.",
+"r": "F",
+"e": [
+"Could I offer a different perspective on the investor's complaint?",
+"Can I see it another way?"
+]
+},
+{
+"id": "n35",
+"c": "diplo",
+"p": "That's a fair challenge.",
+"m": "Acknowledge a valid objection.",
+"r": "N",
+"e": [
+"That's a fair challenge; let me explain our basis.",
+"Fair challenge — I'll prove it."
+]
+},
+{
+"id": "n36",
+"c": "diplo",
+"p": "Let's not get ahead of ourselves.",
+"m": "Don't act or assume too early.",
+"r": "N",
+"e": [
+"We have interest, not a mandate — let's not get ahead of ourselves.",
+"He said hello. Let's not get ahead of ourselves."
+]
+},
+{
+"id": "n37",
+"c": "diplo",
+"p": "I'm not in a position to commit to that today.",
+"m": "Decline firmly without saying no outright.",
+"r": "F",
+"e": [
+"I'm not in a position to commit to that today, but I will revert by Friday.",
+"I can't promise that today."
+],
+"t": "“Revert” in Nigerian business English means “reply”; international readers may expect “get back to you”."
+},
+{
+"id": "n38",
+"c": "diplo",
+"p": "read the room",
+"m": "Sense the mood of a group and adapt.",
+"r": "N",
+"e": [
+"Read the room before raising the budget issue.",
+"He didn't read the room — wrong joke."
+]
+},
+{
+"id": "n39",
+"c": "diplo",
+"p": "walk on eggshells",
+"m": "Be extremely careful not to upset someone.",
+"r": "N",
+"e": [
+"Staff walk on eggshells around the new director.",
+"I'm tired of walking on eggshells."
+]
+},
+{
+"id": "n40",
+"c": "diplo",
+"p": "bite the bullet",
+"m": "Face something unpleasant that can't be avoided.",
+"r": "N",
+"e": [
+"We must bite the bullet and restate the accounts.",
+"I'll bite the bullet and see the dentist."
+]
+},
+{
+"id": "n41",
+"c": "diplo",
+"p": "clear the air",
+"m": "Talk openly to remove tension.",
+"r": "N",
+"e": [
+"A short meeting to clear the air would help both teams.",
+"Let's clear the air before Eid."
+]
+},
+{
+"id": "n42",
+"c": "social",
+"p": "Long time no see — what have you been up to?",
+"m": "A friendly greeting after a long gap.",
+"r": "C",
+"e": [
+"Long time no see! What have you been up to?",
+"Ah, long time no see!"
+]
+},
+{
+"id": "n43",
+"c": "social",
+"p": "I'll let you get on.",
+"m": "A polite way to end a conversation.",
+"r": "C",
+"e": [
+"I know you're busy, so I'll let you get on.",
+"Anyway, I'll let you get on."
+]
+},
+{
+"id": "n44",
+"c": "social",
+"p": "It's been a pleasure catching up.",
+"m": "A warm way to close a chat with someone you know.",
+"r": "N",
+"e": [
+"It's been a pleasure catching up — let's not leave it so long.",
+"Great catching up!"
+]
+},
+{
+"id": "n45",
+"c": "social",
+"p": "You've outdone yourself.",
+"m": "Praise: this is even better than usual.",
+"r": "C",
+"e": [
+"This report is excellent — you've outdone yourself.",
+"The jollof is amazing — you've outdone yourself."
+]
+},
+{
+"id": "n46",
+"c": "social",
+"p": "I'm all ears.",
+"m": "I'm listening fully.",
+"r": "C",
+"e": [
+"You have a proposal? I'm all ears.",
+"Tell me everything — I'm all ears."
+]
+},
+{
+"id": "n47",
+"c": "social",
+"p": "Fair enough.",
+"m": "That's reasonable; I accept it.",
+"r": "C",
+"e": [
+"Fair enough — we'll do it your way.",
+"You're tired? Fair enough."
+]
+},
+{
+"id": "n48",
+"c": "social",
+"p": "That's a weight off my mind.",
+"m": "I'm relieved.",
+"r": "C",
+"e": [
+"The SEC accepted our filing — that's a weight off my mind.",
+"You arrived safely — a weight off my mind."
+]
+},
+{
+"id": "n49",
+"c": "social",
+"p": "I'm running a bit behind.",
+"m": "I'm late.",
+"r": "C",
+"e": [
+"Apologies, I'm running a bit behind — ten minutes.",
+"Running a bit behind, start without me."
+]
+},
+{
+"id": "n50",
+"c": "social",
+"p": "Let's play it by ear.",
+"m": "Decide as things happen, without a fixed plan.",
+"r": "C",
+"e": [
+"We'll play it by ear and adjust after the first session.",
+"Weekend plans? Let's play it by ear."
+]
+},
+{
+"id": "n51",
+"c": "social",
+"p": "Don't mention it.",
+"m": "A warm reply to thanks.",
+"r": "C",
+"e": [
+"Thank you for covering — “Don't mention it.”",
+"Don't mention it, anytime."
+]
+},
+{
+"id": "n52",
+"c": "social",
+"p": "Make yourself at home.",
+"m": "Welcome a guest to relax.",
+"r": "C",
+"e": [
+"Please, make yourself at home while I fetch the documents.",
+"Make yourself at home!"
+]
+},
+{
+"id": "n53",
+"c": "idiom",
+"p": "the tip of the iceberg",
+"m": "A small visible part of a much bigger problem.",
+"r": "N",
+"e": [
+"These two complaints may be the tip of the iceberg.",
+"That bill is just the tip of the iceberg."
+]
+},
+{
+"id": "n54",
+"c": "idiom",
+"p": "a double-edged sword",
+"m": "Something with both benefits and dangers.",
+"r": "N",
+"e": [
+"Rapid growth is a double-edged sword for compliance.",
+"Social media is a double-edged sword for kids."
+]
+},
+{
+"id": "n55",
+"c": "idiom",
+"p": "back to the drawing board",
+"m": "Start planning again after a failure.",
+"r": "N",
+"e": [
+"The regulator rejected the structure, so it's back to the drawing board.",
+"The cake failed — back to the drawing board."
+]
+},
+{
+"id": "n56",
+"c": "idiom",
+"p": "burn the midnight oil",
+"m": "Work late into the night.",
+"r": "N",
+"e": [
+"The team burned the midnight oil to meet the filing deadline.",
+"I burned the midnight oil on that app."
+]
+},
+{
+"id": "n57",
+"c": "idiom",
+"p": "cut corners",
+"m": "Do something cheaply or carelessly, ignoring rules.",
+"r": "N",
+"e": [
+"We will not cut corners on KYC.",
+"Don't cut corners on the roof."
+]
+},
+{
+"id": "n58",
+"c": "idiom",
+"p": "a blessing in disguise",
+"m": "A setback that turns out well.",
+"r": "N",
+"e": [
+"Losing that client was a blessing in disguise.",
+"The cancelled flight was a blessing in disguise."
+]
+},
+{
+"id": "n59",
+"c": "idiom",
+"p": "hit the ground running",
+"m": "Start working effectively immediately.",
+"r": "N",
+"e": [
+"I'm ready to hit the ground running from day one.",
+"New school? He hit the ground running."
+]
+},
+{
+"id": "n60",
+"c": "idiom",
+"p": "on thin ice",
+"m": "In a risky or precarious position.",
+"r": "N",
+"e": [
+"After two late filings, we are on thin ice with the regulator.",
+"You're on thin ice, young man."
+]
+},
+{
+"id": "n61",
+"c": "idiom",
+"p": "The writing is on the wall.",
+"m": "Signs clearly show something bad will happen.",
+"r": "N",
+"e": [
+"With falling volumes, the writing is on the wall for that product.",
+"The writing's on the wall for that old car."
+]
+},
+{
+"id": "n62",
+"c": "idiom",
+"p": "barking up the wrong tree",
+"m": "Looking for a cause or answer in the wrong place.",
+"r": "C",
+"e": [
+"If you blame operations, you're barking up the wrong tree.",
+"Asking me for money? Wrong tree."
+]
+},
+{
+"id": "n63",
+"c": "idiom",
+"p": "a drop in the ocean",
+"m": "Too small to make a difference.",
+"r": "N",
+"e": [
+"Our donation is a drop in the ocean, but it matters.",
+"Ten naira? A drop in the ocean."
+]
+},
+{
+"id": "n64",
+"c": "idiom",
+"p": "The ball is in your court.",
+"m": "It's your turn to act or decide.",
+"r": "N",
+"e": [
+"We've sent our proposal; the ball is in your court.",
+"I apologised. Ball's in her court."
+]
+},
+{
+"id": "n65",
+"c": "idiom",
+"p": "go the extra mile",
+"m": "Do more than is expected.",
+"r": "N",
+"e": [
+"Our team goes the extra mile for investors.",
+"He always goes the extra mile for his mum."
+]
+},
+{
+"id": "n66",
+"c": "idiom",
+"p": "between a rock and a hard place",
+"m": "Facing two bad choices.",
+"r": "N",
+"e": [
+"We are between a rock and a hard place: delay or overspend.",
+"Between a rock and a hard place this month."
+]
+},
+{
+"id": "n67",
+"c": "idiom",
+"p": "Rome wasn't built in a day.",
+"m": "Great things take time.",
+"r": "N",
+"e": [
+"A compliance culture takes years — Rome wasn't built in a day.",
+"Keep practising your English; Rome wasn't built in a day."
+]
+},
+{
+"id": "n68",
+"c": "wisdom",
+"p": "We are what we repeatedly do. Excellence, then, is not an act but a habit.",
+"m": "Habits, not single acts, define us.",
+"r": "F",
+"e": [
+"Daily practice matters: excellence is not an act but a habit.",
+"Five minutes daily — that's how excellence becomes a habit."
+],
+"s": "Will Durant, summarising Aristotle"
+},
+{
+"id": "n69",
+"c": "wisdom",
+"p": "The best of you are those who are best in character.",
+"m": "Character is the true measure of a person.",
+"r": "F",
+"e": [
+"In hiring, remember: the best of you are those best in character.",
+"Be kind, boys — the best are the best in character."
+],
+"s": "Hadith, Sahih al-Bukhari"
+},
+{
+"id": "n70",
+"c": "wisdom",
+"p": "Let him speak good or remain silent.",
+"m": "Say what is beneficial, or say nothing.",
+"r": "F",
+"e": [
+"Before replying to that email, recall: speak good or remain silent.",
+"If you can't say something kind, stay quiet."
+],
+"s": "Hadith, al-Bukhari and Muslim"
+},
+{
+"id": "n71",
+"c": "wisdom",
+"p": "Well done is better than well said.",
+"m": "Actions count more than words.",
+"r": "N",
+"e": [
+"Our results will speak; well done is better than well said.",
+"Less talk, more work."
+],
+"s": "Benjamin Franklin"
+},
+{
+"id": "n72",
+"c": "wisdom",
+"p": "The single biggest problem in communication is the illusion that it has taken place.",
+"m": "We often think we've been understood when we haven't.",
+"r": "F",
+"e": [
+"Confirm in writing — the biggest problem in communication is the illusion that it happened.",
+"Did she really hear you?"
+],
+"s": "William H. Whyte (often credited to George Bernard Shaw)"
+},
+{
+"id": "n73",
+"c": "wisdom",
+"p": "If you can't explain it simply, you don't understand it well enough.",
+"m": "Clarity proves understanding.",
+"r": "N",
+"e": [
+"Explain the sukuk to a ten-year-old; if you can't, you don't understand it well enough.",
+"Explain it simply."
+],
+"s": "Commonly attributed to Albert Einstein"
+},
+{
+"id": "n74",
+"c": "wisdom",
+"p": "Measure twice, cut once.",
+"m": "Check carefully before acting.",
+"r": "N",
+"e": [
+"Review the letter again before sending — measure twice, cut once.",
+"Measure twice, cut once, boys."
+]
+},
+{
+"id": "n75",
+"c": "wisdom",
+"p": "When the music changes, so does the dance.",
+"m": "Adapt when circumstances change.",
+"r": "N",
+"e": [
+"The regulator has new rules; when the music changes, so does the dance.",
+"New school, new habits."
+],
+"s": "Hausa proverb"
+},
+{
+"id": "n76",
+"c": "wisdom",
+"p": "If you want to go fast, go alone; if you want to go far, go together.",
+"m": "Collaboration is slower but lasts longer.",
+"r": "N",
+"e": [
+"This programme needs every unit; if we want to go far, we go together.",
+"Let's do the project together."
+],
+"s": "African proverb"
+},
+{
+"id": "n77",
+"c": "wisdom",
+"p": "Until the lion learns to write, every story will glorify the hunter.",
+"m": "History favours whoever tells it.",
+"r": "F",
+"e": [
+"Document your own achievements — until the lion learns to write, every story glorifies the hunter.",
+"Tell your own story."
+],
+"s": "African proverb, popularised by Chinua Achebe"
+},
+{
+"id": "n78",
+"c": "wisdom",
+"p": "When the roots are deep, there is no reason to fear the wind.",
+"m": "Strong foundations give security in hard times.",
+"r": "N",
+"e": [
+"Strong governance is our root; we need not fear the wind.",
+"Raise them with deep roots."
+],
+"s": "African proverb"
+},
+{
+"id": "n79",
+"c": "link",
+"p": "That said,…",
+"m": "Introduces a contrast after a point.",
+"r": "N",
+"e": [
+"The results are strong. That said, costs need attention.",
+"It's expensive. That said, it's worth it."
+]
+},
+{
+"id": "n80",
+"c": "link",
+"p": "By the same token",
+"m": "For the same reason; similarly.",
+"r": "F",
+"e": [
+"Investors expect transparency; by the same token, they must disclose their source of funds.",
+"You want trust; by the same token, give it."
+]
+},
+{
+"id": "n81",
+"c": "link",
+"p": "Be that as it may",
+"m": "Even if that is true.",
+"r": "F",
+"e": [
+"The deadline is tight. Be that as it may, we must comply.",
+"Be that as it may, we're going."
+]
+},
+{
+"id": "n82",
+"c": "link",
+"p": "Notwithstanding",
+"m": "In spite of.",
+"r": "F",
+"e": [
+"Notwithstanding the delay, the transaction closed successfully.",
+"Notwithstanding the rain, we went."
+]
+},
+{
+"id": "n83",
+"c": "link",
+"p": "In light of",
+"m": "Because of; considering.",
+"r": "F",
+"e": [
+"In light of the new circular, we have revised our procedures.",
+"In light of the traffic, leave early."
+]
+},
+{
+"id": "n84",
+"c": "link",
+"p": "To that end",
+"m": "In order to achieve that goal.",
+"r": "F",
+"e": [
+"We aim to be best in class. To that end, we have hired two analysts.",
+"I want to be fit. To that end, I walk daily."
+]
+},
+{
+"id": "n85",
+"c": "link",
+"p": "By and large",
+"m": "On the whole; mostly.",
+"r": "N",
+"e": [
+"By and large, staff have embraced the new process.",
+"By and large, the trip went well."
+]
+},
+{
+"id": "n86",
+"c": "link",
+"p": "not least because",
+"m": "Partly and importantly because.",
+"r": "F",
+"e": [
+"The deal matters, not least because it opens the northern market.",
+"I love Abuja, not least because of the weather."
+]
+},
+{
+"id": "n87",
+"c": "link",
+"p": "Which brings me to my next point.",
+"m": "A smooth transition between ideas.",
+"r": "N",
+"e": [
+"Costs are rising, which brings me to my next point: pricing.",
+"Which brings me to dinner."
+]
+},
+{
+"id": "n88",
+"c": "link",
+"p": "In a nutshell",
+"m": "In summary, very briefly.",
+"r": "N",
+"e": [
+"In a nutshell, we are compliant, profitable and growing.",
+"In a nutshell, it was a great day."
+]
+},
+{
+"id": "n89",
+"c": "link",
+"p": "On the flip side",
+"m": "Looking at the opposite aspect.",
+"r": "C",
+"e": [
+"Higher yield; on the flip side, more risk.",
+"On the flip side, we'll save time."
+]
+},
+{
+"c": "board",
+"p": "move the dial",
+"m": "Make a noticeable improvement.",
+"r": "N",
+"e": [
+"These changes will move the dial on investor confidence.",
+"Small habits can move the dial on your health."
+],
+"id": "n90"
+},
+{
+"c": "board",
+"p": "a game changer",
+"m": "Something that transforms a situation completely.",
+"r": "N",
+"e": [
+"Digital onboarding could be a game changer for our growth.",
+"That new road is a game changer for our commute."
+],
+"id": "n91"
+},
+{
+"c": "board",
+"p": "bring someone up to speed",
+"m": "Update someone with the latest information.",
+"r": "N",
+"e": [
+"Let me bring the new directors up to speed on the transaction.",
+"Bring me up to speed — what did I miss?"
+],
+"id": "n92"
+},
+{
+"c": "board",
+"p": "in the pipeline",
+"m": "Being planned or prepared; coming soon.",
+"r": "N",
+"e": [
+"We have three new mandates in the pipeline.",
+"There's a holiday in the pipeline for the family."
+],
+"id": "n93"
+},
+{
+"c": "board",
+"p": "the big picture",
+"m": "The overall situation, not the details.",
+"r": "N",
+"e": [
+"Before the numbers, let me give you the big picture.",
+"Don't lose sight of the big picture."
+],
+"id": "n94"
+},
+{
+"c": "board",
+"p": "a sound investment, not a cost",
+"m": "Spending that protects or creates value.",
+"r": "F",
+"e": [
+"Compliance is a sound investment, not a cost.",
+"Good shoes are an investment, not a cost."
+],
+"id": "n95"
+},
+{
+"c": "board",
+"p": "the cost of non-compliance",
+"m": "The losses that follow breaking rules: fines, sanctions, reputation.",
+"r": "F",
+"e": [
+"The cost of non-compliance far exceeds this budget.",
+"The cost of skipping maintenance is a broken car."
+],
+"id": "n96"
+},
+{
+"c": "board",
+"p": "at the end of the day",
+"m": "Ultimately; when everything is considered.",
+"r": "C",
+"e": [
+"At the end of the day, the Board must decide.",
+"At the end of the day, family comes first."
+],
+"t": "Common in speech; avoid overusing it in formal writing.",
+"id": "n97"
+},
+{
+"c": "board",
+"p": "value proposition",
+"m": "The specific value you promise customers.",
+"r": "F",
+"e": [
+"Our value proposition is ethical returns with full transparency.",
+"What's the value proposition of this phone over the cheaper one?"
+],
+"id": "n98"
+},
+{
+"c": "board",
+"p": "track record",
+"m": "A history of past performance.",
+"r": "N",
+"e": [
+"The manager has a strong track record in sukuk.",
+"He has a good track record of keeping promises."
+],
+"id": "n99"
+},
+{
+"c": "board",
+"p": "de-risk",
+"m": "Reduce the risk in a plan or investment.",
+"r": "F",
+"e": [
+"Staged funding helps de-risk the project.",
+"Test the recipe first to de-risk the party menu."
+],
+"id": "n100"
+},
+{
+"c": "board",
+"p": "scalable",
+"m": "Able to grow without losing efficiency.",
+"r": "F",
+"e": [
+"We need a scalable onboarding process.",
+"Is your small business scalable beyond one shop?"
+],
+"id": "n101"
+},
+{
+"c": "board",
+"p": "with the bandwidth we have",
+"m": "Given our available capacity.",
+"r": "N",
+"e": [
+"With the bandwidth we have, we can take on one new client.",
+"I don't have the bandwidth for another project this month."
+],
+"id": "n102"
+},
+{
+"c": "board",
+"p": "sequence it",
+"m": "Do things in a sensible order rather than all at once.",
+"r": "N",
+"e": [
+"Could we sequence it — systems first, then training?",
+"Let's sequence the renovations room by room."
+],
+"id": "n103"
+},
+{
+"c": "board",
+"p": "over-promise and under-deliver",
+"m": "Promise more than you can achieve.",
+"r": "N",
+"e": [
+"We must never over-promise and under-deliver to investors.",
+"Don't over-promise to the kids about the trip."
+],
+"t": "Its opposite, under-promise and over-deliver, is the goal.",
+"id": "n104"
+},
+{
+"c": "board",
+"p": "a stopgap",
+"m": "A temporary solution until a better one is ready.",
+"r": "N",
+"e": [
+"The spreadsheet is a stopgap until the system is live.",
+"This tape is just a stopgap for the leaking pipe."
+],
+"id": "n105"
+},
+{
+"c": "board",
+"p": "own the outcome",
+"m": "Take full responsibility for the result.",
+"r": "F",
+"e": [
+"As the lead, I own the outcome, good or bad.",
+"You chose this plan, so own the outcome."
+],
+"id": "n106"
+},
+{
+"c": "present",
+"p": "The short answer is… the long answer is…",
+"m": "Give the headline first, then the detail.",
+"r": "N",
+"e": [
+"The short answer is yes; the long answer depends on regulation.",
+"Short answer: no. Long answer: not this year."
+],
+"id": "n107"
+},
+{
+"c": "present",
+"p": "a call to action",
+"m": "A clear request for the audience to act.",
+"r": "N",
+"e": [
+"Let me end with a call to action for every institution here.",
+"Every good post ends with a call to action."
+],
+"id": "n108"
+},
+{
+"c": "present",
+"p": "Here's the thing",
+"m": "Introduces the key point.",
+"r": "C",
+"e": [
+"Here's the thing: our competitors are moving faster.",
+"Here's the thing — I forgot my wallet."
+],
+"id": "n109"
+},
+{
+"c": "present",
+"p": "Picture this",
+"m": "Invites the audience to imagine a scene.",
+"r": "N",
+"e": [
+"Picture this: an investor in Kano opening an account in five minutes.",
+"Picture this: no traffic on the expressway."
+],
+"id": "n110"
+},
+{
+"c": "present",
+"p": "Let that sink in",
+"m": "Pause to let an important fact be understood.",
+"r": "N",
+"e": [
+"Ninety per cent of fraud starts internally. Let that sink in.",
+"Ten years of work, gone in a day. Let that sink in."
+],
+"id": "n111"
+},
+{
+"c": "present",
+"p": "I'll leave you with this",
+"m": "Signals your closing thought.",
+"r": "N",
+"e": [
+"I'll leave you with this: trust is our most valuable asset.",
+"I'll leave you with one piece of advice."
+],
+"id": "n112"
+},
+{
+"c": "present",
+"p": "to illustrate the point",
+"m": "To give an example that makes the idea clear.",
+"r": "F",
+"e": [
+"To illustrate the point, consider last year's redemptions.",
+"To illustrate, let me tell you a story."
+],
+"id": "n113"
+},
+{
+"c": "present",
+"p": "the takeaway is",
+"m": "The main lesson to remember.",
+"r": "N",
+"e": [
+"The takeaway is simple: document everything.",
+"My takeaway from the trip: pack lighter."
+],
+"id": "n114"
+},
+{
+"c": "present",
+"p": "make no mistake",
+"m": "Be in no doubt; emphasises seriousness.",
+"r": "F",
+"e": [
+"Make no mistake: the regulator is watching closely.",
+"Make no mistake, this exam is important."
+],
+"id": "n115"
+},
+{
+"c": "present",
+"p": "food for thought",
+"m": "Something worth thinking about.",
+"r": "N",
+"e": [
+"These survey results give us food for thought.",
+"That sermon gave me food for thought."
+],
+"id": "n116"
+},
+{
+"c": "present",
+"p": "to cut a long story short",
+"m": "To summarise quickly.",
+"r": "C",
+"e": [
+"To cut a long story short, the deal closed on Friday.",
+"To cut a long story short, we missed the flight."
+],
+"id": "n117"
+},
+{
+"c": "present",
+"p": "the crux of the matter",
+"m": "The most important part of an issue.",
+"r": "F",
+"e": [
+"The crux of the matter is who bears the risk.",
+"The crux of the matter is that he didn't call."
+],
+"id": "n118"
+},
+{
+"c": "present",
+"p": "I'm glad you asked",
+"m": "A confident way to welcome a question.",
+"r": "N",
+"e": [
+"I'm glad you asked — that's exactly the issue we addressed.",
+"I'm glad you asked about the menu!"
+],
+"id": "n119"
+},
+{
+"c": "diplo",
+"p": "If I may",
+"m": "A courteous way to take the floor or offer a view.",
+"r": "F",
+"e": [
+"If I may, I'd like to add a point on risk.",
+"If I may suggest, let's eat first."
+],
+"id": "n120"
+},
+{
+"c": "diplo",
+"p": "Help me understand…",
+"m": "Invites explanation without accusing.",
+"r": "N",
+"e": [
+"Help me understand why the report was late.",
+"Help me understand what upset you."
+],
+"id": "n121"
+},
+{
+"c": "diplo",
+"p": "I hear where you're coming from",
+"m": "I understand your perspective.",
+"r": "C",
+"e": [
+"I hear where you're coming from, but the rule stands.",
+"I hear where you're coming from, Mama."
+],
+"id": "n122"
+},
+{
+"c": "diplo",
+"p": "Let's take a step back",
+"m": "Pause and look at the situation more broadly.",
+"r": "N",
+"e": [
+"Let's take a step back and agree on the goal.",
+"Let's take a step back before we argue."
+],
+"id": "n123"
+},
+{
+"c": "diplo",
+"p": "common ground",
+"m": "Shared interests or opinions.",
+"r": "N",
+"e": [
+"Let's start from our common ground: we both want growth.",
+"We found common ground on the wedding plans."
+],
+"id": "n124"
+},
+{
+"c": "diplo",
+"p": "a win-win",
+"m": "An outcome good for both sides.",
+"r": "N",
+"e": [
+"A longer contract at a lower rate is a win-win.",
+"Cooking together is a win-win."
+],
+"id": "n125"
+},
+{
+"c": "diplo",
+"p": "no hard feelings",
+"m": "No resentment after a disagreement.",
+"r": "C",
+"e": [
+"We chose another supplier — no hard feelings, I hope.",
+"You beat me at chess. No hard feelings!"
+],
+"id": "n126"
+},
+{
+"c": "diplo",
+"p": "agree in principle",
+"m": "Accept the general idea, with details still to settle.",
+"r": "F",
+"e": [
+"The Board agreed in principle to the new fund.",
+"We've agreed in principle to visit in March."
+],
+"id": "n127"
+},
+{
+"c": "diplo",
+"p": "I take your point",
+"m": "I accept what you are saying.",
+"r": "F",
+"e": [
+"I take your point about cost, but quality matters more.",
+"I take your point — I'll leave earlier."
+],
+"id": "n128"
+},
+{
+"c": "diplo",
+"p": "read between the lines",
+"m": "Understand the hidden meaning.",
+"r": "N",
+"e": [
+"Reading between the lines, the regulator expects more.",
+"Read between the lines — she wants an apology."
+],
+"id": "n129"
+},
+{
+"c": "diplo",
+"p": "in good faith",
+"m": "Honestly, with sincere intention.",
+"r": "F",
+"e": [
+"We negotiated in good faith throughout.",
+"I lent him the money in good faith."
+],
+"id": "n130"
+},
+{
+"c": "diplo",
+"p": "without fear or favour",
+"m": "Impartially, regardless of who is involved.",
+"r": "F",
+"e": [
+"The review will be conducted without fear or favour.",
+"A good referee decides without fear or favour."
+],
+"id": "n131"
+},
+{
+"c": "diplo",
+"p": "due process",
+"m": "A fair, established procedure.",
+"r": "F",
+"e": [
+"Every allegation will follow due process.",
+"Even at home, let's hear both sides — due process!"
+],
+"id": "n132"
+},
+{
+"c": "diplo",
+"p": "I'd be remiss if I didn't…",
+"m": "I would be failing in my duty if I did not…",
+"r": "F",
+"e": [
+"I'd be remiss if I didn't flag the liquidity risk.",
+"I'd be remiss if I didn't thank the cooks."
+],
+"id": "n133"
+},
+{
+"c": "social",
+"p": "on the mend",
+"m": "Recovering from illness or injury.",
+"r": "C",
+"e": [
+"Our colleague is on the mend after surgery.",
+"Grandma's on the mend, alhamdulillah."
+],
+"id": "n134"
+},
+{
+"c": "social",
+"p": "take it easy",
+"m": "Rest; relax.",
+"r": "C",
+"e": [
+"Take it easy this weekend; you've earned it.",
+"Take it easy on the stairs!"
+],
+"id": "n135"
+},
+{
+"c": "social",
+"p": "Consider it done",
+"m": "I will certainly do it.",
+"r": "C",
+"e": [
+"You need the report by noon? Consider it done.",
+"Pick up the kids? Consider it done."
+],
+"id": "n136"
+},
+{
+"c": "social",
+"p": "We're all rooting for you",
+"m": "We support you and hope you succeed.",
+"r": "C",
+"e": [
+"Good luck with the exam — we're all rooting for you.",
+"We're all rooting for you in the race."
+],
+"id": "n137"
+},
+{
+"c": "social",
+"p": "The pleasure is all mine",
+"m": "A gracious reply to thanks.",
+"r": "F",
+"e": [
+"Thank you for hosting us. — The pleasure is all mine.",
+"The pleasure is all mine, madam."
+],
+"id": "n138"
+},
+{
+"c": "social",
+"p": "Help yourself",
+"m": "Take what you like without asking.",
+"r": "C",
+"e": [
+"Please help yourself to tea and coffee.",
+"Help yourself to the rice."
+],
+"id": "n139"
+},
+{
+"c": "social",
+"p": "I'll hold you to that",
+"m": "I will remember your promise.",
+"r": "C",
+"e": [
+"You'll host next time? I'll hold you to that!",
+"You said you'd call daily — I'll hold you to that."
+],
+"id": "n140"
+},
+{
+"c": "social",
+"p": "It's on me",
+"m": "I'll pay.",
+"r": "C",
+"e": [
+"Lunch is on me today.",
+"Put your wallet away — it's on me."
+],
+"id": "n141"
+},
+{
+"c": "social",
+"p": "catch up",
+"m": "Talk to learn each other's news.",
+"r": "C",
+"e": [
+"Let's catch up over coffee after the conference.",
+"We must catch up soon!"
+],
+"id": "n142"
+},
+{
+"c": "social",
+"p": "I'm on my way",
+"m": "I am travelling there now.",
+"r": "C",
+"e": [
+"I'm on my way to the office now.",
+"I'm on my way, five minutes."
+],
+"id": "n143"
+},
+{
+"c": "social",
+"p": "Sorry to keep you waiting",
+"m": "A polite apology for lateness.",
+"r": "N",
+"e": [
+"Sorry to keep you waiting — the previous meeting overran.",
+"Sorry to keep you waiting, dear."
+],
+"id": "n144"
+},
+{
+"c": "social",
+"p": "That's very kind of you",
+"m": "A warm thank-you for a generous act.",
+"r": "N",
+"e": [
+"That's very kind of you to offer.",
+"That's very kind of you, auntie."
+],
+"id": "n145"
+},
+{
+"c": "social",
+"p": "It slipped my mind",
+"m": "I forgot.",
+"r": "C",
+"e": [
+"Apologies, the deadline slipped my mind.",
+"Sorry, your birthday slipped my mind!"
+],
+"id": "n146"
+},
+{
+"c": "social",
+"p": "Give my regards to…",
+"m": "Pass on my good wishes to someone.",
+"r": "N",
+"e": [
+"Please give my regards to the Chairman.",
+"Give my regards to your mother."
+],
+"id": "n147"
+},
+{
+"c": "social",
+"p": "Speak of the devil",
+"m": "Said when the person you're talking about appears.",
+"r": "C",
+"e": [
+"Speak of the devil — here's the auditor now.",
+"Speak of the devil, Yusuf just called!"
+],
+"t": "Playful; avoid it with elders or formal guests.",
+"id": "n148"
+},
+{
+"c": "social",
+"p": "Make yourself comfortable",
+"m": "Relax and feel at home.",
+"r": "N",
+"e": [
+"Please make yourself comfortable while I fetch the file.",
+"Make yourself comfortable, the food is coming."
+],
+"id": "n149"
+},
+{
+"c": "social",
+"p": "snuggled up",
+"m": "Comfortably settled, warm and cosy.",
+"r": "C",
+"e": [
+"The kids were snuggled up watching cartoons.",
+"Are you snuggled up in bed?"
+],
+"id": "n150"
+},
+{
+"c": "social",
+"p": "the apple of my eye",
+"m": "Someone you cherish greatly.",
+"r": "C",
+"e": [
+"My daughter is the apple of my eye.",
+"That garden is the apple of his eye."
+],
+"id": "n151"
+},
+{
+"c": "idiom",
+"p": "the ball is rolling",
+"m": "A process has started.",
+"r": "N",
+"e": [
+"The audit has started, so the ball is rolling.",
+"Let's get the ball rolling on the wedding plans."
+],
+"id": "n152"
+},
+{
+"c": "idiom",
+"p": "a level head",
+"m": "Calmness and good judgement under pressure.",
+"r": "N",
+"e": [
+"We need a level head in this crisis.",
+"Keep a level head during exams."
+],
+"id": "n153"
+},
+{
+"c": "idiom",
+"p": "on the same wavelength",
+"m": "Thinking in the same way.",
+"r": "C",
+"e": [
+"The CEO and I are on the same wavelength about growth.",
+"My wife and I are always on the same wavelength."
+],
+"id": "n154"
+},
+{
+"c": "idiom",
+"p": "a steep learning curve",
+"m": "A lot to learn quickly.",
+"r": "N",
+"e": [
+"The new regulations involve a steep learning curve.",
+"Coding was a steep learning curve for me."
+],
+"id": "n155"
+},
+{
+"c": "idiom",
+"p": "bite off more than you can chew",
+"m": "Take on more than you can handle.",
+"r": "C",
+"e": [
+"With three ventures, I may have bitten off more than I can chew.",
+"Don't bite off more than you can chew this semester."
+],
+"id": "n156"
+},
+{
+"c": "idiom",
+"p": "hit the nail on the head",
+"m": "Describe something exactly right.",
+"r": "N",
+"e": [
+"You hit the nail on the head: the issue is trust.",
+"Mama hit the nail on the head."
+],
+"id": "n157"
+},
+{
+"c": "idiom",
+"p": "a blessing and a curse",
+"m": "Something with both good and bad effects.",
+"r": "N",
+"e": [
+"Rapid growth is a blessing and a curse.",
+"Smartphones are a blessing and a curse for children."
+],
+"id": "n158"
+},
+{
+"c": "idiom",
+"p": "jump the gun",
+"m": "Act too early.",
+"r": "C",
+"e": [
+"Let's not jump the gun before the regulator replies.",
+"He jumped the gun and announced it early."
+],
+"id": "n159"
+},
+{
+"c": "idiom",
+"p": "come full circle",
+"m": "Return to where something began.",
+"r": "N",
+"e": [
+"After ten years, my career has come full circle.",
+"The story comes full circle in the last chapter."
+],
+"id": "n160"
+},
+{
+"c": "idiom",
+"p": "get the ball rolling",
+"m": "Start an activity.",
+"r": "C",
+"e": [
+"Let me get the ball rolling with a quick update.",
+"Who'll get the ball rolling with a joke?"
+],
+"id": "n161"
+},
+{
+"c": "idiom",
+"p": "once in a blue moon",
+"m": "Very rarely.",
+"r": "C",
+"e": [
+"We get a clean audit once in a blue moon — let's change that.",
+"He visits once in a blue moon."
+],
+"id": "n162"
+},
+{
+"c": "idiom",
+"p": "a recipe for disaster",
+"m": "Something likely to end badly.",
+"r": "N",
+"e": [
+"No controls and fast growth is a recipe for disaster.",
+"Late nights before an exam are a recipe for disaster."
+],
+"id": "n163"
+},
+{
+"c": "idiom",
+"p": "the tip of the spear",
+"m": "The leading force in an effort.",
+"r": "F",
+"e": [
+"Compliance is the tip of the spear in our reform drive.",
+"She's the tip of the spear in our family's planning."
+],
+"id": "n164"
+},
+{
+"c": "idiom",
+"p": "tread water",
+"m": "Make no progress while staying afloat.",
+"r": "N",
+"e": [
+"The business has been treading water for two years.",
+"I feel like I'm treading water at work."
+],
+"id": "n165"
+},
+{
+"c": "idiom",
+"p": "turn over a new leaf",
+"m": "Start behaving better.",
+"r": "C",
+"e": [
+"This quarter, we turn over a new leaf on reporting.",
+"I've turned over a new leaf — no phone at dinner."
+],
+"id": "n166"
+},
+{
+"c": "idiom",
+"p": "a wake-up call",
+"m": "An event that alerts you to a problem.",
+"r": "N",
+"e": [
+"The late filing was a wake-up call for the whole team.",
+"That health check was a wake-up call."
+],
+"id": "n167"
+},
+{
+"c": "idiom",
+"p": "keep your powder dry",
+"m": "Stay ready and hold resources for the right moment.",
+"r": "N",
+"e": [
+"Let's keep our powder dry until the valuation is clear.",
+"Keep your powder dry — sales are coming."
+],
+"id": "n168"
+},
+{
+"c": "idiom",
+"p": "leave no stone unturned",
+"m": "Search or try everything possible.",
+"r": "N",
+"e": [
+"We will leave no stone unturned in this investigation.",
+"I left no stone unturned looking for my keys."
+],
+"id": "n169"
+},
+{
+"c": "idiom",
+"p": "put all your eggs in one basket",
+"m": "Risk everything on one thing.",
+"r": "N",
+"e": [
+"Don't put all our eggs in one basket — diversify the portfolio.",
+"Apply to more than one job; don't put all your eggs in one basket."
+],
+"id": "n170"
+},
+{
+"c": "idiom",
+"p": "the devil is in the detail",
+"m": "Small details can cause big problems.",
+"r": "N",
+"e": [
+"The plan looks good, but the devil is in the detail.",
+"Read the contract — the devil is in the detail."
+],
+"id": "n171"
+},
+{
+"c": "idiom",
+"p": "burn bridges",
+"m": "Destroy relationships you may need later.",
+"r": "N",
+"e": [
+"Resign gracefully; never burn bridges.",
+"Don't burn bridges with your old school friends."
+],
+"id": "n172"
+},
+{
+"c": "idiom",
+"p": "go back to square one",
+"m": "Start again from the beginning.",
+"r": "C",
+"e": [
+"If the licence is refused, we go back to square one.",
+"The cake failed; back to square one."
+],
+"id": "n173"
+},
+{
+"c": "wisdom",
+"p": "Speak only when your words are better than silence.",
+"m": "Value silence; speak with purpose.",
+"r": "N",
+"e": [
+"In tense meetings, speak only when your words are better than silence.",
+"Think before you post."
+],
+"s": "Commonly attributed proverb",
+"id": "n174"
+},
+{
+"c": "wisdom",
+"p": "Whoever believes in Allah and the Last Day, let him honour his guest.",
+"m": "Hospitality is part of faith.",
+"r": "F",
+"e": [
+"Our iftar tradition reflects the hadith on honouring guests.",
+"Bring the visitor some water — honour your guest."
+],
+"s": "Hadith, al-Bukhari and Muslim",
+"id": "n175"
+},
+{
+"c": "wisdom",
+"p": "The strong person is not the one who overcomes others, but the one who controls himself when angry.",
+"m": "True strength is self-control.",
+"r": "F",
+"e": [
+"Before replying to that email, remember: strength is self-control.",
+"Calm down — the strong one controls his anger."
+],
+"s": "Hadith, al-Bukhari and Muslim",
+"id": "n176"
+},
+{
+"c": "wisdom",
+"p": "Seek knowledge from the cradle to the grave.",
+"m": "Learning is lifelong.",
+"r": "N",
+"e": [
+"Our training culture: seek knowledge from the cradle to the grave.",
+"Grandpa still reads daily — cradle to grave."
+],
+"t": "A popular saying; it is not an authenticated hadith, so don't cite it as one.",
+"id": "n177"
+},
+{
+"c": "wisdom",
+"p": "The best among you are those who learn the Qur'an and teach it.",
+"m": "Learning and teaching the Qur'an is the highest honour.",
+"r": "F",
+"e": [
+"We honour our teachers: the best are those who learn and teach the Qur'an.",
+"Teach your sister what you memorised."
+],
+"s": "Hadith, Sahih al-Bukhari",
+"id": "n178"
+},
+{
+"c": "wisdom",
+"p": "A leader is one who knows the way, goes the way and shows the way.",
+"m": "Leadership is knowing, doing and guiding.",
+"r": "N",
+"e": [
+"As managers, we must know the way, go the way and show the way.",
+"Show the kids the way by example."
+],
+"s": "John C. Maxwell",
+"id": "n179"
+},
+{
+"c": "wisdom",
+"p": "The best way to predict the future is to create it.",
+"m": "Shape your future through action.",
+"r": "N",
+"e": [
+"Our strategy session starts with this: the best way to predict the future is to create it.",
+"Stop guessing — create it."
+],
+"s": "Commonly attributed to Peter Drucker",
+"id": "n180"
+},
+{
+"c": "wisdom",
+"p": "What gets measured gets managed.",
+"m": "Tracking something leads to improving it.",
+"r": "N",
+"e": [
+"We track every filing date because what gets measured gets managed.",
+"Track your spending — what gets measured gets managed."
+],
+"s": "Popular management saying, often linked to Peter Drucker",
+"id": "n181"
+},
+{
+"c": "wisdom",
+"p": "No condition is permanent.",
+"m": "Hard times, and good times, pass.",
+"r": "N",
+"e": [
+"Markets fall and rise — no condition is permanent.",
+"Don't despair, my friend; no condition is permanent."
+],
+"s": "Nigerian saying",
+"id": "n182"
+},
+{
+"c": "wisdom",
+"p": "However long the night, the dawn will break.",
+"m": "Hope: hardship ends.",
+"r": "N",
+"e": [
+"However long the night, the dawn will break for this company.",
+"Keep going — the dawn will break."
+],
+"s": "African proverb",
+"id": "n183"
+},
+{
+"c": "wisdom",
+"p": "Character is like a tree and reputation like its shadow.",
+"m": "Reputation follows real character.",
+"r": "N",
+"e": [
+"Focus on character; reputation is only its shadow.",
+"Be good, and your name will follow."
+],
+"s": "Abraham Lincoln (attributed)",
+"id": "n184"
+},
+{
+"c": "wisdom",
+"p": "Patience is bitter, but its fruit is sweet.",
+"m": "Patience is hard but rewarding.",
+"r": "N",
+"e": [
+"Building a fund takes years; patience is bitter, but its fruit is sweet.",
+"Wait for the mangoes to ripen."
+],
+"s": "Attributed to Jean-Jacques Rousseau (also credited to Aristotle)",
+"id": "n185"
+},
+{
+"c": "link",
+"p": "Building on what … said",
+"m": "Connects your point to someone else's.",
+"r": "F",
+"e": [
+"Building on what the CFO said, cash flow is our priority.",
+"Building on your idea, let's invite Grandma too."
+],
+"id": "n186"
+},
+{
+"c": "link",
+"p": "To be clear",
+"m": "Introduces a precise statement.",
+"r": "N",
+"e": [
+"To be clear, we did not breach any rule.",
+"To be clear, bedtime is nine o'clock."
+],
+"id": "n187"
+},
+{
+"c": "link",
+"p": "With that said",
+"m": "Introduces a contrasting point.",
+"r": "N",
+"e": [
+"The quarter was strong. With that said, costs rose.",
+"It's late. With that said, one more story."
+],
+"id": "n188"
+},
+{
+"c": "link",
+"p": "On a related note",
+"m": "Moves to a connected topic.",
+"r": "N",
+"e": [
+"On a related note, the auditors arrive Monday.",
+"On a related note, did you pay the light bill?"
+],
+"id": "n189"
+},
+{
+"c": "link",
+"p": "In other words",
+"m": "Rephrases more simply.",
+"r": "N",
+"e": [
+"Liquidity is tight — in other words, we must slow spending.",
+"In other words, no more sweets tonight."
+],
+"id": "n190"
+},
+{
+"c": "link",
+"p": "As a result",
+"m": "Introduces a consequence.",
+"r": "N",
+"e": [
+"Controls improved; as a result, errors fell by half.",
+"It rained; as a result, we stayed home."
+],
+"id": "n191"
+},
+{
+"c": "link",
+"p": "First and foremost",
+"m": "Most importantly; before anything else.",
+"r": "F",
+"e": [
+"First and foremost, I thank the Board for its support.",
+"First and foremost, safety."
+],
+"id": "n192"
+},
+{
+"c": "link",
+"p": "Last but not least",
+"m": "Finally, and just as importantly.",
+"r": "N",
+"e": [
+"Last but not least, I thank our drivers.",
+"Last but not least, dessert!"
+],
+"id": "n193"
+},
+{
+"c": "link",
+"p": "By contrast",
+"m": "Shows a difference.",
+"r": "F",
+"e": [
+"Our costs fell; by contrast, competitors' rose.",
+"Lagos is busy; Abuja, by contrast, is calm."
+],
+"id": "n194"
+},
+{
+"c": "link",
+"p": "Moving on to…",
+"m": "Signals a new topic.",
+"r": "N",
+"e": [
+"Moving on to item three: the audit report.",
+"Moving on to weekend plans…"
+],
+"id": "n195"
+},
+{
+"c": "link",
+"p": "In summary",
+"m": "Introduces a short recap.",
+"r": "F",
+"e": [
+"In summary, we are compliant and well capitalised.",
+"In summary, a great day out."
+],
+"id": "n196"
+},
+{
+"c": "link",
+"p": "Not only… but also…",
+"m": "Adds emphasis to two points.",
+"r": "F",
+"e": [
+"The project is not only profitable but also socially impactful.",
+"She's not only smart but also kind."
+],
+"id": "n197"
+}
 ],
 "scenes": [
-{"id":"s1","title":"Presenting to the Board","setting":"You present the quarterly compliance report. The Chairman probes.","reg":"F","roles":{"A":{"name":"Chairman","voice":"rounded"},"B":{"name":"You — Compliance Officer","voice":"buttery"}},"you":"B","lines":[
-["A","Thank you. Before we go further, how would you summarise the quarter?"],
-["B","In a nutshell, Chairman: we are compliant, but we're not out of the woods yet."],
-["A","Go on. What worries you?"],
-["B","Let's talk about the elephant in the room — the two late filings in August. For the avoidance of doubt, both were cured within the grace period."],
-["A","Some members feel we should scrap the whole reporting process and start again."],
-["B","With respect, I'd gently push back on that. The process works; we shouldn't throw the baby out with the bathwater. What we need are tighter guardrails on deadlines."],
-["A","And how do we know the new controls will hold?"],
-["B","That's a fair challenge. I propose an external reviewer to kick the tyres every six months. If our assumptions hold, we'll have zero late filings by June."],
-["A","On balance, that sounds sensible. Anything else?"],
-["B","If you remember one thing from today, let it be this: compliance protects returns. Which brings me to my request for one additional analyst."]
-],"focus":["In a nutshell","not out of the woods","the elephant in the room","For the avoidance of doubt","push back","throw the baby out with the bathwater","guardrails","That's a fair challenge","kick the tyres","If our assumptions hold","On balance","If you remember one thing from today"]},
-{"id":"s2","title":"A call from the regulator","setting":"An SEC desk officer queries a late filing.","reg":"F","roles":{"A":{"name":"SEC desk officer","voice":"glassy"},"B":{"name":"You","voice":"buttery"}},"you":"B","lines":[
-["A","Good afternoon. I'm calling about your quarterly return, which reached us five days late."],
-["B","Good afternoon, and thank you for calling. I take your point, and we accept responsibility for the delay."],
-["A","What caused it?"],
-["B","A system migration. Notwithstanding that, it should not have happened, and we have since put new controls in place."],
-["A","The Commission will want evidence of those controls."],
-["B","Of course. There is a full paper trail — approvals, timelines and the remediation plan. I can send it at your earliest convenience."],
-["A","Please do so by Friday."],
-["B","Certainly. In light of this, we have also moved our internal deadline five working days earlier. Thank you for your understanding."]
-],"focus":["I take your point","Notwithstanding","paper trail","at your earliest convenience","In light of"]},
-{"id":"s3","title":"Pitching to an investor","setting":"A first-time investor is considering the Halal fund.","reg":"N","roles":{"A":{"name":"Investor","voice":"airy"},"B":{"name":"You — Fund Manager","voice":"buttery"}},"you":"B","lines":[
-["A","I'm new to this. I've only dipped a toe in the water with a savings account."],
-["B","That's a sensible start. Let me paint a picture of what the next step could look like."],
-["A","Please. But why your fund and not a cheaper one?"],
-["B","Many managers are in a race to the bottom on fees. We compete on discipline instead: we make our money when we buy, not by hoping."],
-["A","And the returns?"],
-["B","Three years, consistent distributions, every asset Shariah-screened. The numbers speak for themselves."],
-["A","What if your fund isn't right for me?"],
-["B","Then I'll say so and point you to a better fit. Your trust matters more to us than one subscription."]
-],"focus":["dipped a toe in the water","Let me paint a picture","a race to the bottom","make our money when we buy","The numbers speak for themselves","point you to a better fit"]},
-{"id":"s4","title":"Disagreeing with the CEO","setting":"Your CEO wants to hire before the licence is granted.","reg":"N","roles":{"A":{"name":"CEO","voice":"rounded"},"B":{"name":"You","voice":"buttery"}},"you":"B","lines":[
-["A","I want to hire five people for the new unit this month."],
-["B","Could I offer a different perspective? Hiring before the licence is granted would be putting the cart before the horse."],
-["A","But we'll lose momentum."],
-["B","I take your point. Let's not get ahead of ourselves, though — if approval is delayed, we carry the cost without revenue."],
-["A","So what do you suggest?"],
-["B","Front-load the preparation instead: job descriptions, interviews, conditional offers. Then we hit the ground running the day the licence arrives."],
-["A","Fair enough. That might actually move the needle faster."]
-],"focus":["Could I offer a different perspective","putting the cart before the horse","I take your point","Let's not get ahead of ourselves","Front-load","hit the ground running","move the needle"]},
-{"id":"s5","title":"Networking at a conference","setting":"You meet a fintech founder during the coffee break.","reg":"N","roles":{"A":{"name":"Founder","voice":"airy"},"B":{"name":"You","voice":"buttery"}},"you":"B","lines":[
-["A","Hi, I'm Amaka. Your panel comment on ethical finance really turned heads."],
-["B","Thank you, that's kind. I'm Sadiq — I wear many hats at One17: compliance, strategy and fund oversight."],
-["A","Impressive. We're building a payments app and need Shariah advice."],
-["B","Interesting. I'm all ears — what problem are you solving?"],
-["A","Cross-border payments for SMEs. Banks usually reach out to us, but none understand Islamic finance."],
-["B","That's exactly what we bring to the table. Let's exchange details and I'll reach out next week."],
-["A","Perfect. It's been a pleasure."],
-["B","Likewise — I feel blessed to have crossed paths with you. I'll let you get on."]
-],"focus":["turned heads","I wear many hats","I'm all ears","reach out","bring to the table","crossed paths","I'll let you get on"]},
-{"id":"s6","title":"Welcoming a guest home","setting":"An old colleague visits after a long drive from Kaduna.","reg":"C","roles":{"A":{"name":"Guest","voice":"glassy"},"B":{"name":"You (host)","voice":"buttery"}},"you":"B","lines":[
-["B","Welcome, welcome! I hope your journey was trouble-free."],
-["A","It was fine, thank you. The road was better than I expected."],
-["B","Please, make yourself at home. I figured you'd be hungry, so we prepared some food."],
-["A","You shouldn't have! And you climbed those stairs without breaking a sweat."],
-["B","Daily practice! Long time no see — what have you been up to?"],
-["A","Busy with the new business. And this food… you've outdone yourself."],
-["B","Don't mention it. It's a pleasure to have you."]
-],"focus":["I hope your journey was trouble-free","make yourself at home","I figured you'd be hungry","without breaking a sweat","Long time no see","you've outdone yourself","Don't mention it"]},
-{"id":"s7","title":"Catching up with an old friend","setting":"A relaxed evening call with a school friend.","reg":"C","roles":{"A":{"name":"Friend","voice":"rounded"},"B":{"name":"You","voice":"buttery"}},"you":"B","lines":[
-["A","Sadiq! Long time no see. How's life in Abuja?"],
-["B","Alhamdulillah, good. Busy, but good. Prices have gone through the roof, though."],
-["A","Tell me about it. My small shop barely keeps the lights on."],
-["B","Hang in there. Remember when you lost that first job? It turned out to be a blessing in disguise."],
-["A","True! So, are you coming home for the holidays?"],
-["B","Let's play it by ear — it depends on work. But I'm all for it."],
-["A","Fair enough. Greet the family for me."],
-["B","Will do. It's been a pleasure catching up."]
-],"focus":["Long time no see","gone through the roof","keeps the lights on","a blessing in disguise","Let's play it by ear","Fair enough","It's been a pleasure catching up"]},
-{"id":"s8","title":"A remote job interview","setting":"An international firm interviews you for a remote compliance role.","reg":"F","roles":{"A":{"name":"Interviewer","voice":"glassy"},"B":{"name":"You","voice":"buttery"}},"you":"B","lines":[
-["A","Thanks for joining. You already have a senior role — why look now?"],
-["B","I believe the best time to look for a job is when you don't need one. I'm looking for growth, not escape."],
-["A","How would you describe your management style?"],
-["B","Hands-on with standards and hands-off with how people meet them. I set the guardrails, then trust the team."],
-["A","What would you bring to the table here?"],
-["B","Deep experience in Islamic capital markets and regulatory engagement. I'd hit the ground running."],
-["A","And a weakness?"],
-["B","I can burn the midnight oil too often. I'm learning that self-control is empathy with my future self."]
-],"focus":["the best time to look for a job","Hands-on","hands-off","guardrails","bring to the table","hit the ground running","burn the midnight oil","self-control is empathy"]}
+{
+"id": "s1",
+"title": "Presenting to the Board",
+"setting": "You present the quarterly compliance report. The Chairman probes.",
+"reg": "F",
+"roles": {
+"A": {
+"name": "Chairman",
+"voice": "rounded"
+},
+"B": {
+"name": "You — Compliance Officer",
+"voice": "buttery"
+}
+},
+"you": "B",
+"lines": [
+[
+"A",
+"Thank you. Before we go further, how would you summarise the quarter?"
+],
+[
+"B",
+"In a nutshell, Chairman: we are compliant, but we're not out of the woods yet."
+],
+[
+"A",
+"Go on. What worries you?"
+],
+[
+"B",
+"Let's talk about the elephant in the room — the two late filings in August. For the avoidance of doubt, both were cured within the grace period."
+],
+[
+"A",
+"Some members feel we should scrap the whole reporting process and start again."
+],
+[
+"B",
+"With respect, I'd gently push back on that. The process works; we shouldn't throw the baby out with the bathwater. What we need are tighter guardrails on deadlines."
+],
+[
+"A",
+"And how do we know the new controls will hold?"
+],
+[
+"B",
+"That's a fair challenge. I propose an external reviewer to kick the tyres every six months. If our assumptions hold, we'll have zero late filings by June."
+],
+[
+"A",
+"On balance, that sounds sensible. Anything else?"
+],
+[
+"B",
+"If you remember one thing from today, let it be this: compliance protects returns. Which brings me to my request for one additional analyst."
+]
+],
+"focus": [
+"In a nutshell",
+"not out of the woods",
+"the elephant in the room",
+"For the avoidance of doubt",
+"push back",
+"throw the baby out with the bathwater",
+"guardrails",
+"That's a fair challenge",
+"kick the tyres",
+"If our assumptions hold",
+"On balance",
+"If you remember one thing from today"
+]
+},
+{
+"id": "s2",
+"title": "A call from the regulator",
+"setting": "An SEC desk officer queries a late filing.",
+"reg": "F",
+"roles": {
+"A": {
+"name": "SEC desk officer",
+"voice": "glassy"
+},
+"B": {
+"name": "You",
+"voice": "buttery"
+}
+},
+"you": "B",
+"lines": [
+[
+"A",
+"Good afternoon. I'm calling about your quarterly return, which reached us five days late."
+],
+[
+"B",
+"Good afternoon, and thank you for calling. I take your point, and we accept responsibility for the delay."
+],
+[
+"A",
+"What caused it?"
+],
+[
+"B",
+"A system migration. Notwithstanding that, it should not have happened, and we have since put new controls in place."
+],
+[
+"A",
+"The Commission will want evidence of those controls."
+],
+[
+"B",
+"Of course. There is a full paper trail — approvals, timelines and the remediation plan. I can send it at your earliest convenience."
+],
+[
+"A",
+"Please do so by Friday."
+],
+[
+"B",
+"Certainly. In light of this, we have also moved our internal deadline five working days earlier. Thank you for your understanding."
+]
+],
+"focus": [
+"I take your point",
+"Notwithstanding",
+"paper trail",
+"at your earliest convenience",
+"In light of"
+]
+},
+{
+"id": "s3",
+"title": "Pitching to an investor",
+"setting": "A first-time investor is considering the Halal fund.",
+"reg": "N",
+"roles": {
+"A": {
+"name": "Investor",
+"voice": "airy"
+},
+"B": {
+"name": "You — Fund Manager",
+"voice": "buttery"
+}
+},
+"you": "B",
+"lines": [
+[
+"A",
+"I'm new to this. I've only dipped a toe in the water with a savings account."
+],
+[
+"B",
+"That's a sensible start. Let me paint a picture of what the next step could look like."
+],
+[
+"A",
+"Please. But why your fund and not a cheaper one?"
+],
+[
+"B",
+"Many managers are in a race to the bottom on fees. We compete on discipline instead: we make our money when we buy, not by hoping."
+],
+[
+"A",
+"And the returns?"
+],
+[
+"B",
+"Three years, consistent distributions, every asset Shariah-screened. The numbers speak for themselves."
+],
+[
+"A",
+"What if your fund isn't right for me?"
+],
+[
+"B",
+"Then I'll say so and point you to a better fit. Your trust matters more to us than one subscription."
+]
+],
+"focus": [
+"dipped a toe in the water",
+"Let me paint a picture",
+"a race to the bottom",
+"make our money when we buy",
+"The numbers speak for themselves",
+"point you to a better fit"
+]
+},
+{
+"id": "s4",
+"title": "Disagreeing with the CEO",
+"setting": "Your CEO wants to hire before the licence is granted.",
+"reg": "N",
+"roles": {
+"A": {
+"name": "CEO",
+"voice": "rounded"
+},
+"B": {
+"name": "You",
+"voice": "buttery"
+}
+},
+"you": "B",
+"lines": [
+[
+"A",
+"I want to hire five people for the new unit this month."
+],
+[
+"B",
+"Could I offer a different perspective? Hiring before the licence is granted would be putting the cart before the horse."
+],
+[
+"A",
+"But we'll lose momentum."
+],
+[
+"B",
+"I take your point. Let's not get ahead of ourselves, though — if approval is delayed, we carry the cost without revenue."
+],
+[
+"A",
+"So what do you suggest?"
+],
+[
+"B",
+"Front-load the preparation instead: job descriptions, interviews, conditional offers. Then we hit the ground running the day the licence arrives."
+],
+[
+"A",
+"Fair enough. That might actually move the needle faster."
+]
+],
+"focus": [
+"Could I offer a different perspective",
+"putting the cart before the horse",
+"I take your point",
+"Let's not get ahead of ourselves",
+"Front-load",
+"hit the ground running",
+"move the needle"
+]
+},
+{
+"id": "s5",
+"title": "Networking at a conference",
+"setting": "You meet a fintech founder during the coffee break.",
+"reg": "N",
+"roles": {
+"A": {
+"name": "Founder",
+"voice": "airy"
+},
+"B": {
+"name": "You",
+"voice": "buttery"
+}
+},
+"you": "B",
+"lines": [
+[
+"A",
+"Hi, I'm Amaka. Your panel comment on ethical finance really turned heads."
+],
+[
+"B",
+"Thank you, that's kind. I'm Sadiq — I wear many hats at One17: compliance, strategy and fund oversight."
+],
+[
+"A",
+"Impressive. We're building a payments app and need Shariah advice."
+],
+[
+"B",
+"Interesting. I'm all ears — what problem are you solving?"
+],
+[
+"A",
+"Cross-border payments for SMEs. Banks usually reach out to us, but none understand Islamic finance."
+],
+[
+"B",
+"That's exactly what we bring to the table. Let's exchange details and I'll reach out next week."
+],
+[
+"A",
+"Perfect. It's been a pleasure."
+],
+[
+"B",
+"Likewise — I feel blessed to have crossed paths with you. I'll let you get on."
+]
+],
+"focus": [
+"turned heads",
+"I wear many hats",
+"I'm all ears",
+"reach out",
+"bring to the table",
+"crossed paths",
+"I'll let you get on"
+]
+},
+{
+"id": "s6",
+"title": "Welcoming a guest home",
+"setting": "An old colleague visits after a long drive from Kaduna.",
+"reg": "C",
+"roles": {
+"A": {
+"name": "Guest",
+"voice": "glassy"
+},
+"B": {
+"name": "You (host)",
+"voice": "buttery"
+}
+},
+"you": "B",
+"lines": [
+[
+"B",
+"Welcome, welcome! I hope your journey was trouble-free."
+],
+[
+"A",
+"It was fine, thank you. The road was better than I expected."
+],
+[
+"B",
+"Please, make yourself at home. I figured you'd be hungry, so we prepared some food."
+],
+[
+"A",
+"You shouldn't have! And you climbed those stairs without breaking a sweat."
+],
+[
+"B",
+"Daily practice! Long time no see — what have you been up to?"
+],
+[
+"A",
+"Busy with the new business. And this food… you've outdone yourself."
+],
+[
+"B",
+"Don't mention it. It's a pleasure to have you."
+]
+],
+"focus": [
+"I hope your journey was trouble-free",
+"make yourself at home",
+"I figured you'd be hungry",
+"without breaking a sweat",
+"Long time no see",
+"you've outdone yourself",
+"Don't mention it"
+]
+},
+{
+"id": "s7",
+"title": "Catching up with an old friend",
+"setting": "A relaxed evening call with a school friend.",
+"reg": "C",
+"roles": {
+"A": {
+"name": "Friend",
+"voice": "rounded"
+},
+"B": {
+"name": "You",
+"voice": "buttery"
+}
+},
+"you": "B",
+"lines": [
+[
+"A",
+"Sadiq! Long time no see. How's life in Abuja?"
+],
+[
+"B",
+"Alhamdulillah, good. Busy, but good. Prices have gone through the roof, though."
+],
+[
+"A",
+"Tell me about it. My small shop barely keeps the lights on."
+],
+[
+"B",
+"Hang in there. Remember when you lost that first job? It turned out to be a blessing in disguise."
+],
+[
+"A",
+"True! So, are you coming home for the holidays?"
+],
+[
+"B",
+"Let's play it by ear — it depends on work. But I'm all for it."
+],
+[
+"A",
+"Fair enough. Greet the family for me."
+],
+[
+"B",
+"Will do. It's been a pleasure catching up."
+]
+],
+"focus": [
+"Long time no see",
+"gone through the roof",
+"keeps the lights on",
+"a blessing in disguise",
+"Let's play it by ear",
+"Fair enough",
+"It's been a pleasure catching up"
+]
+},
+{
+"id": "s8",
+"title": "A remote job interview",
+"setting": "An international firm interviews you for a remote compliance role.",
+"reg": "F",
+"roles": {
+"A": {
+"name": "Interviewer",
+"voice": "glassy"
+},
+"B": {
+"name": "You",
+"voice": "buttery"
+}
+},
+"you": "B",
+"lines": [
+[
+"A",
+"Thanks for joining. You already have a senior role — why look now?"
+],
+[
+"B",
+"I believe the best time to look for a job is when you don't need one. I'm looking for growth, not escape."
+],
+[
+"A",
+"How would you describe your management style?"
+],
+[
+"B",
+"Hands-on with standards and hands-off with how people meet them. I set the guardrails, then trust the team."
+],
+[
+"A",
+"What would you bring to the table here?"
+],
+[
+"B",
+"Deep experience in Islamic capital markets and regulatory engagement. I'd hit the ground running."
+],
+[
+"A",
+"And a weakness?"
+],
+[
+"B",
+"I can burn the midnight oil too often. I'm learning that self-control is empathy with my future self."
+]
+],
+"focus": [
+"the best time to look for a job",
+"Hands-on",
+"hands-off",
+"guardrails",
+"bring to the table",
+"hit the ground running",
+"burn the midnight oil",
+"self-control is empathy"
+]
+}
 ]
 }

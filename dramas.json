@@ -1,473 +1,3385 @@
 {
 "series": [
- {"id":"A","title":"The Boardroom","set":"F","blurb":"Leadership, board pressure and investor trust at a fund manager."},
- {"id":"B","title":"Rules of the Game","set":"F","blurb":"Regulators, risk and building a culture of compliance."},
- {"id":"C","title":"Founders' Table","set":"M","blurb":"Building businesses: sites, pitches and tough negotiations."},
- {"id":"D","title":"Home Front","set":"C","blurb":"Family life across the distance — warmth, patience and respect."},
- {"id":"E","title":"Off the Clock","set":"C","blurb":"Friends, football, celebrations and old classmates."},
- {"id":"F","title":"Career Moves","set":"M","blurb":"Interviews, networking and asking for what you're worth."}
+{
+"id": "A",
+"title": "The Boardroom",
+"set": "F",
+"blurb": "Leadership, board pressure and investor trust at a fund manager."
+},
+{
+"id": "B",
+"title": "Rules of the Game",
+"set": "F",
+"blurb": "Regulators, risk and building a culture of compliance."
+},
+{
+"id": "C",
+"title": "Founders' Table",
+"set": "M",
+"blurb": "Building businesses: sites, pitches and tough negotiations."
+},
+{
+"id": "D",
+"title": "Home Front",
+"set": "C",
+"blurb": "Family life across the distance — warmth, patience and respect."
+},
+{
+"id": "E",
+"title": "Off the Clock",
+"set": "C",
+"blurb": "Friends, football, celebrations and old classmates."
+},
+{
+"id": "F",
+"title": "Career Moves",
+"set": "M",
+"blurb": "Interviews, networking and asking for what you're worth."
+},
+{
+"id": "G",
+"title": "Leading People",
+"set": "M",
+"blurb": "Feedback, pushing back upward and celebrating a team — the language of leadership."
+},
+{
+"id": "H",
+"title": "Everyday Abuja",
+"set": "C",
+"blurb": "Mechanics, hospital visits and bank calls — fluent English for daily life."
+}
 ],
 "episodes": [
-{"id":"A1","s":"A","n":1,"set":"F","title":"The Quarter That Nearly Slipped","log":"A late filing, a tense Board and a Compliance Officer who chooses candour over excuses.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"C":{"name":"Chairman Bello","g":"m","acc":"ng"},"D":{"name":"Mrs Okafor, Director","g":"f","acc":"ng"}},
- "intro":"Welcome to Fasāḥah Theatre. I'm your host. Today we are in a boardroom in Abuja. The quarter has been difficult, and a regulatory filing almost went in late. Listen to how Sadiq takes responsibility without sounding defensive — and how he turns a hard question into a plan.",
- "drama":[
- ["C","Good morning, everyone. Let's go straight to compliance. Sadiq, I understand we came close to missing a deadline."],
- ["S","Good morning, Chairman. Yes, we did, and I'll be candid with you: it was closer than it should ever have been."],
- ["D","Closer than it should have been? That is not the kind of language I like to hear from a control function."],
- ["S","That's a fair challenge, Mrs Okafor. To put it in context, the data from operations arrived three days late. But I'm not here to make excuses. I own the outcome."],
- ["C","Then tell us what you've done about it."],
- ["S","Two things. As a stopgap, I now personally sign off every filing five working days before it is due. For the long term, we are automating the reminders and the data checks."],
- ["D","And how confident are you that this won't happen again?"],
- ["S","We've stress-tested the new process against the last four quarters. The margin for error is now a full week, not a single day."],
- ["C","Hmm. That is reassuring. But I would like to see it work before I relax."],
- ["S","Absolutely, Chairman. I'd rather under-promise and over-deliver. I will report back at the next meeting with evidence, not assurances."],
- ["D","Good. That is the answer I wanted to hear."]
- ],
- "lessons":[
- {"p":"I'll be candid with you","r":"F","why":"It signals honesty before difficult news. Saying it first earns trust, because the Board knows you are not hiding anything.","alt":"To be frank; I won't sugar-coat it."},
- {"p":"That's a fair challenge","r":"F","why":"Sadiq accepts the director's criticism as reasonable instead of becoming defensive. It lowers the temperature in the room.","alt":"You're right to press me on that; that's a reasonable concern."},
- {"p":"I own the outcome","r":"F","why":"A short, powerful sentence of accountability. Leaders who own outcomes are trusted to fix them.","alt":"The responsibility is mine; I take full responsibility."},
- {"p":"As a stopgap","r":"N","why":"A stopgap is a temporary fix while a permanent solution is built. Pairing it with 'for the long term' shows a complete plan.","alt":"As an interim measure; in the meantime."},
- {"p":"The margin for error","r":"N","why":"How much room you have before something goes wrong. Quantifying it — a full week — makes the claim concrete.","alt":"The buffer; the room for manoeuvre."},
- {"p":"Evidence, not assurances","r":"F","why":"A neat contrast that promises proof rather than promises. Contrasts like this are memorable in formal speech.","alt":"Results, not words; I'll let the numbers speak."}
- ],
- "outro":"Notice the shape of Sadiq's answers: admit, explain briefly, own it, then give a plan with numbers. Your challenge: think of one thing that went wrong at work recently. Say aloud how you would report it using 'I'll be candid', 'I own the outcome' and 'as a stopgap'."},
-
-{"id":"A2","s":"A","n":2,"set":"F","title":"The Investor Who Wanted Out","log":"An angry investor demands his money back today. Calm, empathy and clear limits save the relationship.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"I":{"name":"Alhaji Garba, Investor","g":"m","acc":"ng"}},
- "intro":"Welcome back to Fasāḥah Theatre. Today an investor calls, upset and suspicious. This is where words matter most. Listen for how Sadiq acknowledges feelings first, then explains the rules — firmly, but kindly.",
- "drama":[
- ["I","Sadiq, I have been reading things online. I want all my money back. Today."],
- ["S","Alhaji, thank you for calling me directly. I completely understand your frustration, and I want to help."],
- ["I","Understand? My money is sitting in a fund I can't see!"],
- ["S","Let me walk you through exactly where it is. Your units are invested in the Halal fund, and the latest valuation was published on Friday. I can send it to you right after this call."],
- ["I","Fine. But I still want to redeem everything."],
- ["S","That is entirely your right, and we will honour it. Within our mandate, redemptions are processed within five working days. I can start the process today, in good faith, while you review the report."],
- ["I","Five days? Why not today?"],
- ["S","Because we have to sell assets at a fair price, so that no investor — including you — is disadvantaged. I would rather tell you the truth than make a promise I can't keep."],
- ["I","Hmm. At least you are straightforward."],
- ["S","Bear with me for one more minute. Would you like to read the report first? If you still want to leave, I'll keep you posted at every step."],
- ["I","Send it. I will read it tonight."]
- ],
- "lessons":[
- {"p":"I completely understand your frustration","r":"F","why":"Naming the other person's emotion calms it. Anger often drops once people feel heard.","alt":"I can see why you're upset; I'd feel the same in your position."},
- {"p":"Let me walk you through","r":"N","why":"An offer to explain step by step. It turns confusion into clarity and puts you in a helpful role.","alt":"Let me take you through it; allow me to explain."},
- {"p":"Within our mandate","r":"F","why":"Mandate means the formal rules and limits of what you are allowed to do. It explains the limit without sounding personal.","alt":"Under our rules; in line with the fund's terms."},
- {"p":"In good faith","r":"F","why":"Acting honestly and with sincere intention. It reassures the investor that the process is not a delaying trick.","alt":"Sincerely; with every intention of honouring it."},
- {"p":"Bear with me","r":"N","why":"A polite request for patience. It keeps the conversation open when someone is ready to hang up.","alt":"Give me a moment; please be patient with me."},
- {"p":"I'll keep you posted","r":"N","why":"A promise of regular updates. Small, but it rebuilds trust.","alt":"I'll keep you informed; you'll hear from me at each stage."}
- ],
- "outro":"The pattern here is empathy, facts, limits and options. Your challenge: imagine a client is angry with you. Say three sentences aloud using 'I completely understand your frustration', 'let me walk you through' and 'bear with me'."},
-
-{"id":"A3","s":"A","n":3,"set":"F","title":"The Strategy Retreat","log":"Sadiq facilitates a strategy session where everyone wants to talk at once.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"E":{"name":"The CEO","g":"m","acc":"ng"},"R":{"name":"Rukayya, Head of Sales","g":"f","acc":"ng"},"T":{"name":"Tunde, Head of Operations","g":"m","acc":"ng"}},
- "intro":"Today, Sadiq is not the expert in the room — he is the facilitator. Facilitators need special language: to steer, to pause ideas, to invite disagreement and to sum up. Listen for each of those moves.",
- "drama":[
- ["S","Good morning, all. Our goal today is simple: agree on three priorities for next year. Let's start with the big picture. What is our north star?"],
- ["R","Growth. We need more investors, full stop."],
- ["T","Growth without systems will break us. Operations is already stretched."],
- ["S","Both valid points. Rukayya, let me play devil's advocate for a second: if we doubled investors tomorrow, could we serve them well?"],
- ["R","Honestly? Not yet."],
- ["E","What about the new property fund idea?"],
- ["S","It's a strong idea, sir. Can we park that for now and come back to it after lunch? I want us to align on the foundations first."],
- ["E","Fair enough."],
- ["T","Then let's look for quick wins — digital onboarding could save us two days per client."],
- ["S","Excellent. So we have quick wins and the long game. Who would like to take ownership of digital onboarding?"],
- ["T","I'll take it."],
- ["S","Thank you, Tunde. To recap: our north star is sustainable growth, the first quick win is digital onboarding, and the property fund is parked until after lunch."]
- ],
- "lessons":[
- {"p":"our north star","r":"N","why":"The guiding goal that directs every decision, like the star travellers navigate by.","alt":"Our guiding goal; our overarching aim."},
- {"p":"play devil's advocate","r":"N","why":"To argue the opposite side on purpose, to test an idea. Saying it openly stops people taking the challenge personally.","alt":"Let me push back for argument's sake; to test the idea."},
- {"p":"park that for now","r":"N","why":"To set an idea aside temporarily without rejecting it. It respects the CEO's idea while protecting the agenda.","alt":"Put a pin in it; come back to it later."},
- {"p":"align on","r":"F","why":"To reach a shared agreement. Common in strategy work.","alt":"Agree on; get on the same page about."},
- {"p":"quick wins and the long game","r":"N","why":"A contrast between easy, fast results and patient strategic work. Good plans need both.","alt":"Low-hanging fruit versus long-term bets."},
- {"p":"To recap","r":"N","why":"Signals a summary. Ending with a recap is the mark of a strong chair.","alt":"To sum up; so, where we've landed is…"}
- ],
- "outro":"Facilitators guide the conversation without dominating it. Your challenge: chair an imaginary meeting about your family's holiday plans. Use 'north star', 'park that' and 'to recap'."},
-
-{"id":"B1","s":"B","n":1,"set":"F","title":"The Letter from the Commission","log":"A regulator's letter arrives. Sadiq and the company's lawyer craft a reply that is firm, respectful and precise.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"L":{"name":"Barrister Ifeoma","g":"f","acc":"ng"}},
- "intro":"Formal correspondence has its own music. Today Sadiq works with the company's lawyer on a reply to the regulator. Listen to the phrases that make a letter sound professional — and the ones they decide to avoid.",
- "drama":[
- ["L","Sadiq, I've read the Commission's letter. Their tone is quite sharp."],
- ["S","It is. My instinct is to defend ourselves line by line, but I think we should be measured."],
- ["L","Agreed. Let's open with: 'With reference to your letter dated the third of December…'"],
- ["S","Good. Then: 'We wish to clarify that the delay arose from a system migration, which has since been resolved.'"],
- ["L","I'd avoid 'resolved' unless we can prove it. Say 'which has since been addressed through the remedial measures set out below.'"],
- ["S","That's better — it points to evidence. And we should acknowledge their concern, not argue with it."],
- ["L","Yes. 'We take this matter seriously and remain committed to full compliance.'"],
- ["S","Should we mark it 'without prejudice'?"],
- ["L","No. That's for settlement negotiations. Here we want an open, cooperative record."],
- ["S","Understood. And we close with: 'Please do not hesitate to contact the undersigned should you require any further information.'"],
- ["L","Perfect. Firm, factual and respectful. Send me the final draft by noon."]
- ],
- "lessons":[
- {"p":"With reference to your letter dated…","r":"F","why":"The standard opening for a formal reply. It anchors the response to the exact document.","alt":"Further to your letter of…; we refer to your letter dated…"},
- {"p":"We wish to clarify that…","r":"F","why":"A courteous way to correct a misunderstanding without saying 'you are wrong'.","alt":"We would like to explain that…; for clarity…"},
- {"p":"remedial measures","r":"F","why":"Actions taken to fix a problem. Regulators look for this exact idea.","alt":"Corrective actions; steps taken to address the issue."},
- {"p":"We remain committed to…","r":"F","why":"Restates your values and intention. It closes the distance created by criticism.","alt":"We are fully committed to…; we continue to prioritise…"},
- {"p":"without prejudice","r":"F","why":"A legal label used in settlement talks so statements cannot be used against you later. The lawyer explains it is wrong here — a valuable nuance.","alt":"(Use only on legal advice.)"},
- {"p":"Please do not hesitate to contact the undersigned","r":"F","why":"A classic formal close. 'The undersigned' means the person who signs the letter.","alt":"Should you require further information, please contact me."}
- ],
- "outro":"Formal letters reward precision: say only what you can prove, acknowledge the concern and point to evidence. Your challenge: say aloud the opening and closing lines of a letter replying to a complaint."},
-
-{"id":"B2","s":"B","n":2,"set":"F","title":"The Politically Exposed Client","log":"Sales wants to onboard a wealthy, well-connected client by Friday. Compliance says not so fast.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"R":{"name":"Rukayya, Head of Sales","g":"f","acc":"ng"}},
- "intro":"Every compliance officer meets this moment: a big client, a tight deadline and a colleague who sees you as the obstacle. Listen to how Sadiq holds the line while keeping the relationship warm.",
- "drama":[
- ["R","Sadiq, this client is ready to invest five hundred million. I need him onboarded by Friday."],
- ["S","That's great news for the firm, and I hear the commercial pressure. But he is a politically exposed person, so we need enhanced due diligence."],
- ["R","Can't we do it after he invests?"],
- ["S","I'm afraid that's non-negotiable. If we accept funds before verifying their source, we take on a reputational risk we simply can't price."],
- ["R","You always say no!"],
- ["S","I understand why it feels that way. But I'm not trying to stop the deal — let's find a way to yes."],
- ["R","Go on."],
- ["S","If your team collects his source-of-wealth documents today, I will prioritise the review and give you an answer by Wednesday."],
- ["R","Wednesday? That actually works."],
- ["S","Good. Speed and safety don't have to be enemies. We just have to plan."]
- ],
- "lessons":[
- {"p":"I hear the commercial pressure","r":"N","why":"Acknowledges the colleague's reality before stating the rule. It makes the 'no' easier to accept.","alt":"I understand the business need; I know the target matters."},
- {"p":"enhanced due diligence","r":"F","why":"Deeper checks for higher-risk clients. A precise technical term that carries authority.","alt":"Extra checks; deeper verification."},
- {"p":"That's non-negotiable","r":"F","why":"A firm boundary. Saying it calmly, with 'I'm afraid', keeps it polite.","alt":"That's a red line; there's no flexibility on that."},
- {"p":"a reputational risk we can't price","r":"F","why":"A vivid way to say the damage could be too large to measure. Investment language for a compliance point.","alt":"A risk to our name we can't afford."},
- {"p":"let's find a way to yes","r":"N","why":"Turns the conversation from conflict to problem-solving. It shows compliance as a partner.","alt":"Let's work out how to make this happen properly."},
- {"p":"Speed and safety don't have to be enemies","r":"N","why":"Personifying two ideas makes the closing line memorable.","alt":"We can be fast and careful."}
- ],
- "outro":"Holding the line is easier when you offer a path. Your challenge: say no to a request at work, then offer a way to yes, using 'I hear the pressure' and 'non-negotiable'."},
-
-{"id":"B3","s":"B","n":3,"set":"F","title":"The Compliance Town Hall","log":"Sadiq speaks to all staff. He wants them to see compliance as protection, not punishment.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"Q":{"name":"Junior analyst","g":"f","acc":"ng"}},
- "intro":"Speaking to a whole company is different from speaking in a meeting. You need stories, rhythm and simple messages. Listen for the rhetorical tools Sadiq uses — a question, a rule of three and a memorable line.",
- "drama":[
- ["S","Good afternoon, everyone. Let me start with a question: who here has ever been stopped by a traffic warden?"],
- ["S","Many hands! Did any of you think, 'This warden hates me'? Of course not. We know the rules keep the roads safe. Compliance is the same. We are not the department of no."],
- ["S","Our culture rests on three things: honesty, documentation and courage. Honesty when we make mistakes. Documentation so that our work speaks for itself. And courage to speak up when something feels wrong."],
- ["S","And it starts at the top. The tone at the top is set by management, but the culture is lived by all of us — every day, in every file."],
- ["Q","Sir, what if I'm not sure whether something is a problem?"],
- ["S","Excellent question. My rule is simple: if in doubt, ask. A question costs you two minutes. A mistake can cost the firm its licence."],
- ["Q","And we won't get into trouble for asking?"],
- ["S","Never. In this firm, nobody has ever been punished for asking. People get into trouble for staying silent."],
- ["S","So, let me leave you with this: rules protect the firm, but people protect the rules. Thank you."]
- ],
- "lessons":[
- {"p":"Let me start with a question","r":"N","why":"Opening with a question wakes the audience up and gets them involved from the first minute.","alt":"I'd like to begin with a quick question."},
- {"p":"We are not the department of no","r":"N","why":"Names a common prejudice and rejects it. Humour plus honesty wins a sceptical audience.","alt":"We're here to help you say yes safely."},
- {"p":"rests on three things","r":"N","why":"The rule of three: people remember lists of three. Each item is then explained in one line.","alt":"Three pillars; three principles."},
- {"p":"the tone at the top","r":"F","why":"A governance term for the example set by leaders. It shows expertise.","alt":"Leadership by example."},
- {"p":"If in doubt, ask","r":"N","why":"A short rule that people can repeat. Short rules travel.","alt":"When unsure, check first."},
- {"p":"rules protect the firm, but people protect the rules","r":"F","why":"A chiasmus — the words swap places. It gives a speech a polished, memorable ending.","alt":"(A closing line people will quote.)"}
- ],
- "outro":"Great talks are built, not improvised: a question, a story, three points and a closing line. Your challenge: give a one-minute talk on punctuality to your team, using a question and the rule of three."},
-
-{"id":"C1","s":"C","n":1,"set":"M","title":"Site Visit in the Rain","log":"At a construction site, the project is behind schedule. Sadiq moves between site banter and boardroom firmness.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"P":{"name":"Engineer Musa, Project Director","g":"m","acc":"ng"},"K":{"name":"Chief Emeka, Contractor","g":"m","acc":"ng"}},
- "intro":"Our first mixed-setting drama. Sadiq visits a construction site. The mood starts friendly, then turns serious. Notice how his language shifts — relaxed at the gate, precise when money and safety come up.",
- "drama":[
- ["K","Ah, Chairman! You came in this rain? You are a serious man o."],
- ["S","Chief Emeka! Rain or shine, I had to see the progress with my own eyes. How's the family?"],
- ["K","All well, thank God. Come, let me show you round."],
- ["P","Sir, I have to be honest. We're about three weeks behind schedule."],
- ["S","Three weeks. Okay. I'm not here to point fingers — let's get to the bottom of it."],
- ["K","The cement supplier delayed, and the rain…"],
- ["P","And some of the blockwork had to be redone. It didn't meet the specification."],
- ["S","Chief, I value our relationship, but we cannot cut corners on quality. If a wall fails, my name and yours go down with it."],
- ["K","I hear you. It won't happen again."],
- ["S","Thank you. Engineer, please prepare a recovery plan with a contingency for the rainy season. Let's touch base on Friday to review it."],
- ["P","Noted, sir."],
- ["S","Good. Now, Chief — that roasted corn by the gate smells too good. Let's have some before I leave."]
- ],
- "lessons":[
- {"p":"Rain or shine","r":"C","why":"Whatever happens. A warm, casual phrase that also shows commitment.","alt":"No matter what; come what may."},
- {"p":"behind schedule","r":"N","why":"Later than planned. The neutral, standard project phrase.","alt":"Running late; off the timeline."},
- {"p":"I'm not here to point fingers","r":"N","why":"Lowers fear so people tell the truth. You get better information when people don't feel attacked.","alt":"This isn't about blame."},
- {"p":"get to the bottom of it","r":"N","why":"Find the real cause. It shows determination without aggression.","alt":"Find the root cause; work out what really happened."},
- {"p":"cut corners","r":"N","why":"Save time or money by doing something badly. Sadiq uses it to draw a clear line on quality.","alt":"Compromise on quality; skimp."},
- {"p":"touch base","r":"N","why":"Check in briefly. Common in business, friendly in tone.","alt":"Catch up; check in."}
- ],
- "outro":"Code-switching — moving between casual and formal — is a real skill. Sadiq joked at the gate, was firm on quality, and warm again at the end. Your challenge: describe a delay at work in two versions — one for a friend and one for your board."},
-
-{"id":"C2","s":"C","n":2,"set":"M","title":"The Pitch Over Suya","log":"Over suya with a wealthy friend, Sadiq pitches a smart-home business — without making it awkward.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"F":{"name":"Kabir, old friend","g":"m","acc":"ng"}},
- "intro":"Pitching to a friend is delicate. Push too hard and you damage the friendship; too soft and you miss the chance. Listen to how Sadiq mixes friendly talk with a sharp business case.",
- "drama":[
- ["F","Sadiq! This suya is the real deal. So, you said you wanted to run something by me?"],
- ["S","Yes, but eat first — business can wait five minutes."],
- ["F","Ha! Okay, go on, I'm listening."],
- ["S","Hear me out. Electricity bills in Abuja have gone through the roof. Our smart-home systems cut a household's energy use by about a quarter."],
- ["F","Sounds nice. But does it make money?"],
- ["S","Fair question. The numbers stack up: each installation pays for itself in under two years, and we earn from maintenance after that."],
- ["F","And how much of your own money is in it?"],
- ["S","Good question. Our partners have real skin in the game. We're not asking anyone to take a risk we haven't taken ourselves."],
- ["F","Hmm. For an estate developer, this could be a no-brainer."],
- ["S","Exactly. But no pressure at all. Sleep on it, and if you're interested, I'll send you the one-page summary."],
- ["F","Send it. And order more suya — you're paying, since you're the businessman now!"]
- ],
- "lessons":[
- {"p":"run something by you","r":"C","why":"Ask someone's opinion on an idea. Softer than 'I want to pitch you'.","alt":"Get your view on something; bounce an idea off you."},
- {"p":"Hear me out","r":"C","why":"Asks the listener to let you finish before judging. Good for a bold idea.","alt":"Give me a minute to explain."},
- {"p":"The numbers stack up","r":"N","why":"The figures make sense and support the case. Confident but not boastful.","alt":"The figures add up; the business case is solid."},
- {"p":"skin in the game","r":"N","why":"Your own money or risk is involved. Investors trust founders who share the risk.","alt":"We're invested ourselves; we've put our own money in."},
- {"p":"a no-brainer","r":"C","why":"A decision so obviously good it needs no thought. Notice the friend says it — the best pitch lets the listener reach the conclusion.","alt":"An easy decision; obvious choice."},
- {"p":"No pressure. Sleep on it","r":"C","why":"Removes pressure and protects the friendship. Paradoxically, it often increases interest.","alt":"Take your time; think it over."}
- ],
- "outro":"The best informal pitches are short, curious and pressure-free. Your challenge: pitch one of your business ideas to a friend in under one minute, using 'hear me out', 'the numbers stack up' and 'sleep on it'."},
-
-{"id":"C3","s":"C","n":3,"set":"M","title":"Negotiating the Cleaning Contract","log":"A facility manager wants a discount. Sadiq protects the margin and still closes the deal.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"M":{"name":"Mrs Adeyemi, Facility Manager","g":"f","acc":"ng"}},
- "intro":"Negotiation is a conversation about value, not just price. Today Sadiq negotiates a cleaning contract for an office complex. Listen for questions that uncover needs, a clear floor price and a tidy close.",
- "drama":[
- ["M","Your proposal is good, Mr Sadiq, but your price is twenty per cent higher than another company's."],
- ["S","Thank you for being direct, madam. May I ask — what would it take for us to win this contract?"],
- ["M","Honestly, a lower price. My budget is tight this year."],
- ["S","I understand. Let me explain what's inside our price: trained staff, insured equipment and a supervisor on site every day. That's value for money, not just a lower bill."],
- ["M","Still, can you come down?"],
- ["S","Let's meet halfway on scope. If we clean the conference rooms three days a week instead of daily, I can reduce the price by ten per cent."],
- ["M","Ten per cent? I was hoping for fifteen."],
- ["S","I want to be transparent with you: ten per cent is our floor. Below that, we'd have to cut quality, and that would be a deal-breaker for both of us."],
- ["M","Hmm. Fair enough. Ten per cent with the reduced schedule."],
- ["S","Wonderful. I'll put it in writing today and send the revised contract by close of business."]
- ],
- "lessons":[
- {"p":"What would it take…?","r":"N","why":"A powerful negotiation question that reveals the other side's real needs.","alt":"What would you need to see?; what would make this work for you?"},
- {"p":"value for money","r":"N","why":"Shifts the discussion from cost to benefit.","alt":"Good value; worth every naira."},
- {"p":"meet halfway","r":"N","why":"Compromise. Sadiq trades scope for price instead of simply cutting price.","alt":"Find a middle ground; split the difference."},
- {"p":"That's our floor","r":"N","why":"The lowest acceptable price. Stated clearly, it ends haggling.","alt":"That's our bottom line; that's as low as we can go."},
- {"p":"a deal-breaker","r":"N","why":"Something that would end the agreement. Sadiq frames it as bad for both sides.","alt":"A non-starter; something we can't accept."},
- {"p":"put it in writing","r":"N","why":"Confirm formally. Always close a verbal agreement this way.","alt":"Confirm by email; document it."}
- ],
- "outro":"Trade, don't just concede: when price must fall, ask for something back. Your challenge: negotiate the price of a service you buy — say aloud a question, a trade and a floor."},
-
-{"id":"D1","s":"D","n":1,"set":"C","title":"Sunday Video Call","log":"Away from home for work, Sadiq makes the most of a Sunday call with his wife and sons.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"W":{"name":"His wife","g":"f","acc":"ng"},"B":{"name":"His elder son","g":"m","acc":"ng"}},
- "intro":"Some of the most important English we speak is at home. Today: a video call between Sadiq and his family. Listen for warmth, encouragement and the small phrases that make people feel seen.",
- "drama":[
- ["B","Daddy! Daddy, can you see me?"],
- ["S","I can see you, champ! Look at you — you've grown since last week!"],
- ["B","I came second in the spelling competition!"],
- ["S","Second? I'm so proud of you. Tell me, which word was the hardest?"],
- ["B","'Necessary'. Two S's!"],
- ["S","One collar, two sleeves — that's how I remember it. Well done, my boy. You made my day."],
- ["W","He's been waiting all morning to tell you. How was your week, really?"],
- ["S","Busy, to be honest. Long meetings. But seeing you all makes it worth it. And you? How are you holding up?"],
- ["W","It's a lot with three children, but we're managing."],
- ["S","I know it isn't easy, and I don't take it for granted. Hang in there — I'm counting down the days until I'm home."],
- ["W","We are too. Don't forget to eat properly."],
- ["S","Yes, madam! And remember, I've got your back, even from here."]
- ],
- "lessons":[
- {"p":"I'm so proud of you","r":"C","why":"Simple and powerful. Following it with a question shows real interest, not just a routine compliment.","alt":"That's brilliant; well done, I'm really proud."},
- {"p":"You made my day","r":"C","why":"You made me very happy today. Children love to know they brought joy.","alt":"That's the best news I've had all week."},
- {"p":"How was your week, really?","r":"C","why":"Adding 'really' invites an honest answer instead of 'fine'.","alt":"Tell me honestly, how are you doing?"},
- {"p":"How are you holding up?","r":"C","why":"Asks how someone is coping under pressure. Caring and specific.","alt":"How are you coping?"},
- {"p":"I don't take it for granted","r":"N","why":"Expresses appreciation for effort that often goes unnoticed.","alt":"I really appreciate everything you do."},
- {"p":"I've got your back","r":"C","why":"I support you and will protect you. Warm and reassuring.","alt":"I'm always here for you; you can count on me."}
- ],
- "outro":"At home, fluency means warmth and attention, not big words. Your challenge: on your next family call, use 'how are you holding up?' and 'I don't take it for granted', and notice the response."},
-
-{"id":"D2","s":"D","n":2,"set":"C","title":"Mum Knows Best","log":"Sadiq's mother has strong views about a family matter. He disagrees — respectfully.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"M":{"name":"His mother","g":"f","acc":"ng"}},
- "intro":"Disagreeing with a parent is an art. Respect must stay intact while you share your view. Listen for how Sadiq honours his mother, listens and still holds his position gently.",
- "drama":[
- ["M","Sadiq, I have been thinking. Your brother should come and work with you in Abuja."],
- ["S","Mama, it's good to hear your voice. I hear you, and I know you only want the best for him."],
- ["M","So you will take him?"],
- ["S","You have a point — he needs direction. But if I bring him without a proper role, I could end up hurting him more than helping."],
- ["M","Hurting him? I didn't raise you to abandon your brother!"],
- ["S","No, Mama, I didn't mean it that way. I would never abandon him. I just want to do it properly."],
- ["M","Then what do you suggest?"],
- ["S","Let me think it over and speak to him myself. If he's willing to learn a skill first, I'll support him fully."],
- ["M","Hmm. That sounds wise. Your father would have said the same."],
- ["S","That means a lot, Mama. Thank you for trusting me."]
- ],
- "lessons":[
- {"p":"I hear you","r":"C","why":"Shows you have listened before you answer. With parents, this comes first.","alt":"I understand what you're saying."},
- {"p":"You have a point","r":"C","why":"Agrees with part of her argument. Partial agreement makes disagreement easier to accept.","alt":"You're right about that part."},
- {"p":"I didn't mean it that way","r":"C","why":"Quickly corrects a misunderstanding before it becomes hurt.","alt":"That's not what I meant; please don't misunderstand me."},
- {"p":"Let me think it over","r":"C","why":"Buys time without saying no. Respectful and wise.","alt":"Give me a little time to reflect."},
- {"p":"That means a lot","r":"C","why":"Expresses deep appreciation for kind words.","alt":"That really touches me."}
- ],
- "outro":"With elders, lead with respect, agree where you can, then gently explain. Your challenge: practise disagreeing with an elder using 'I hear you', 'you have a point' and 'let me think it over'."},
-
-{"id":"D3","s":"D","n":3,"set":"C","title":"Homework Help","log":"Over video, Sadiq helps his son with a tricky maths question — and teaches patience along the way.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"B":{"name":"His younger son","g":"m","acc":"ng"}},
- "intro":"Explaining things simply is one of the most valuable speaking skills, at home and at work. Listen to how Sadiq breaks down a problem and encourages his son without giving him the answer.",
- "drama":[
- ["B","Daddy, I can't do this sum. It's too hard."],
- ["S","Let's look at it together. Read it to me slowly."],
- ["B","'Musa has twenty-four sweets and shares them equally among six friends. How many does each friend get?'"],
- ["S","Okay. Let's break it down. What does 'equally' mean?"],
- ["B","The same?"],
- ["S","Exactly. So every friend gets the same number. Take your time — what could we do with twenty-four and six?"],
- ["B","Add them?"],
- ["S","Good thinking, but not quite. You're on the right track, though. If we share, are we putting together or splitting?"],
- ["B","Splitting! So… divide! Twenty-four divided by six… four!"],
- ["S","Yes! You got it all by yourself. See? Practice makes perfect."],
- ["B","Can I do the next one alone?"],
- ["S","Give it a go. I'm right here if you need me."]
- ],
- "lessons":[
- {"p":"Let's break it down","r":"N","why":"Split a problem into small steps. Works for children and for board papers.","alt":"Let's take it step by step."},
- {"p":"Take your time","r":"C","why":"Removes pressure so the learner can think.","alt":"No rush; there's no hurry."},
- {"p":"Not quite, but you're on the right track","r":"C","why":"Corrects gently while keeping confidence high.","alt":"Close! You're getting there."},
- {"p":"Practice makes perfect","r":"C","why":"A classic proverb that encourages repetition.","alt":"The more you practise, the better you'll get."},
- {"p":"Give it a go","r":"C","why":"Try it. Encourages independence.","alt":"Have a try; go for it."}
- ],
- "outro":"Good teachers ask more than they tell. Your challenge: explain one concept from your work to an imaginary ten-year-old, using 'let's break it down' and 'you're on the right track'."},
-
-{"id":"E1","s":"E","n":1,"set":"C","title":"Derby Day Banter","log":"Arsenal have just beaten Chelsea. Sadiq and his Chelsea-supporting friend trade friendly jabs.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"Y":{"name":"Yusuf, Chelsea fan","g":"m","acc":"ng"}},
- "intro":"Banter is playful teasing between friends. It needs quick, idiomatic English — and knowing where the line is. Today, a football rivalry after a big London derby.",
- "drama":[
- ["S","Yusuf! Did you watch the match, or were you hiding under your bed?"],
- ["Y","Don't start, Sadiq. Don't even start."],
- ["S","I'm not rubbing it in… okay, maybe a little. Three–one, my friend!"],
- ["Y","You were lucky. That second goal was offside, everybody knows it."],
- ["S","Ah, sore loser! The referee checked it twice."],
- ["Y","Enjoy it while it lasts. It's not over till it's over — the title race is long."],
- ["S","True, but for this week, the bragging rights are mine."],
- ["Y","You'll eat your words in May."],
- ["S","We'll see. Fair play though — your keeper had a brilliant game."],
- ["Y","Thank you. At least someone on my team turned up!"],
- ["S","Same time next season? Loser buys the shawarma."]
- ],
- "lessons":[
- {"p":"rub it in","r":"C","why":"Keep reminding someone of their failure, playfully. Admitting it ('okay, maybe a little') keeps it friendly.","alt":"Don't keep reminding me!"},
- {"p":"a sore loser","r":"C","why":"Someone who complains when they lose.","alt":"Bad loser."},
- {"p":"It's not over till it's over","r":"C","why":"Don't celebrate too early. A classic sports saying.","alt":"There's still a long way to go."},
- {"p":"bragging rights","r":"C","why":"The right to boast after winning.","alt":"The right to show off."},
- {"p":"You'll eat your words","r":"C","why":"You'll have to admit you were wrong.","alt":"You'll regret saying that."},
- {"p":"Fair play","r":"C","why":"Giving credit where it's due. Ending banter with a compliment keeps friendships healthy.","alt":"Credit where it's due; well played."}
- ],
- "outro":"Good banter is quick, warm and fair. Your challenge: tease a friend about a recent match, then finish with 'fair play'."},
-
-{"id":"E2","s":"E","n":2,"set":"M","title":"The Wedding Speech","log":"At short notice, Sadiq is asked to say a few words at a friend's wedding reception.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"G":{"name":"Groom's brother, MC","g":"m","acc":"ng"}},
- "intro":"A wedding speech is mixed in tone: dignified, warm and a little funny. Today, Sadiq is called up with almost no warning. Listen to how he structures a short speech — thanks, a story, a prayer and a close.",
- "drama":[
- ["G","Ladies and gentlemen, the groom's dear friend, Sadiq, will say a few words!"],
- ["S","Thank you. Assalamu alaikum, everyone. It's an honour to stand here, and I'll keep it short — I know the food is waiting!"],
- ["S","On behalf of all of Ibrahim's friends, I want to thank both families for this beautiful day."],
- ["S","I've known Ibrahim since secondary school. Back then, he couldn't even iron his own uniform. Today he has found someone who will, I hope, refuse to iron it for him!"],
- ["S","Seriously, though, Ibrahim is the most loyal friend I know. When I needed help, he never asked why — he only asked when."],
- ["S","And to our bride: you are not only marrying a good man; you're gaining a whole family of friends who will look out for you."],
- ["S","Marriage, as the elders say, is not a sprint but a long journey. May Allah fill your home with mercy, patience and laughter."],
- ["S","So, without further ado, please join me in praying for the happy couple. Barakallahu lakuma!"],
- ["G","Ameen! Thank you, Sadiq!"]
- ],
- "lessons":[
- {"p":"It's an honour to…","r":"F","why":"A gracious opening for any speech.","alt":"I'm privileged to…; it's a pleasure to…"},
- {"p":"I'll keep it short","r":"N","why":"A friendly promise that wins the audience — and the joke about food adds warmth.","alt":"I won't keep you long."},
- {"p":"On behalf of…","r":"F","why":"Speaking for a group. Gives the speech weight.","alt":"Speaking for all of us…"},
- {"p":"Seriously, though","r":"C","why":"A transition from humour to sincerity. The contrast makes the sincere part land.","alt":"But in all honesty…"},
- {"p":"not a sprint but a long journey","r":"N","why":"A metaphor that gives advice gently.","alt":"A marathon, not a sprint."},
- {"p":"Without further ado","r":"F","why":"Without more delay. The classic speech closer.","alt":"So, let us now…"}
- ],
- "outro":"A strong short speech has four parts: thanks, a story, a sincere line and a close. Your challenge: give a 60-second speech for a friend's celebration using all four."},
-
-{"id":"E3","s":"E","n":3,"set":"C","title":"The Old Classmate","log":"At an airport lounge, Sadiq bumps into a classmate he hasn't seen in fifteen years.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"A":{"name":"Aisha, old classmate","g":"f","acc":"ng"}},
- "intro":"Small talk is the doorway to relationships. Today, a chance meeting at the airport. Listen for natural greetings, follow-up questions and a graceful goodbye.",
- "drama":[
- ["A","Sadiq? Sadiq Sule? Is that you?"],
- ["S","Aisha! Wow — it's been ages! What a small world."],
- ["A","Fifteen years at least! What have you been up to?"],
- ["S","Oh, this and that — mostly finance and compliance in Abuja, and a few business ventures on the side. And you? Last I heard you were in Lagos."],
- ["A","I moved to Nairobi. I run a training company now."],
- ["S","That's fantastic. You were always the best presenter in our class, so it makes perfect sense."],
- ["A","You remember that? Ha! So, married? Kids?"],
- ["S","Married, with three children, alhamdulillah. They keep me on my toes."],
- ["A","Oh, they've called my flight. We must keep in touch."],
- ["S","Absolutely. Let's not be strangers — I'll drop you a message on LinkedIn tonight. Safe flight!"]
- ],
- "lessons":[
- {"p":"It's been ages!","r":"C","why":"It's been a very long time. Warm and natural.","alt":"Long time no see!"},
- {"p":"What a small world","r":"C","why":"Said when you meet someone unexpectedly.","alt":"Fancy meeting you here!"},
- {"p":"What have you been up to?","r":"C","why":"The natural catch-up question.","alt":"What's new with you?"},
- {"p":"This and that","r":"C","why":"A modest way to begin, before giving detail.","alt":"A bit of everything."},
- {"p":"keep me on my toes","r":"C","why":"Keep me busy and alert. A light, positive way to talk about a busy family.","alt":"Keep me busy."},
- {"p":"Let's not be strangers","r":"C","why":"Let's stay in contact. A warm farewell.","alt":"Let's stay in touch."}
- ],
- "outro":"Small talk works when you ask follow-up questions and remember details. Your challenge: role-play meeting an old friend — greet, ask, compliment and say goodbye."},
-
-{"id":"F1","s":"F","n":1,"set":"F","title":"The Remote Interview","log":"An international firm interviews Sadiq for a remote compliance role. He answers with structure and stories.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"I":{"name":"Claire, Hiring Manager","g":"f","acc":"gb"}},
- "intro":"Interviews reward structure. Today Sadiq answers a classic question — 'tell me about a challenge' — using situation, action and result. Listen for the phrases that make his answers crisp and credible.",
- "drama":[
- ["I","Thanks for joining us, Sadiq. Could you walk me through your current role?"],
- ["S","Certainly. I lead compliance for an Islamic fund manager in Nigeria, and I also head strategy and accountability, so I sit between regulation and the business."],
- ["I","Tell me about a time you handled a difficult situation."],
- ["S","A case in point: last year we inherited a property transaction with incomplete documentation. The situation was risky, and the timeline was tight."],
- ["S","I mapped every gap, agreed a remediation plan with the legal team, and briefed the Board each month."],
- ["S","The upshot was that we closed the transaction compliantly, two weeks ahead of the revised schedule."],
- ["I","Impressive. This role is fully remote, across time zones. How do you feel about that?"],
- ["S","I'm comfortable with ambiguity and with working independently. I already manage teams remotely, so clear written communication is second nature to me."],
- ["I","Do you have any questions for us?"],
- ["S","Yes — what would success look like in the first ninety days?"],
- ["I","Great question. We'll talk about that next round."],
- ["S","Thank you, Claire. I'd welcome the chance to continue the conversation."]
- ],
- "lessons":[
- {"p":"Certainly","r":"F","why":"A confident, polished way to say yes.","alt":"Of course; absolutely."},
- {"p":"I sit between…","r":"N","why":"A neat way to describe a bridging role.","alt":"My role bridges…; I connect…"},
- {"p":"A case in point","r":"F","why":"An example that proves your point. Introduces the story smoothly.","alt":"For example; one example is…"},
- {"p":"The upshot was","r":"N","why":"The final result. Signals the end of the story.","alt":"As a result; in the end."},
- {"p":"comfortable with ambiguity","r":"F","why":"Able to work well when things are unclear. Highly valued in remote and senior roles.","alt":"At ease with uncertainty."},
- {"p":"second nature","r":"N","why":"Something you do naturally from long practice.","alt":"Comes naturally to me."},
- {"p":"I'd welcome the chance to…","r":"F","why":"A polite, confident close that shows interest.","alt":"I'd be glad to…; I look forward to…"}
- ],
- "outro":"Structure wins interviews: situation, action, result — then a smart question. Your challenge: tell a two-minute story of a work challenge using 'a case in point' and 'the upshot was'."},
-
-{"id":"F2","s":"F","n":2,"set":"M","title":"Networking Without the Awkwardness","log":"At a finance conference reception, Sadiq joins a conversation, adds value and makes a connection.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"D":{"name":"David, fintech founder","g":"m","acc":"us"},"N":{"name":"Ngozi, investment analyst","g":"f","acc":"ng"}},
- "intro":"Many people dread networking. The secret is curiosity and generosity. Today, Sadiq joins two strangers at a reception. Listen for how he enters the conversation, adds value and introduces people.",
- "drama":[
- ["S","Hello — I couldn't help overhearing you mention Islamic fintech. Mind if I join you?"],
- ["D","Not at all! I'm David. We're building a payments app for small businesses."],
- ["S","Sadiq — I work in compliance and fund management. So, what brings you to Abuja?"],
- ["D","Partnerships, mainly. We want to launch a Shariah-compliant savings product."],
- ["S","That resonates with me. The biggest hurdle is usually getting the structure certified early, before the tech is built."],
- ["D","That's exactly where we're stuck!"],
- ["S","Then let me introduce you to someone. Ngozi, have you met David?"],
- ["N","Not yet. Hello!"],
- ["S","Ngozi has looked at more Shariah structures than anyone I know. David, you two should talk."],
- ["N","Happy to help. Here's my card."],
- ["D","Sadiq, this has been really useful. Can we stay in touch?"],
- ["S","Of course. I'll drop you a line next week."]
- ],
- "lessons":[
- {"p":"I couldn't help overhearing","r":"N","why":"A polite way to join an existing conversation.","alt":"Sorry to interrupt, but I heard you mention…"},
- {"p":"What brings you to…?","r":"N","why":"The classic opener: open-ended and friendly.","alt":"What are you here for?"},
- {"p":"That resonates with me","r":"N","why":"That connects with my experience. Builds rapport before offering insight.","alt":"I can relate to that."},
- {"p":"Let me introduce you to…","r":"N","why":"Introductions make you memorable. Being a connector is a powerful networking strategy.","alt":"Have you met…?; you should meet…"},
- {"p":"I'll drop you a line","r":"C","why":"I'll send you a short message. Friendly follow-up promise.","alt":"I'll send you an email."}
- ],
- "outro":"Networking is giving before taking: ask, listen, help, connect. Your challenge: practise joining a conversation with 'I couldn't help overhearing' and ending with 'I'll drop you a line'."},
-
-{"id":"F3","s":"F","n":3,"set":"M","title":"Asking for What You're Worth","log":"A recruiter offers Sadiq a consulting contract. He negotiates the rate with confidence and courtesy.",
- "cast":{"H":{"name":"Host","g":"f","acc":"gb"},"S":{"name":"Sadiq","g":"m","acc":"ng"},"R":{"name":"Priya, Recruiter","g":"f","acc":"in"}},
- "intro":"Talking about money makes many professionals uncomfortable. Today Sadiq negotiates a consulting rate. Listen for how he stays warm and appreciative while anchoring the conversation in value and scope.",
- "drama":[
- ["R","Sadiq, the client loved you. They'd like to offer forty dollars an hour for the advisory role."],
- ["S","Thank you, Priya — that's great news, and I'm genuinely excited about the work."],
- ["R","Wonderful. So, shall I confirm?"],
- ["S","Before we confirm, let me be transparent. Based on the scope — regulatory reviews across three markets — my rate for this kind of work is sixty dollars an hour."],
- ["R","Sixty? That's quite a jump."],
- ["S","I understand. Is there room to move closer to that? I'm flexible on the structure — for example, a fixed monthly retainer might suit their budget better."],
- ["R","A retainer… They might like that. What would you propose?"],
- ["S","Eighty hours a month at fifty-five dollars, with any extra hours at sixty."],
- ["R","Let me take that back to them. I think we can make it work."],
- ["S","That works for me. Thank you for advocating for me, Priya — I really appreciate it."]
- ],
- "lessons":[
- {"p":"let me be transparent","r":"N","why":"Signals honesty before a sensitive point.","alt":"To be upfront with you; in all honesty."},
- {"p":"Based on the scope","r":"F","why":"Anchors price to the work, not to personal desire. Very professional.","alt":"Given the responsibilities involved."},
- {"p":"Is there room to…?","r":"N","why":"A soft question that opens negotiation without confrontation.","alt":"Is there any flexibility on…?"},
- {"p":"I'm flexible on…","r":"N","why":"Shows willingness to adjust the structure while protecting value.","alt":"I'm open to…"},
- {"p":"That works for me","r":"C","why":"A simple, confident agreement.","alt":"Sounds good; I'm happy with that."}
- ],
- "outro":"Never apologise for your value: anchor to scope, offer options and stay gracious. Your challenge: practise asking for a higher fee using 'based on the scope' and 'is there room to'."}
+{
+"id": "A1",
+"s": "A",
+"n": 1,
+"set": "F",
+"title": "The Quarter That Nearly Slipped",
+"log": "A late filing, a tense Board and a Compliance Officer who chooses candour over excuses.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"C": {
+"name": "Chairman Bello",
+"g": "m",
+"acc": "ng"
+},
+"D": {
+"name": "Mrs Okafor, Director",
+"g": "f",
+"acc": "ng"
+}
+},
+"intro": "Welcome to Fasāḥah Theatre. I'm your host. Today we are in a boardroom in Abuja. The quarter has been difficult, and a regulatory filing almost went in late. Listen to how Sadiq takes responsibility without sounding defensive — and how he turns a hard question into a plan.",
+"drama": [
+[
+"C",
+"Good morning, everyone. Let's go straight to compliance. Sadiq, I understand we came close to missing a deadline."
+],
+[
+"S",
+"Good morning, Chairman. Yes, we did, and I'll be candid with you: it was closer than it should ever have been."
+],
+[
+"D",
+"Closer than it should have been? That is not the kind of language I like to hear from a control function."
+],
+[
+"S",
+"That's a fair challenge, Mrs Okafor. To put it in context, the data from operations arrived three days late. But I'm not here to make excuses. I own the outcome."
+],
+[
+"C",
+"Then tell us what you've done about it."
+],
+[
+"S",
+"Two things. As a stopgap, I now personally sign off every filing five working days before it is due. For the long term, we are automating the reminders and the data checks."
+],
+[
+"D",
+"And how confident are you that this won't happen again?"
+],
+[
+"S",
+"We've stress-tested the new process against the last four quarters. The margin for error is now a full week, not a single day."
+],
+[
+"C",
+"Hmm. That is reassuring. But I would like to see it work before I relax."
+],
+[
+"S",
+"Absolutely, Chairman. I'd rather under-promise and over-deliver. I will report back at the next meeting with evidence, not assurances."
+],
+[
+"D",
+"Good. That is the answer I wanted to hear."
+]
+],
+"lessons": [
+{
+"p": "I'll be candid with you",
+"r": "F",
+"why": "It signals honesty before difficult news. Saying it first earns trust, because the Board knows you are not hiding anything.",
+"alt": "To be frank; I won't sugar-coat it."
+},
+{
+"p": "That's a fair challenge",
+"r": "F",
+"why": "Sadiq accepts the director's criticism as reasonable instead of becoming defensive. It lowers the temperature in the room.",
+"alt": "You're right to press me on that; that's a reasonable concern."
+},
+{
+"p": "I own the outcome",
+"r": "F",
+"why": "A short, powerful sentence of accountability. Leaders who own outcomes are trusted to fix them.",
+"alt": "The responsibility is mine; I take full responsibility."
+},
+{
+"p": "As a stopgap",
+"r": "N",
+"why": "A stopgap is a temporary fix while a permanent solution is built. Pairing it with 'for the long term' shows a complete plan.",
+"alt": "As an interim measure; in the meantime."
+},
+{
+"p": "The margin for error",
+"r": "N",
+"why": "How much room you have before something goes wrong. Quantifying it — a full week — makes the claim concrete.",
+"alt": "The buffer; the room for manoeuvre."
+},
+{
+"p": "Evidence, not assurances",
+"r": "F",
+"why": "A neat contrast that promises proof rather than promises. Contrasts like this are memorable in formal speech.",
+"alt": "Results, not words; I'll let the numbers speak."
+}
+],
+"outro": "Notice the shape of Sadiq's answers: admit, explain briefly, own it, then give a plan with numbers. Your challenge: think of one thing that went wrong at work recently. Say aloud how you would report it using 'I'll be candid', 'I own the outcome' and 'as a stopgap'."
+},
+{
+"id": "A2",
+"s": "A",
+"n": 2,
+"set": "F",
+"title": "The Investor Who Wanted Out",
+"log": "An angry investor demands his money back today. Calm, empathy and clear limits save the relationship.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"I": {
+"name": "Alhaji Garba, Investor",
+"g": "m",
+"acc": "ng"
+}
+},
+"intro": "Welcome back to Fasāḥah Theatre. Today an investor calls, upset and suspicious. This is where words matter most. Listen for how Sadiq acknowledges feelings first, then explains the rules — firmly, but kindly.",
+"drama": [
+[
+"I",
+"Sadiq, I have been reading things online. I want all my money back. Today."
+],
+[
+"S",
+"Alhaji, thank you for calling me directly. I completely understand your frustration, and I want to help."
+],
+[
+"I",
+"Understand? My money is sitting in a fund I can't see!"
+],
+[
+"S",
+"Let me walk you through exactly where it is. Your units are invested in the Halal fund, and the latest valuation was published on Friday. I can send it to you right after this call."
+],
+[
+"I",
+"Fine. But I still want to redeem everything."
+],
+[
+"S",
+"That is entirely your right, and we will honour it. Within our mandate, redemptions are processed within five working days. I can start the process today, in good faith, while you review the report."
+],
+[
+"I",
+"Five days? Why not today?"
+],
+[
+"S",
+"Because we have to sell assets at a fair price, so that no investor — including you — is disadvantaged. I would rather tell you the truth than make a promise I can't keep."
+],
+[
+"I",
+"Hmm. At least you are straightforward."
+],
+[
+"S",
+"Bear with me for one more minute. Would you like to read the report first? If you still want to leave, I'll keep you posted at every step."
+],
+[
+"I",
+"Send it. I will read it tonight."
+]
+],
+"lessons": [
+{
+"p": "I completely understand your frustration",
+"r": "F",
+"why": "Naming the other person's emotion calms it. Anger often drops once people feel heard.",
+"alt": "I can see why you're upset; I'd feel the same in your position."
+},
+{
+"p": "Let me walk you through",
+"r": "N",
+"why": "An offer to explain step by step. It turns confusion into clarity and puts you in a helpful role.",
+"alt": "Let me take you through it; allow me to explain."
+},
+{
+"p": "Within our mandate",
+"r": "F",
+"why": "Mandate means the formal rules and limits of what you are allowed to do. It explains the limit without sounding personal.",
+"alt": "Under our rules; in line with the fund's terms."
+},
+{
+"p": "In good faith",
+"r": "F",
+"why": "Acting honestly and with sincere intention. It reassures the investor that the process is not a delaying trick.",
+"alt": "Sincerely; with every intention of honouring it."
+},
+{
+"p": "Bear with me",
+"r": "N",
+"why": "A polite request for patience. It keeps the conversation open when someone is ready to hang up.",
+"alt": "Give me a moment; please be patient with me."
+},
+{
+"p": "I'll keep you posted",
+"r": "N",
+"why": "A promise of regular updates. Small, but it rebuilds trust.",
+"alt": "I'll keep you informed; you'll hear from me at each stage."
+}
+],
+"outro": "The pattern here is empathy, facts, limits and options. Your challenge: imagine a client is angry with you. Say three sentences aloud using 'I completely understand your frustration', 'let me walk you through' and 'bear with me'."
+},
+{
+"id": "A3",
+"s": "A",
+"n": 3,
+"set": "F",
+"title": "The Strategy Retreat",
+"log": "Sadiq facilitates a strategy session where everyone wants to talk at once.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"E": {
+"name": "The CEO",
+"g": "m",
+"acc": "ng"
+},
+"R": {
+"name": "Rukayya, Head of Sales",
+"g": "f",
+"acc": "ng"
+},
+"T": {
+"name": "Tunde, Head of Operations",
+"g": "m",
+"acc": "ng"
+}
+},
+"intro": "Today, Sadiq is not the expert in the room — he is the facilitator. Facilitators need special language: to steer, to pause ideas, to invite disagreement and to sum up. Listen for each of those moves.",
+"drama": [
+[
+"S",
+"Good morning, all. Our goal today is simple: agree on three priorities for next year. Let's start with the big picture. What is our north star?"
+],
+[
+"R",
+"Growth. We need more investors, full stop."
+],
+[
+"T",
+"Growth without systems will break us. Operations is already stretched."
+],
+[
+"S",
+"Both valid points. Rukayya, let me play devil's advocate for a second: if we doubled investors tomorrow, could we serve them well?"
+],
+[
+"R",
+"Honestly? Not yet."
+],
+[
+"E",
+"What about the new property fund idea?"
+],
+[
+"S",
+"It's a strong idea, sir. Can we park that for now and come back to it after lunch? I want us to align on the foundations first."
+],
+[
+"E",
+"Fair enough."
+],
+[
+"T",
+"Then let's look for quick wins — digital onboarding could save us two days per client."
+],
+[
+"S",
+"Excellent. So we have quick wins and the long game. Who would like to take ownership of digital onboarding?"
+],
+[
+"T",
+"I'll take it."
+],
+[
+"S",
+"Thank you, Tunde. To recap: our north star is sustainable growth, the first quick win is digital onboarding, and the property fund is parked until after lunch."
+]
+],
+"lessons": [
+{
+"p": "our north star",
+"r": "N",
+"why": "The guiding goal that directs every decision, like the star travellers navigate by.",
+"alt": "Our guiding goal; our overarching aim."
+},
+{
+"p": "play devil's advocate",
+"r": "N",
+"why": "To argue the opposite side on purpose, to test an idea. Saying it openly stops people taking the challenge personally.",
+"alt": "Let me push back for argument's sake; to test the idea."
+},
+{
+"p": "park that for now",
+"r": "N",
+"why": "To set an idea aside temporarily without rejecting it. It respects the CEO's idea while protecting the agenda.",
+"alt": "Put a pin in it; come back to it later."
+},
+{
+"p": "align on",
+"r": "F",
+"why": "To reach a shared agreement. Common in strategy work.",
+"alt": "Agree on; get on the same page about."
+},
+{
+"p": "quick wins and the long game",
+"r": "N",
+"why": "A contrast between easy, fast results and patient strategic work. Good plans need both.",
+"alt": "Low-hanging fruit versus long-term bets."
+},
+{
+"p": "To recap",
+"r": "N",
+"why": "Signals a summary. Ending with a recap is the mark of a strong chair.",
+"alt": "To sum up; so, where we've landed is…"
+}
+],
+"outro": "Facilitators guide the conversation without dominating it. Your challenge: chair an imaginary meeting about your family's holiday plans. Use 'north star', 'park that' and 'to recap'."
+},
+{
+"id": "A4",
+"s": "A",
+"n": 4,
+"set": "F",
+"title": "The Budget Defence",
+"log": "The finance committee wants to cut the compliance budget. Sadiq reframes compliance as protection of value.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"F": {
+"name": "Mr Danjuma, Finance Committee Chair",
+"g": "m",
+"acc": "ng"
+},
+"O": {
+"name": "Mrs Eze, CFO",
+"g": "f",
+"acc": "ng"
+}
+},
+"intro": "Every year, someone asks why compliance costs so much. Today Sadiq defends his budget before the finance committee. Listen for how he turns a cost into an investment, puts numbers on risk, and offers a sensible compromise.",
+"drama": [
+[
+"F",
+"Sadiq, your budget request is up forty per cent. In this climate, that is hard to justify."
+],
+[
+"S",
+"I understand the pressure, sir. But I'd ask the committee to see this as a sound investment, not a cost."
+],
+[
+"O",
+"An investment in what, exactly? Compliance doesn't generate revenue."
+],
+[
+"S",
+"It protects revenue. The cost of non-compliance is far higher. To put numbers on it, one serious sanction could cost us more than ten years of this budget, before we count the damage to our reputation."
+],
+[
+"F",
+"That's a worst case. How likely is it?"
+],
+[
+"S",
+"Fair point. The risk is moderate today, but the regulator's new requirements take effect in June. I'd be remiss if I didn't mention that our current systems won't meet them."
+],
+[
+"O",
+"Could we phase it in instead of spending everything this year?"
+],
+[
+"S",
+"Yes, I'm open to that. If we phase it in, the essential systems come first and the training follows next year. That brings this year's increase down to twenty-five per cent."
+],
+[
+"F",
+"That's more palatable. Put that in the minutes."
+],
+[
+"S",
+"Thank you, sir. For the record, I'll report quarterly on what the spending has delivered."
+]
+],
+"lessons": [
+{
+"p": "a sound investment, not a cost",
+"r": "F",
+"why": "Reframing is the most powerful move in budget talks. It changes the question from how much to what it returns.",
+"alt": "This pays for itself; think of it as insurance."
+},
+{
+"p": "the cost of non-compliance",
+"r": "F",
+"why": "Turns the argument around: the real expense is doing nothing.",
+"alt": "The price of getting it wrong; the cost of inaction."
+},
+{
+"p": "To put numbers on it",
+"r": "N",
+"why": "Signals that you are about to quantify. Numbers persuade finance people far more than adjectives.",
+"alt": "In concrete terms; to quantify it."
+},
+{
+"p": "I'd be remiss if I didn't mention",
+"r": "F",
+"why": "A formal way to raise an important point you have a duty to flag. It sounds responsible, not alarmist.",
+"alt": "It's only right that I point out; I must flag that."
+},
+{
+"p": "phase it in",
+"r": "N",
+"why": "Introduce something gradually. Offering phasing shows flexibility while protecting the essentials.",
+"alt": "Roll it out in stages; stagger it."
+},
+{
+"p": "For the record",
+"r": "F",
+"why": "Used to make a statement formally noted. It also signals accountability.",
+"alt": "Let the minutes show; to formally note."
+}
+],
+"outro": "In budget defences, reframe, quantify and offer a phased path. Your challenge: argue for an expense you care about at work, using 'a sound investment, not a cost' and 'to put numbers on it'."
+},
+{
+"id": "B1",
+"s": "B",
+"n": 1,
+"set": "F",
+"title": "The Letter from the Commission",
+"log": "A regulator's letter arrives. Sadiq and the company's lawyer craft a reply that is firm, respectful and precise.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"L": {
+"name": "Barrister Ifeoma",
+"g": "f",
+"acc": "ng"
+}
+},
+"intro": "Formal correspondence has its own music. Today Sadiq works with the company's lawyer on a reply to the regulator. Listen to the phrases that make a letter sound professional — and the ones they decide to avoid.",
+"drama": [
+[
+"L",
+"Sadiq, I've read the Commission's letter. Their tone is quite sharp."
+],
+[
+"S",
+"It is. My instinct is to defend ourselves line by line, but I think we should be measured."
+],
+[
+"L",
+"Agreed. Let's open with: 'With reference to your letter dated the third of December…'"
+],
+[
+"S",
+"Good. Then: 'We wish to clarify that the delay arose from a system migration, which has since been resolved.'"
+],
+[
+"L",
+"I'd avoid 'resolved' unless we can prove it. Say 'which has since been addressed through the remedial measures set out below.'"
+],
+[
+"S",
+"That's better — it points to evidence. And we should acknowledge their concern, not argue with it."
+],
+[
+"L",
+"Yes. 'We take this matter seriously and remain committed to full compliance.'"
+],
+[
+"S",
+"Should we mark it 'without prejudice'?"
+],
+[
+"L",
+"No. That's for settlement negotiations. Here we want an open, cooperative record."
+],
+[
+"S",
+"Understood. And we close with: 'Please do not hesitate to contact the undersigned should you require any further information.'"
+],
+[
+"L",
+"Perfect. Firm, factual and respectful. Send me the final draft by noon."
+]
+],
+"lessons": [
+{
+"p": "With reference to your letter dated…",
+"r": "F",
+"why": "The standard opening for a formal reply. It anchors the response to the exact document.",
+"alt": "Further to your letter of…; we refer to your letter dated…"
+},
+{
+"p": "We wish to clarify that…",
+"r": "F",
+"why": "A courteous way to correct a misunderstanding without saying 'you are wrong'.",
+"alt": "We would like to explain that…; for clarity…"
+},
+{
+"p": "remedial measures",
+"r": "F",
+"why": "Actions taken to fix a problem. Regulators look for this exact idea.",
+"alt": "Corrective actions; steps taken to address the issue."
+},
+{
+"p": "We remain committed to…",
+"r": "F",
+"why": "Restates your values and intention. It closes the distance created by criticism.",
+"alt": "We are fully committed to…; we continue to prioritise…"
+},
+{
+"p": "without prejudice",
+"r": "F",
+"why": "A legal label used in settlement talks so statements cannot be used against you later. The lawyer explains it is wrong here — a valuable nuance.",
+"alt": "(Use only on legal advice.)"
+},
+{
+"p": "Please do not hesitate to contact the undersigned",
+"r": "F",
+"why": "A classic formal close. 'The undersigned' means the person who signs the letter.",
+"alt": "Should you require further information, please contact me."
+}
+],
+"outro": "Formal letters reward precision: say only what you can prove, acknowledge the concern and point to evidence. Your challenge: say aloud the opening and closing lines of a letter replying to a complaint."
+},
+{
+"id": "B2",
+"s": "B",
+"n": 2,
+"set": "F",
+"title": "The Politically Exposed Client",
+"log": "Sales wants to onboard a wealthy, well-connected client by Friday. Compliance says not so fast.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"R": {
+"name": "Rukayya, Head of Sales",
+"g": "f",
+"acc": "ng"
+}
+},
+"intro": "Every compliance officer meets this moment: a big client, a tight deadline and a colleague who sees you as the obstacle. Listen to how Sadiq holds the line while keeping the relationship warm.",
+"drama": [
+[
+"R",
+"Sadiq, this client is ready to invest five hundred million. I need him onboarded by Friday."
+],
+[
+"S",
+"That's great news for the firm, and I hear the commercial pressure. But he is a politically exposed person, so we need enhanced due diligence."
+],
+[
+"R",
+"Can't we do it after he invests?"
+],
+[
+"S",
+"I'm afraid that's non-negotiable. If we accept funds before verifying their source, we take on a reputational risk we simply can't price."
+],
+[
+"R",
+"You always say no!"
+],
+[
+"S",
+"I understand why it feels that way. But I'm not trying to stop the deal — let's find a way to yes."
+],
+[
+"R",
+"Go on."
+],
+[
+"S",
+"If your team collects his source-of-wealth documents today, I will prioritise the review and give you an answer by Wednesday."
+],
+[
+"R",
+"Wednesday? That actually works."
+],
+[
+"S",
+"Good. Speed and safety don't have to be enemies. We just have to plan."
+]
+],
+"lessons": [
+{
+"p": "I hear the commercial pressure",
+"r": "N",
+"why": "Acknowledges the colleague's reality before stating the rule. It makes the 'no' easier to accept.",
+"alt": "I understand the business need; I know the target matters."
+},
+{
+"p": "enhanced due diligence",
+"r": "F",
+"why": "Deeper checks for higher-risk clients. A precise technical term that carries authority.",
+"alt": "Extra checks; deeper verification."
+},
+{
+"p": "That's non-negotiable",
+"r": "F",
+"why": "A firm boundary. Saying it calmly, with 'I'm afraid', keeps it polite.",
+"alt": "That's a red line; there's no flexibility on that."
+},
+{
+"p": "a reputational risk we can't price",
+"r": "F",
+"why": "A vivid way to say the damage could be too large to measure. Investment language for a compliance point.",
+"alt": "A risk to our name we can't afford."
+},
+{
+"p": "let's find a way to yes",
+"r": "N",
+"why": "Turns the conversation from conflict to problem-solving. It shows compliance as a partner.",
+"alt": "Let's work out how to make this happen properly."
+},
+{
+"p": "Speed and safety don't have to be enemies",
+"r": "N",
+"why": "Personifying two ideas makes the closing line memorable.",
+"alt": "We can be fast and careful."
+}
+],
+"outro": "Holding the line is easier when you offer a path. Your challenge: say no to a request at work, then offer a way to yes, using 'I hear the pressure' and 'non-negotiable'."
+},
+{
+"id": "B3",
+"s": "B",
+"n": 3,
+"set": "F",
+"title": "The Compliance Town Hall",
+"log": "Sadiq speaks to all staff. He wants them to see compliance as protection, not punishment.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"Q": {
+"name": "Junior analyst",
+"g": "f",
+"acc": "ng"
+}
+},
+"intro": "Speaking to a whole company is different from speaking in a meeting. You need stories, rhythm and simple messages. Listen for the rhetorical tools Sadiq uses — a question, a rule of three and a memorable line.",
+"drama": [
+[
+"S",
+"Good afternoon, everyone. Let me start with a question: who here has ever been stopped by a traffic warden?"
+],
+[
+"S",
+"Many hands! Did any of you think, 'This warden hates me'? Of course not. We know the rules keep the roads safe. Compliance is the same. We are not the department of no."
+],
+[
+"S",
+"Our culture rests on three things: honesty, documentation and courage. Honesty when we make mistakes. Documentation so that our work speaks for itself. And courage to speak up when something feels wrong."
+],
+[
+"S",
+"And it starts at the top. The tone at the top is set by management, but the culture is lived by all of us — every day, in every file."
+],
+[
+"Q",
+"Sir, what if I'm not sure whether something is a problem?"
+],
+[
+"S",
+"Excellent question. My rule is simple: if in doubt, ask. A question costs you two minutes. A mistake can cost the firm its licence."
+],
+[
+"Q",
+"And we won't get into trouble for asking?"
+],
+[
+"S",
+"Never. In this firm, nobody has ever been punished for asking. People get into trouble for staying silent."
+],
+[
+"S",
+"So, let me leave you with this: rules protect the firm, but people protect the rules. Thank you."
+]
+],
+"lessons": [
+{
+"p": "Let me start with a question",
+"r": "N",
+"why": "Opening with a question wakes the audience up and gets them involved from the first minute.",
+"alt": "I'd like to begin with a quick question."
+},
+{
+"p": "We are not the department of no",
+"r": "N",
+"why": "Names a common prejudice and rejects it. Humour plus honesty wins a sceptical audience.",
+"alt": "We're here to help you say yes safely."
+},
+{
+"p": "rests on three things",
+"r": "N",
+"why": "The rule of three: people remember lists of three. Each item is then explained in one line.",
+"alt": "Three pillars; three principles."
+},
+{
+"p": "the tone at the top",
+"r": "F",
+"why": "A governance term for the example set by leaders. It shows expertise.",
+"alt": "Leadership by example."
+},
+{
+"p": "If in doubt, ask",
+"r": "N",
+"why": "A short rule that people can repeat. Short rules travel.",
+"alt": "When unsure, check first."
+},
+{
+"p": "rules protect the firm, but people protect the rules",
+"r": "F",
+"why": "A chiasmus — the words swap places. It gives a speech a polished, memorable ending.",
+"alt": "(A closing line people will quote.)"
+}
+],
+"outro": "Great talks are built, not improvised: a question, a story, three points and a closing line. Your challenge: give a one-minute talk on punctuality to your team, using a question and the rule of three."
+},
+{
+"id": "B4",
+"s": "B",
+"n": 4,
+"set": "M",
+"title": "The Whistle-blower's Call",
+"log": "A nervous staff member reports a concern. Sadiq must reassure, protect and investigate fairly.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"W": {
+"name": "A staff member",
+"g": "f",
+"acc": "ng"
+}
+},
+"intro": "A whistle-blower's call is one of the most delicate conversations in compliance. Today a junior staff member calls Sadiq late in the evening. Listen for how he reassures her, sets expectations honestly and commits to a fair process.",
+"drama": [
+[
+"W",
+"Mr Sadiq, I'm sorry to call so late. I… I'm not sure I should be telling you this."
+],
+[
+"S",
+"Please don't apologise. I'm grateful you came forward. Whatever you share stays in confidence, as far as the law allows."
+],
+[
+"W",
+"I think someone in operations is backdating client documents."
+],
+[
+"S",
+"Thank you for telling me. I want to reassure you: you've done the right thing, and you are protected under our whistle-blowing policy."
+],
+[
+"W",
+"But what if they find out it was me?"
+],
+[
+"S",
+"Your name will not appear anywhere in the review. And retaliation of any kind is a serious offence in this firm."
+],
+[
+"W",
+"What happens next?"
+],
+[
+"S",
+"I'll follow due process. I'll gather the facts quietly, without fear or favour, and nobody will be judged before the evidence is in."
+],
+[
+"W",
+"Thank you. I've been worried for weeks."
+],
+[
+"S",
+"I can hear that. You won't carry this alone any more. We'll leave no stone unturned, and I'll let you know when it's resolved."
+]
+],
+"lessons": [
+{
+"p": "I'm grateful you came forward",
+"r": "N",
+"why": "Rewards courage immediately. People who feel thanked are more likely to share everything they know.",
+"alt": "Thank you for having the courage to tell me."
+},
+{
+"p": "in confidence",
+"r": "F",
+"why": "Kept private. Adding 'as far as the law allows' is honest — never promise more than you can keep.",
+"alt": "Confidentially; between us."
+},
+{
+"p": "I want to reassure you",
+"r": "N",
+"why": "A calming opener before addressing someone's fear directly.",
+"alt": "Please rest assured; you have nothing to worry about."
+},
+{
+"p": "due process",
+"r": "F",
+"why": "A fair, established procedure. It protects both the reporter and the accused.",
+"alt": "A fair process; the proper procedure."
+},
+{
+"p": "without fear or favour",
+"r": "F",
+"why": "Impartially, regardless of who is involved. A classic phrase of integrity.",
+"alt": "Impartially; regardless of rank."
+},
+{
+"p": "leave no stone unturned",
+"r": "N",
+"why": "Search thoroughly. A vivid promise of a complete investigation.",
+"alt": "Investigate thoroughly; look into every detail."
+}
+],
+"outro": "With sensitive reports: thank, reassure, explain the process and keep promises realistic. Your challenge: respond to an imagined colleague who reports a concern, using 'I'm grateful you came forward' and 'due process'."
+},
+{
+"id": "C1",
+"s": "C",
+"n": 1,
+"set": "M",
+"title": "Site Visit in the Rain",
+"log": "At a construction site, the project is behind schedule. Sadiq moves between site banter and boardroom firmness.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"P": {
+"name": "Engineer Musa, Project Director",
+"g": "m",
+"acc": "ng"
+},
+"K": {
+"name": "Chief Emeka, Contractor",
+"g": "m",
+"acc": "ng"
+}
+},
+"intro": "Our first mixed-setting drama. Sadiq visits a construction site. The mood starts friendly, then turns serious. Notice how his language shifts — relaxed at the gate, precise when money and safety come up.",
+"drama": [
+[
+"K",
+"Ah, Chairman! You came in this rain? You are a serious man o."
+],
+[
+"S",
+"Chief Emeka! Rain or shine, I had to see the progress with my own eyes. How's the family?"
+],
+[
+"K",
+"All well, thank God. Come, let me show you round."
+],
+[
+"P",
+"Sir, I have to be honest. We're about three weeks behind schedule."
+],
+[
+"S",
+"Three weeks. Okay. I'm not here to point fingers — let's get to the bottom of it."
+],
+[
+"K",
+"The cement supplier delayed, and the rain…"
+],
+[
+"P",
+"And some of the blockwork had to be redone. It didn't meet the specification."
+],
+[
+"S",
+"Chief, I value our relationship, but we cannot cut corners on quality. If a wall fails, my name and yours go down with it."
+],
+[
+"K",
+"I hear you. It won't happen again."
+],
+[
+"S",
+"Thank you. Engineer, please prepare a recovery plan with a contingency for the rainy season. Let's touch base on Friday to review it."
+],
+[
+"P",
+"Noted, sir."
+],
+[
+"S",
+"Good. Now, Chief — that roasted corn by the gate smells too good. Let's have some before I leave."
+]
+],
+"lessons": [
+{
+"p": "Rain or shine",
+"r": "C",
+"why": "Whatever happens. A warm, casual phrase that also shows commitment.",
+"alt": "No matter what; come what may."
+},
+{
+"p": "behind schedule",
+"r": "N",
+"why": "Later than planned. The neutral, standard project phrase.",
+"alt": "Running late; off the timeline."
+},
+{
+"p": "I'm not here to point fingers",
+"r": "N",
+"why": "Lowers fear so people tell the truth. You get better information when people don't feel attacked.",
+"alt": "This isn't about blame."
+},
+{
+"p": "get to the bottom of it",
+"r": "N",
+"why": "Find the real cause. It shows determination without aggression.",
+"alt": "Find the root cause; work out what really happened."
+},
+{
+"p": "cut corners",
+"r": "N",
+"why": "Save time or money by doing something badly. Sadiq uses it to draw a clear line on quality.",
+"alt": "Compromise on quality; skimp."
+},
+{
+"p": "touch base",
+"r": "N",
+"why": "Check in briefly. Common in business, friendly in tone.",
+"alt": "Catch up; check in."
+}
+],
+"outro": "Code-switching — moving between casual and formal — is a real skill. Sadiq joked at the gate, was firm on quality, and warm again at the end. Your challenge: describe a delay at work in two versions — one for a friend and one for your board."
+},
+{
+"id": "C2",
+"s": "C",
+"n": 2,
+"set": "M",
+"title": "The Pitch Over Suya",
+"log": "Over suya with a wealthy friend, Sadiq pitches a smart-home business — without making it awkward.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"F": {
+"name": "Kabir, old friend",
+"g": "m",
+"acc": "ng"
+}
+},
+"intro": "Pitching to a friend is delicate. Push too hard and you damage the friendship; too soft and you miss the chance. Listen to how Sadiq mixes friendly talk with a sharp business case.",
+"drama": [
+[
+"F",
+"Sadiq! This suya is the real deal. So, you said you wanted to run something by me?"
+],
+[
+"S",
+"Yes, but eat first — business can wait five minutes."
+],
+[
+"F",
+"Ha! Okay, go on, I'm listening."
+],
+[
+"S",
+"Hear me out. Electricity bills in Abuja have gone through the roof. Our smart-home systems cut a household's energy use by about a quarter."
+],
+[
+"F",
+"Sounds nice. But does it make money?"
+],
+[
+"S",
+"Fair question. The numbers stack up: each installation pays for itself in under two years, and we earn from maintenance after that."
+],
+[
+"F",
+"And how much of your own money is in it?"
+],
+[
+"S",
+"Good question. Our partners have real skin in the game. We're not asking anyone to take a risk we haven't taken ourselves."
+],
+[
+"F",
+"Hmm. For an estate developer, this could be a no-brainer."
+],
+[
+"S",
+"Exactly. But no pressure at all. Sleep on it, and if you're interested, I'll send you the one-page summary."
+],
+[
+"F",
+"Send it. And order more suya — you're paying, since you're the businessman now!"
+]
+],
+"lessons": [
+{
+"p": "run something by you",
+"r": "C",
+"why": "Ask someone's opinion on an idea. Softer than 'I want to pitch you'.",
+"alt": "Get your view on something; bounce an idea off you."
+},
+{
+"p": "Hear me out",
+"r": "C",
+"why": "Asks the listener to let you finish before judging. Good for a bold idea.",
+"alt": "Give me a minute to explain."
+},
+{
+"p": "The numbers stack up",
+"r": "N",
+"why": "The figures make sense and support the case. Confident but not boastful.",
+"alt": "The figures add up; the business case is solid."
+},
+{
+"p": "skin in the game",
+"r": "N",
+"why": "Your own money or risk is involved. Investors trust founders who share the risk.",
+"alt": "We're invested ourselves; we've put our own money in."
+},
+{
+"p": "a no-brainer",
+"r": "C",
+"why": "A decision so obviously good it needs no thought. Notice the friend says it — the best pitch lets the listener reach the conclusion.",
+"alt": "An easy decision; obvious choice."
+},
+{
+"p": "No pressure. Sleep on it",
+"r": "C",
+"why": "Removes pressure and protects the friendship. Paradoxically, it often increases interest.",
+"alt": "Take your time; think it over."
+}
+],
+"outro": "The best informal pitches are short, curious and pressure-free. Your challenge: pitch one of your business ideas to a friend in under one minute, using 'hear me out', 'the numbers stack up' and 'sleep on it'."
+},
+{
+"id": "C3",
+"s": "C",
+"n": 3,
+"set": "M",
+"title": "Negotiating the Cleaning Contract",
+"log": "A facility manager wants a discount. Sadiq protects the margin and still closes the deal.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"M": {
+"name": "Mrs Adeyemi, Facility Manager",
+"g": "f",
+"acc": "ng"
+}
+},
+"intro": "Negotiation is a conversation about value, not just price. Today Sadiq negotiates a cleaning contract for an office complex. Listen for questions that uncover needs, a clear floor price and a tidy close.",
+"drama": [
+[
+"M",
+"Your proposal is good, Mr Sadiq, but your price is twenty per cent higher than another company's."
+],
+[
+"S",
+"Thank you for being direct, madam. May I ask — what would it take for us to win this contract?"
+],
+[
+"M",
+"Honestly, a lower price. My budget is tight this year."
+],
+[
+"S",
+"I understand. Let me explain what's inside our price: trained staff, insured equipment and a supervisor on site every day. That's value for money, not just a lower bill."
+],
+[
+"M",
+"Still, can you come down?"
+],
+[
+"S",
+"Let's meet halfway on scope. If we clean the conference rooms three days a week instead of daily, I can reduce the price by ten per cent."
+],
+[
+"M",
+"Ten per cent? I was hoping for fifteen."
+],
+[
+"S",
+"I want to be transparent with you: ten per cent is our floor. Below that, we'd have to cut quality, and that would be a deal-breaker for both of us."
+],
+[
+"M",
+"Hmm. Fair enough. Ten per cent with the reduced schedule."
+],
+[
+"S",
+"Wonderful. I'll put it in writing today and send the revised contract by close of business."
+]
+],
+"lessons": [
+{
+"p": "What would it take…?",
+"r": "N",
+"why": "A powerful negotiation question that reveals the other side's real needs.",
+"alt": "What would you need to see?; what would make this work for you?"
+},
+{
+"p": "value for money",
+"r": "N",
+"why": "Shifts the discussion from cost to benefit.",
+"alt": "Good value; worth every naira."
+},
+{
+"p": "meet halfway",
+"r": "N",
+"why": "Compromise. Sadiq trades scope for price instead of simply cutting price.",
+"alt": "Find a middle ground; split the difference."
+},
+{
+"p": "That's our floor",
+"r": "N",
+"why": "The lowest acceptable price. Stated clearly, it ends haggling.",
+"alt": "That's our bottom line; that's as low as we can go."
+},
+{
+"p": "a deal-breaker",
+"r": "N",
+"why": "Something that would end the agreement. Sadiq frames it as bad for both sides.",
+"alt": "A non-starter; something we can't accept."
+},
+{
+"p": "put it in writing",
+"r": "N",
+"why": "Confirm formally. Always close a verbal agreement this way.",
+"alt": "Confirm by email; document it."
+}
+],
+"outro": "Trade, don't just concede: when price must fall, ask for something back. Your challenge: negotiate the price of a service you buy — say aloud a question, a trade and a floor."
+},
+{
+"id": "C4",
+"s": "C",
+"n": 4,
+"set": "F",
+"title": "The Investor Pitch Room",
+"log": "Sadiq pitches his construction company to an institutional investor with sharp questions.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"V": {
+"name": "Ms Hassan, Investment Director",
+"g": "f",
+"acc": "ng"
+},
+"J": {
+"name": "Mr Cole, Analyst",
+"g": "m",
+"acc": "gb"
+}
+},
+"intro": "A formal pitch to professional investors is different from pitching to a friend. Questions are sharp, and every claim is tested. Listen for how Sadiq states his value proposition, answers doubts with evidence and handles the question every founder fears: what if it fails?",
+"drama": [
+[
+"V",
+"Thank you for coming, Mr Sule. You have ten minutes. Why should we back a young construction company?"
+],
+[
+"S",
+"Thank you, Ms Hassan. Our value proposition is simple: quality mid-income housing, delivered on time, with transparent costs — something Abuja badly lacks."
+],
+[
+"J",
+"Every builder says that. What's your track record?"
+],
+[
+"S",
+"A fair challenge. Our team has delivered over forty units on previous projects, all within five per cent of budget. I've brought the completion certificates."
+],
+[
+"V",
+"Construction is risky. How do you de-risk it?"
+],
+[
+"S",
+"Three ways: fixed-price contracts with key suppliers, staged funding tied to milestones, and an independent quantity surveyor on every site."
+],
+[
+"J",
+"And is the model scalable, or does it depend on you personally?"
+],
+[
+"S",
+"It's designed to be scalable. Our processes are documented, and the project director runs operations day to day."
+],
+[
+"V",
+"Finally — what's our exit strategy?"
+],
+[
+"S",
+"Units are pre-sold before completion, so capital returns within thirty months. Alternatively, investors can roll into the next phase. We believe it's a compelling case, and we welcome your due diligence."
+]
+],
+"lessons": [
+{
+"p": "our value proposition",
+"r": "F",
+"why": "The specific value you offer customers. Investors want it in one sentence.",
+"alt": "What we offer; our core promise."
+},
+{
+"p": "track record",
+"r": "N",
+"why": "Past performance that proves capability. Back it with documents, as Sadiq does.",
+"alt": "Proven history; past results."
+},
+{
+"p": "de-risk",
+"r": "F",
+"why": "Reduce the risk of something. Answering with a numbered list of three shows control.",
+"alt": "Reduce risk; mitigate risk."
+},
+{
+"p": "scalable",
+"r": "F",
+"why": "Able to grow without breaking. Investors always test whether a business depends on its founder.",
+"alt": "Able to grow; replicable."
+},
+{
+"p": "exit strategy",
+"r": "F",
+"why": "How investors eventually get their money back. Have an answer ready before you walk in.",
+"alt": "How you'll realise returns."
+},
+{
+"p": "a compelling case",
+"r": "F",
+"why": "A persuasive argument. Ending by inviting scrutiny shows confidence.",
+"alt": "A strong case; a persuasive opportunity."
+}
+],
+"outro": "Professional pitches reward evidence and calm answers to hard questions. Your challenge: pitch one of your businesses in sixty seconds using 'our value proposition', 'track record' and 'de-risk'."
+},
+{
+"id": "D1",
+"s": "D",
+"n": 1,
+"set": "C",
+"title": "Sunday Video Call",
+"log": "Away from home for work, Sadiq makes the most of a Sunday call with his wife and sons.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"W": {
+"name": "His wife",
+"g": "f",
+"acc": "ng"
+},
+"B": {
+"name": "His elder son",
+"g": "m",
+"acc": "ng"
+}
+},
+"intro": "Some of the most important English we speak is at home. Today: a video call between Sadiq and his family. Listen for warmth, encouragement and the small phrases that make people feel seen.",
+"drama": [
+[
+"B",
+"Daddy! Daddy, can you see me?"
+],
+[
+"S",
+"I can see you, champ! Look at you — you've grown since last week!"
+],
+[
+"B",
+"I came second in the spelling competition!"
+],
+[
+"S",
+"Second? I'm so proud of you. Tell me, which word was the hardest?"
+],
+[
+"B",
+"'Necessary'. Two S's!"
+],
+[
+"S",
+"One collar, two sleeves — that's how I remember it. Well done, my boy. You made my day."
+],
+[
+"W",
+"He's been waiting all morning to tell you. How was your week, really?"
+],
+[
+"S",
+"Busy, to be honest. Long meetings. But seeing you all makes it worth it. And you? How are you holding up?"
+],
+[
+"W",
+"It's a lot with three children, but we're managing."
+],
+[
+"S",
+"I know it isn't easy, and I don't take it for granted. Hang in there — I'm counting down the days until I'm home."
+],
+[
+"W",
+"We are too. Don't forget to eat properly."
+],
+[
+"S",
+"Yes, madam! And remember, I've got your back, even from here."
+]
+],
+"lessons": [
+{
+"p": "I'm so proud of you",
+"r": "C",
+"why": "Simple and powerful. Following it with a question shows real interest, not just a routine compliment.",
+"alt": "That's brilliant; well done, I'm really proud."
+},
+{
+"p": "You made my day",
+"r": "C",
+"why": "You made me very happy today. Children love to know they brought joy.",
+"alt": "That's the best news I've had all week."
+},
+{
+"p": "How was your week, really?",
+"r": "C",
+"why": "Adding 'really' invites an honest answer instead of 'fine'.",
+"alt": "Tell me honestly, how are you doing?"
+},
+{
+"p": "How are you holding up?",
+"r": "C",
+"why": "Asks how someone is coping under pressure. Caring and specific.",
+"alt": "How are you coping?"
+},
+{
+"p": "I don't take it for granted",
+"r": "N",
+"why": "Expresses appreciation for effort that often goes unnoticed.",
+"alt": "I really appreciate everything you do."
+},
+{
+"p": "I've got your back",
+"r": "C",
+"why": "I support you and will protect you. Warm and reassuring.",
+"alt": "I'm always here for you; you can count on me."
+}
+],
+"outro": "At home, fluency means warmth and attention, not big words. Your challenge: on your next family call, use 'how are you holding up?' and 'I don't take it for granted', and notice the response."
+},
+{
+"id": "D2",
+"s": "D",
+"n": 2,
+"set": "C",
+"title": "Mum Knows Best",
+"log": "Sadiq's mother has strong views about a family matter. He disagrees — respectfully.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"M": {
+"name": "His mother",
+"g": "f",
+"acc": "ng"
+}
+},
+"intro": "Disagreeing with a parent is an art. Respect must stay intact while you share your view. Listen for how Sadiq honours his mother, listens and still holds his position gently.",
+"drama": [
+[
+"M",
+"Sadiq, I have been thinking. Your brother should come and work with you in Abuja."
+],
+[
+"S",
+"Mama, it's good to hear your voice. I hear you, and I know you only want the best for him."
+],
+[
+"M",
+"So you will take him?"
+],
+[
+"S",
+"You have a point — he needs direction. But if I bring him without a proper role, I could end up hurting him more than helping."
+],
+[
+"M",
+"Hurting him? I didn't raise you to abandon your brother!"
+],
+[
+"S",
+"No, Mama, I didn't mean it that way. I would never abandon him. I just want to do it properly."
+],
+[
+"M",
+"Then what do you suggest?"
+],
+[
+"S",
+"Let me think it over and speak to him myself. If he's willing to learn a skill first, I'll support him fully."
+],
+[
+"M",
+"Hmm. That sounds wise. Your father would have said the same."
+],
+[
+"S",
+"That means a lot, Mama. Thank you for trusting me."
+]
+],
+"lessons": [
+{
+"p": "I hear you",
+"r": "C",
+"why": "Shows you have listened before you answer. With parents, this comes first.",
+"alt": "I understand what you're saying."
+},
+{
+"p": "You have a point",
+"r": "C",
+"why": "Agrees with part of her argument. Partial agreement makes disagreement easier to accept.",
+"alt": "You're right about that part."
+},
+{
+"p": "I didn't mean it that way",
+"r": "C",
+"why": "Quickly corrects a misunderstanding before it becomes hurt.",
+"alt": "That's not what I meant; please don't misunderstand me."
+},
+{
+"p": "Let me think it over",
+"r": "C",
+"why": "Buys time without saying no. Respectful and wise.",
+"alt": "Give me a little time to reflect."
+},
+{
+"p": "That means a lot",
+"r": "C",
+"why": "Expresses deep appreciation for kind words.",
+"alt": "That really touches me."
+}
+],
+"outro": "With elders, lead with respect, agree where you can, then gently explain. Your challenge: practise disagreeing with an elder using 'I hear you', 'you have a point' and 'let me think it over'."
+},
+{
+"id": "D3",
+"s": "D",
+"n": 3,
+"set": "C",
+"title": "Homework Help",
+"log": "Over video, Sadiq helps his son with a tricky maths question — and teaches patience along the way.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"B": {
+"name": "His younger son",
+"g": "m",
+"acc": "ng"
+}
+},
+"intro": "Explaining things simply is one of the most valuable speaking skills, at home and at work. Listen to how Sadiq breaks down a problem and encourages his son without giving him the answer.",
+"drama": [
+[
+"B",
+"Daddy, I can't do this sum. It's too hard."
+],
+[
+"S",
+"Let's look at it together. Read it to me slowly."
+],
+[
+"B",
+"'Musa has twenty-four sweets and shares them equally among six friends. How many does each friend get?'"
+],
+[
+"S",
+"Okay. Let's break it down. What does 'equally' mean?"
+],
+[
+"B",
+"The same?"
+],
+[
+"S",
+"Exactly. So every friend gets the same number. Take your time — what could we do with twenty-four and six?"
+],
+[
+"B",
+"Add them?"
+],
+[
+"S",
+"Good thinking, but not quite. You're on the right track, though. If we share, are we putting together or splitting?"
+],
+[
+"B",
+"Splitting! So… divide! Twenty-four divided by six… four!"
+],
+[
+"S",
+"Yes! You got it all by yourself. See? Practice makes perfect."
+],
+[
+"B",
+"Can I do the next one alone?"
+],
+[
+"S",
+"Give it a go. I'm right here if you need me."
+]
+],
+"lessons": [
+{
+"p": "Let's break it down",
+"r": "N",
+"why": "Split a problem into small steps. Works for children and for board papers.",
+"alt": "Let's take it step by step."
+},
+{
+"p": "Take your time",
+"r": "C",
+"why": "Removes pressure so the learner can think.",
+"alt": "No rush; there's no hurry."
+},
+{
+"p": "Not quite, but you're on the right track",
+"r": "C",
+"why": "Corrects gently while keeping confidence high.",
+"alt": "Close! You're getting there."
+},
+{
+"p": "Practice makes perfect",
+"r": "C",
+"why": "A classic proverb that encourages repetition.",
+"alt": "The more you practise, the better you'll get."
+},
+{
+"p": "Give it a go",
+"r": "C",
+"why": "Try it. Encourages independence.",
+"alt": "Have a try; go for it."
+}
+],
+"outro": "Good teachers ask more than they tell. Your challenge: explain one concept from your work to an imaginary ten-year-old, using 'let's break it down' and 'you're on the right track'."
+},
+{
+"id": "D4",
+"s": "D",
+"n": 4,
+"set": "C",
+"title": "Bedtime Story by Phone",
+"log": "From Abuja, Sadiq tells his little daughter a bedtime story over video.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"G": {
+"name": "His little daughter",
+"g": "f",
+"acc": "ng"
+}
+},
+"intro": "Storytelling English is gentle, rhythmic and full of warmth. Tonight, Sadiq tells his daughter a bedtime story by phone. Listen for storytelling phrases, terms of endearment and the soft language of goodnight.",
+"drama": [
+[
+"G",
+"Daddy, story! You promised!"
+],
+[
+"S",
+"I did promise, sweetheart. Are you snuggled up in bed?"
+],
+[
+"G",
+"Yes! Tell me the one with the little bird."
+],
+[
+"S",
+"Once upon a time, there was a little bird who was afraid to fly. Every day, she watched the other birds soar above the mango tree."
+],
+[
+"G",
+"Was she sad?"
+],
+[
+"S",
+"A little. But her mother said, 'You don't have to fly high today. Just try one small hop.' So she did. And the next day, two hops."
+],
+[
+"G",
+"And then she flew?"
+],
+[
+"S",
+"One bright morning, she spread her wings and flew all the way to the top of the tree. And from up there, she could see the whole world."
+],
+[
+"G",
+"I want to fly too!"
+],
+[
+"S",
+"You will, my darling. One small hop at a time. Now, close your eyes. Sweet dreams, and sleep tight."
+],
+[
+"G",
+"I love you, Daddy."
+],
+[
+"S",
+"I love you to the moon and back. You're the apple of my eye."
+]
+],
+"lessons": [
+{
+"p": "snuggled up",
+"r": "C",
+"why": "Comfortably and warmly settled, especially in bed. A soft, affectionate word.",
+"alt": "Cosy; tucked in."
+},
+{
+"p": "Once upon a time",
+"r": "C",
+"why": "The classic opening of a children's story. It signals the magic begins.",
+"alt": "Long, long ago…"
+},
+{
+"p": "soar",
+"r": "N",
+"why": "Fly high and freely. A vivid verb that also works in speeches: 'profits soared'.",
+"alt": "Fly high; rise."
+},
+{
+"p": "one small hop at a time",
+"r": "C",
+"why": "The story's moral in a phrase: progress comes in small steps.",
+"alt": "Step by step; little by little."
+},
+{
+"p": "Sweet dreams, and sleep tight",
+"r": "C",
+"why": "Warm goodnight phrases.",
+"alt": "Goodnight, sleep well."
+},
+{
+"p": "the apple of my eye",
+"r": "C",
+"why": "Someone you cherish above all others.",
+"alt": "My treasure; my pride and joy."
+}
+],
+"outro": "Stories teach values gently. Your challenge: tell a two-minute bedtime story with a simple moral, starting with 'Once upon a time'."
+},
+{
+"id": "E1",
+"s": "E",
+"n": 1,
+"set": "C",
+"title": "Derby Day Banter",
+"log": "Arsenal have just beaten Chelsea. Sadiq and his Chelsea-supporting friend trade friendly jabs.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"Y": {
+"name": "Yusuf, Chelsea fan",
+"g": "m",
+"acc": "ng"
+}
+},
+"intro": "Banter is playful teasing between friends. It needs quick, idiomatic English — and knowing where the line is. Today, a football rivalry after a big London derby.",
+"drama": [
+[
+"S",
+"Yusuf! Did you watch the match, or were you hiding under your bed?"
+],
+[
+"Y",
+"Don't start, Sadiq. Don't even start."
+],
+[
+"S",
+"I'm not rubbing it in… okay, maybe a little. Three–one, my friend!"
+],
+[
+"Y",
+"You were lucky. That second goal was offside, everybody knows it."
+],
+[
+"S",
+"Ah, sore loser! The referee checked it twice."
+],
+[
+"Y",
+"Enjoy it while it lasts. It's not over till it's over — the title race is long."
+],
+[
+"S",
+"True, but for this week, the bragging rights are mine."
+],
+[
+"Y",
+"You'll eat your words in May."
+],
+[
+"S",
+"We'll see. Fair play though — your keeper had a brilliant game."
+],
+[
+"Y",
+"Thank you. At least someone on my team turned up!"
+],
+[
+"S",
+"Same time next season? Loser buys the shawarma."
+]
+],
+"lessons": [
+{
+"p": "rub it in",
+"r": "C",
+"why": "Keep reminding someone of their failure, playfully. Admitting it ('okay, maybe a little') keeps it friendly.",
+"alt": "Don't keep reminding me!"
+},
+{
+"p": "a sore loser",
+"r": "C",
+"why": "Someone who complains when they lose.",
+"alt": "Bad loser."
+},
+{
+"p": "It's not over till it's over",
+"r": "C",
+"why": "Don't celebrate too early. A classic sports saying.",
+"alt": "There's still a long way to go."
+},
+{
+"p": "bragging rights",
+"r": "C",
+"why": "The right to boast after winning.",
+"alt": "The right to show off."
+},
+{
+"p": "You'll eat your words",
+"r": "C",
+"why": "You'll have to admit you were wrong.",
+"alt": "You'll regret saying that."
+},
+{
+"p": "Fair play",
+"r": "C",
+"why": "Giving credit where it's due. Ending banter with a compliment keeps friendships healthy.",
+"alt": "Credit where it's due; well played."
+}
+],
+"outro": "Good banter is quick, warm and fair. Your challenge: tease a friend about a recent match, then finish with 'fair play'."
+},
+{
+"id": "E2",
+"s": "E",
+"n": 2,
+"set": "M",
+"title": "The Wedding Speech",
+"log": "At short notice, Sadiq is asked to say a few words at a friend's wedding reception.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"G": {
+"name": "Groom's brother, MC",
+"g": "m",
+"acc": "ng"
+}
+},
+"intro": "A wedding speech is mixed in tone: dignified, warm and a little funny. Today, Sadiq is called up with almost no warning. Listen to how he structures a short speech — thanks, a story, a prayer and a close.",
+"drama": [
+[
+"G",
+"Ladies and gentlemen, the groom's dear friend, Sadiq, will say a few words!"
+],
+[
+"S",
+"Thank you. Assalamu alaikum, everyone. It's an honour to stand here, and I'll keep it short — I know the food is waiting!"
+],
+[
+"S",
+"On behalf of all of Ibrahim's friends, I want to thank both families for this beautiful day."
+],
+[
+"S",
+"I've known Ibrahim since secondary school. Back then, he couldn't even iron his own uniform. Today he has found someone who will, I hope, refuse to iron it for him!"
+],
+[
+"S",
+"Seriously, though, Ibrahim is the most loyal friend I know. When I needed help, he never asked why — he only asked when."
+],
+[
+"S",
+"And to our bride: you are not only marrying a good man; you're gaining a whole family of friends who will look out for you."
+],
+[
+"S",
+"Marriage, as the elders say, is not a sprint but a long journey. May Allah fill your home with mercy, patience and laughter."
+],
+[
+"S",
+"So, without further ado, please join me in praying for the happy couple. Barakallahu lakuma!"
+],
+[
+"G",
+"Ameen! Thank you, Sadiq!"
+]
+],
+"lessons": [
+{
+"p": "It's an honour to…",
+"r": "F",
+"why": "A gracious opening for any speech.",
+"alt": "I'm privileged to…; it's a pleasure to…"
+},
+{
+"p": "I'll keep it short",
+"r": "N",
+"why": "A friendly promise that wins the audience — and the joke about food adds warmth.",
+"alt": "I won't keep you long."
+},
+{
+"p": "On behalf of…",
+"r": "F",
+"why": "Speaking for a group. Gives the speech weight.",
+"alt": "Speaking for all of us…"
+},
+{
+"p": "Seriously, though",
+"r": "C",
+"why": "A transition from humour to sincerity. The contrast makes the sincere part land.",
+"alt": "But in all honesty…"
+},
+{
+"p": "not a sprint but a long journey",
+"r": "N",
+"why": "A metaphor that gives advice gently.",
+"alt": "A marathon, not a sprint."
+},
+{
+"p": "Without further ado",
+"r": "F",
+"why": "Without more delay. The classic speech closer.",
+"alt": "So, let us now…"
+}
+],
+"outro": "A strong short speech has four parts: thanks, a story, a sincere line and a close. Your challenge: give a 60-second speech for a friend's celebration using all four."
+},
+{
+"id": "E3",
+"s": "E",
+"n": 3,
+"set": "C",
+"title": "The Old Classmate",
+"log": "At an airport lounge, Sadiq bumps into a classmate he hasn't seen in fifteen years.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"A": {
+"name": "Aisha, old classmate",
+"g": "f",
+"acc": "ng"
+}
+},
+"intro": "Small talk is the doorway to relationships. Today, a chance meeting at the airport. Listen for natural greetings, follow-up questions and a graceful goodbye.",
+"drama": [
+[
+"A",
+"Sadiq? Sadiq Sule? Is that you?"
+],
+[
+"S",
+"Aisha! Wow — it's been ages! What a small world."
+],
+[
+"A",
+"Fifteen years at least! What have you been up to?"
+],
+[
+"S",
+"Oh, this and that — mostly finance and compliance in Abuja, and a few business ventures on the side. And you? Last I heard you were in Lagos."
+],
+[
+"A",
+"I moved to Nairobi. I run a training company now."
+],
+[
+"S",
+"That's fantastic. You were always the best presenter in our class, so it makes perfect sense."
+],
+[
+"A",
+"You remember that? Ha! So, married? Kids?"
+],
+[
+"S",
+"Married, with three children, alhamdulillah. They keep me on my toes."
+],
+[
+"A",
+"Oh, they've called my flight. We must keep in touch."
+],
+[
+"S",
+"Absolutely. Let's not be strangers — I'll drop you a message on LinkedIn tonight. Safe flight!"
+]
+],
+"lessons": [
+{
+"p": "It's been ages!",
+"r": "C",
+"why": "It's been a very long time. Warm and natural.",
+"alt": "Long time no see!"
+},
+{
+"p": "What a small world",
+"r": "C",
+"why": "Said when you meet someone unexpectedly.",
+"alt": "Fancy meeting you here!"
+},
+{
+"p": "What have you been up to?",
+"r": "C",
+"why": "The natural catch-up question.",
+"alt": "What's new with you?"
+},
+{
+"p": "This and that",
+"r": "C",
+"why": "A modest way to begin, before giving detail.",
+"alt": "A bit of everything."
+},
+{
+"p": "keep me on my toes",
+"r": "C",
+"why": "Keep me busy and alert. A light, positive way to talk about a busy family.",
+"alt": "Keep me busy."
+},
+{
+"p": "Let's not be strangers",
+"r": "C",
+"why": "Let's stay in contact. A warm farewell.",
+"alt": "Let's stay in touch."
+}
+],
+"outro": "Small talk works when you ask follow-up questions and remember details. Your challenge: role-play meeting an old friend — greet, ask, compliment and say goodbye."
+},
+{
+"id": "E4",
+"s": "E",
+"n": 4,
+"set": "M",
+"title": "The Iftar Gathering",
+"log": "Sadiq hosts neighbours and a local imam for iftar. Hospitality, gratitude and community spirit.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"I": {
+"name": "Imam Yahaya",
+"g": "m",
+"acc": "ng"
+},
+"N": {
+"name": "Mrs Johnson, neighbour",
+"g": "f",
+"acc": "ng"
+}
+},
+"intro": "Hosting brings out some of the warmest English we use. Tonight, Sadiq hosts neighbours of different backgrounds for iftar. Listen for welcoming language, gracious thanks and words that build community.",
+"drama": [
+[
+"S",
+"Welcome, welcome! Imam, Mrs Johnson — you're most welcome. Please, come in."
+],
+[
+"N",
+"Thank you for having me, Sadiq. I've never attended an iftar before."
+],
+[
+"S",
+"Then we're honoured you chose ours. The call to prayer will come in a few minutes, and then we break the fast with dates and water."
+],
+[
+"I",
+"There is great reward in feeding a fasting person, so thank you for this."
+],
+[
+"S",
+"The pleasure is all mine, Imam. Mrs Johnson, please help yourself to anything — the pepper soup is my mother's recipe."
+],
+[
+"N",
+"It smells wonderful! There's something special about breaking bread with neighbours."
+],
+[
+"I",
+"Indeed. In these times, community spirit is what holds us together."
+],
+[
+"S",
+"That's exactly why I wanted to do this. Seeing everyone around one table really warms my heart."
+],
+[
+"N",
+"We must do this more often — next time, at my house!"
+],
+[
+"S",
+"I'll hold you to that! Now, please, eat before it gets cold."
+]
+],
+"lessons": [
+{
+"p": "You're most welcome",
+"r": "N",
+"why": "A warm, slightly formal welcome. Very natural for hosting.",
+"alt": "Welcome to our home."
+},
+{
+"p": "Thank you for having me",
+"r": "N",
+"why": "The polite guest's reply to a host.",
+"alt": "Thank you for the invitation."
+},
+{
+"p": "The pleasure is all mine",
+"r": "F",
+"why": "A gracious reply to thanks: it was my joy to do it.",
+"alt": "It's my pleasure; no, thank you for coming."
+},
+{
+"p": "Help yourself",
+"r": "C",
+"why": "Take whatever you like without asking. Relaxes guests.",
+"alt": "Please, dig in."
+},
+{
+"p": "breaking bread",
+"r": "N",
+"why": "Sharing a meal together, often with a sense of friendship.",
+"alt": "Sharing a meal."
+},
+{
+"p": "I'll hold you to that",
+"r": "C",
+"why": "A playful way to say I'll remember your promise.",
+"alt": "That's a promise, then!"
+}
+],
+"outro": "Great hosts make guests feel honoured and at ease. Your challenge: welcome three imaginary guests to your home and respond to their thanks using 'the pleasure is all mine'."
+},
+{
+"id": "F1",
+"s": "F",
+"n": 1,
+"set": "F",
+"title": "The Remote Interview",
+"log": "An international firm interviews Sadiq for a remote compliance role. He answers with structure and stories.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"I": {
+"name": "Claire, Hiring Manager",
+"g": "f",
+"acc": "gb"
+}
+},
+"intro": "Interviews reward structure. Today Sadiq answers a classic question — 'tell me about a challenge' — using situation, action and result. Listen for the phrases that make his answers crisp and credible.",
+"drama": [
+[
+"I",
+"Thanks for joining us, Sadiq. Could you walk me through your current role?"
+],
+[
+"S",
+"Certainly. I lead compliance for an Islamic fund manager in Nigeria, and I also head strategy and accountability, so I sit between regulation and the business."
+],
+[
+"I",
+"Tell me about a time you handled a difficult situation."
+],
+[
+"S",
+"A case in point: last year we inherited a property transaction with incomplete documentation. The situation was risky, and the timeline was tight."
+],
+[
+"S",
+"I mapped every gap, agreed a remediation plan with the legal team, and briefed the Board each month."
+],
+[
+"S",
+"The upshot was that we closed the transaction compliantly, two weeks ahead of the revised schedule."
+],
+[
+"I",
+"Impressive. This role is fully remote, across time zones. How do you feel about that?"
+],
+[
+"S",
+"I'm comfortable with ambiguity and with working independently. I already manage teams remotely, so clear written communication is second nature to me."
+],
+[
+"I",
+"Do you have any questions for us?"
+],
+[
+"S",
+"Yes — what would success look like in the first ninety days?"
+],
+[
+"I",
+"Great question. We'll talk about that next round."
+],
+[
+"S",
+"Thank you, Claire. I'd welcome the chance to continue the conversation."
+]
+],
+"lessons": [
+{
+"p": "Certainly",
+"r": "F",
+"why": "A confident, polished way to say yes.",
+"alt": "Of course; absolutely."
+},
+{
+"p": "I sit between…",
+"r": "N",
+"why": "A neat way to describe a bridging role.",
+"alt": "My role bridges…; I connect…"
+},
+{
+"p": "A case in point",
+"r": "F",
+"why": "An example that proves your point. Introduces the story smoothly.",
+"alt": "For example; one example is…"
+},
+{
+"p": "The upshot was",
+"r": "N",
+"why": "The final result. Signals the end of the story.",
+"alt": "As a result; in the end."
+},
+{
+"p": "comfortable with ambiguity",
+"r": "F",
+"why": "Able to work well when things are unclear. Highly valued in remote and senior roles.",
+"alt": "At ease with uncertainty."
+},
+{
+"p": "second nature",
+"r": "N",
+"why": "Something you do naturally from long practice.",
+"alt": "Comes naturally to me."
+},
+{
+"p": "I'd welcome the chance to…",
+"r": "F",
+"why": "A polite, confident close that shows interest.",
+"alt": "I'd be glad to…; I look forward to…"
+}
+],
+"outro": "Structure wins interviews: situation, action, result — then a smart question. Your challenge: tell a two-minute story of a work challenge using 'a case in point' and 'the upshot was'."
+},
+{
+"id": "F2",
+"s": "F",
+"n": 2,
+"set": "M",
+"title": "Networking Without the Awkwardness",
+"log": "At a finance conference reception, Sadiq joins a conversation, adds value and makes a connection.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"D": {
+"name": "David, fintech founder",
+"g": "m",
+"acc": "us"
+},
+"N": {
+"name": "Ngozi, investment analyst",
+"g": "f",
+"acc": "ng"
+}
+},
+"intro": "Many people dread networking. The secret is curiosity and generosity. Today, Sadiq joins two strangers at a reception. Listen for how he enters the conversation, adds value and introduces people.",
+"drama": [
+[
+"S",
+"Hello — I couldn't help overhearing you mention Islamic fintech. Mind if I join you?"
+],
+[
+"D",
+"Not at all! I'm David. We're building a payments app for small businesses."
+],
+[
+"S",
+"Sadiq — I work in compliance and fund management. So, what brings you to Abuja?"
+],
+[
+"D",
+"Partnerships, mainly. We want to launch a Shariah-compliant savings product."
+],
+[
+"S",
+"That resonates with me. The biggest hurdle is usually getting the structure certified early, before the tech is built."
+],
+[
+"D",
+"That's exactly where we're stuck!"
+],
+[
+"S",
+"Then let me introduce you to someone. Ngozi, have you met David?"
+],
+[
+"N",
+"Not yet. Hello!"
+],
+[
+"S",
+"Ngozi has looked at more Shariah structures than anyone I know. David, you two should talk."
+],
+[
+"N",
+"Happy to help. Here's my card."
+],
+[
+"D",
+"Sadiq, this has been really useful. Can we stay in touch?"
+],
+[
+"S",
+"Of course. I'll drop you a line next week."
+]
+],
+"lessons": [
+{
+"p": "I couldn't help overhearing",
+"r": "N",
+"why": "A polite way to join an existing conversation.",
+"alt": "Sorry to interrupt, but I heard you mention…"
+},
+{
+"p": "What brings you to…?",
+"r": "N",
+"why": "The classic opener: open-ended and friendly.",
+"alt": "What are you here for?"
+},
+{
+"p": "That resonates with me",
+"r": "N",
+"why": "That connects with my experience. Builds rapport before offering insight.",
+"alt": "I can relate to that."
+},
+{
+"p": "Let me introduce you to…",
+"r": "N",
+"why": "Introductions make you memorable. Being a connector is a powerful networking strategy.",
+"alt": "Have you met…?; you should meet…"
+},
+{
+"p": "I'll drop you a line",
+"r": "C",
+"why": "I'll send you a short message. Friendly follow-up promise.",
+"alt": "I'll send you an email."
+}
+],
+"outro": "Networking is giving before taking: ask, listen, help, connect. Your challenge: practise joining a conversation with 'I couldn't help overhearing' and ending with 'I'll drop you a line'."
+},
+{
+"id": "F3",
+"s": "F",
+"n": 3,
+"set": "M",
+"title": "Asking for What You're Worth",
+"log": "A recruiter offers Sadiq a consulting contract. He negotiates the rate with confidence and courtesy.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"R": {
+"name": "Priya, Recruiter",
+"g": "f",
+"acc": "in"
+}
+},
+"intro": "Talking about money makes many professionals uncomfortable. Today Sadiq negotiates a consulting rate. Listen for how he stays warm and appreciative while anchoring the conversation in value and scope.",
+"drama": [
+[
+"R",
+"Sadiq, the client loved you. They'd like to offer forty dollars an hour for the advisory role."
+],
+[
+"S",
+"Thank you, Priya — that's great news, and I'm genuinely excited about the work."
+],
+[
+"R",
+"Wonderful. So, shall I confirm?"
+],
+[
+"S",
+"Before we confirm, let me be transparent. Based on the scope — regulatory reviews across three markets — my rate for this kind of work is sixty dollars an hour."
+],
+[
+"R",
+"Sixty? That's quite a jump."
+],
+[
+"S",
+"I understand. Is there room to move closer to that? I'm flexible on the structure — for example, a fixed monthly retainer might suit their budget better."
+],
+[
+"R",
+"A retainer… They might like that. What would you propose?"
+],
+[
+"S",
+"Eighty hours a month at fifty-five dollars, with any extra hours at sixty."
+],
+[
+"R",
+"Let me take that back to them. I think we can make it work."
+],
+[
+"S",
+"That works for me. Thank you for advocating for me, Priya — I really appreciate it."
+]
+],
+"lessons": [
+{
+"p": "let me be transparent",
+"r": "N",
+"why": "Signals honesty before a sensitive point.",
+"alt": "To be upfront with you; in all honesty."
+},
+{
+"p": "Based on the scope",
+"r": "F",
+"why": "Anchors price to the work, not to personal desire. Very professional.",
+"alt": "Given the responsibilities involved."
+},
+{
+"p": "Is there room to…?",
+"r": "N",
+"why": "A soft question that opens negotiation without confrontation.",
+"alt": "Is there any flexibility on…?"
+},
+{
+"p": "I'm flexible on…",
+"r": "N",
+"why": "Shows willingness to adjust the structure while protecting value.",
+"alt": "I'm open to…"
+},
+{
+"p": "That works for me",
+"r": "C",
+"why": "A simple, confident agreement.",
+"alt": "Sounds good; I'm happy with that."
+}
+],
+"outro": "Never apologise for your value: anchor to scope, offer options and stay gracious. Your challenge: practise asking for a higher fee using 'based on the scope' and 'is there room to'."
+},
+{
+"id": "F4",
+"s": "F",
+"n": 4,
+"set": "F",
+"title": "The Panel Discussion",
+"log": "On a conference panel about ethical finance, Sadiq builds on others, disagrees gracefully and lands his key point.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"M": {
+"name": "Moderator",
+"g": "f",
+"acc": "gb"
+},
+"P": {
+"name": "Dr Bello, fellow panellist",
+"g": "m",
+"acc": "ng"
+}
+},
+"intro": "Panels are performance: you share the stage, compete for limited time and must stand out without dominating. Listen for how Sadiq enters the discussion, disagrees politely and delivers a short answer before a long one.",
+"drama": [
+[
+"M",
+"Sadiq, is Islamic finance a niche, or does it have mainstream potential?"
+],
+[
+"S",
+"Thank you. The short answer is: it's already mainstream in principle. The long answer is that we haven't explained it well enough."
+],
+[
+"M",
+"Dr Bello says the main barrier is regulation."
+],
+[
+"P",
+"Exactly. Until regulators create special frameworks, growth will be slow."
+],
+[
+"S",
+"Building on what Dr Bello said, regulation matters. But if I may, let me push back slightly: the bigger barrier is trust and understanding."
+],
+[
+"P",
+"How so?"
+],
+[
+"S",
+"Many investors assume ethical means lower returns. To be clear, our data shows risk-adjusted returns comparable to conventional funds."
+],
+[
+"M",
+"So what would you ask of this audience?"
+],
+[
+"S",
+"Let's address the elephant in the room: education. If every institution here ran one investor seminar a year, we'd change the conversation within five years."
+],
+[
+"M",
+"A clear call to action. Thank you."
+]
+],
+"lessons": [
+{
+"p": "The short answer is… The long answer is…",
+"r": "N",
+"why": "Gives a crisp headline first, then depth. Audiences love it because they get the point immediately.",
+"alt": "In a word… In more detail…"
+},
+{
+"p": "Building on what … said",
+"r": "F",
+"why": "Connects to a fellow speaker, showing respect before adding your own idea.",
+"alt": "To add to that point…"
+},
+{
+"p": "If I may",
+"r": "F",
+"why": "A courteous way to take the floor or introduce a different view.",
+"alt": "Allow me to…"
+},
+{
+"p": "let me push back slightly",
+"r": "N",
+"why": "Polite disagreement. 'Slightly' softens it without weakening the point.",
+"alt": "I see it a little differently."
+},
+{
+"p": "To be clear",
+"r": "N",
+"why": "Signals a precise, important statement. Good before evidence.",
+"alt": "Let me be precise; just to clarify."
+},
+{
+"p": "a call to action",
+"r": "N",
+"why": "A specific request for the audience to act. Strong panels end with one.",
+"alt": "What I'd ask of you is…"
+}
+],
+"outro": "On a panel, be brief, connect to others and end with a clear ask. Your challenge: answer 'what is the future of your industry?' with a short answer, a long answer and a call to action."
+},
+{
+"id": "G1",
+"s": "G",
+"n": 1,
+"set": "F",
+"title": "The Underperforming Manager",
+"log": "A capable manager is missing deadlines. Sadiq gives honest, supportive feedback.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"K": {
+"name": "Kelechi, unit manager",
+"g": "m",
+"acc": "ng"
+}
+},
+"intro": "Giving feedback is a core leadership skill and a language skill. Today Sadiq speaks with a manager whose performance has slipped. Listen for how he describes behaviour, not character, asks questions and agrees on support.",
+"drama": [
+[
+"S",
+"Thanks for making time, Kelechi. I want to talk about the last two monthly reports."
+],
+[
+"K",
+"I know they were late. Things have been hectic."
+],
+[
+"S",
+"I appreciate you acknowledging that. I've noticed three reports have missed the deadline since September. The impact is that the CEO's board pack was delayed."
+],
+[
+"K",
+"I didn't realise it affected the board pack."
+],
+[
+"S",
+"Help me understand what's getting in the way."
+],
+[
+"K",
+"Honestly, my team is short of one person, and I've been covering the gap myself."
+],
+[
+"S",
+"That's useful context, thank you. What support do you need from me?"
+],
+[
+"K",
+"Approval to bring in a temporary analyst would help."
+],
+[
+"S",
+"Let's do that. And let's agree on this: reports in by the fifth working day, and if something slips, you tell me early, not on the day."
+],
+[
+"K",
+"That's fair. I'll do that."
+],
+[
+"S",
+"Good. You're one of our strongest managers, Kelechi. I believe in you, and I want to set you up to succeed."
+]
+],
+"lessons": [
+{
+"p": "I've noticed…",
+"r": "N",
+"why": "Describes observed behaviour, not personality. It keeps feedback factual and fair.",
+"alt": "I've observed…; I've seen that…"
+},
+{
+"p": "The impact is…",
+"r": "N",
+"why": "Connects behaviour to consequences, so the person understands why it matters.",
+"alt": "The effect of this is…"
+},
+{
+"p": "Help me understand…",
+"r": "N",
+"why": "An open, curious question that invites explanation instead of defence.",
+"alt": "Walk me through what's happening."
+},
+{
+"p": "What support do you need from me?",
+"r": "N",
+"why": "Shows that you share responsibility for the fix.",
+"alt": "How can I help you get there?"
+},
+{
+"p": "Let's agree on…",
+"r": "N",
+"why": "Turns the conversation into a clear, shared commitment.",
+"alt": "Can we commit to…?"
+},
+{
+"p": "set you up to succeed",
+"r": "N",
+"why": "Ends on support and confidence, preserving motivation.",
+"alt": "Give you what you need to do well."
+}
+],
+"outro": "Good feedback is specific, curious and supportive. Your challenge: give feedback to an imaginary team member using 'I've noticed', 'the impact is' and 'help me understand'."
+},
+{
+"id": "G2",
+"s": "G",
+"n": 2,
+"set": "M",
+"title": "Saying No to the Boss",
+"log": "The principal wants a new project launched this month. Sadiq pushes back on timing without saying no to the goal.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"P": {
+"name": "The Principal",
+"g": "m",
+"acc": "ng"
+}
+},
+"intro": "Pushing back upward is risky. Today Sadiq's principal wants something done far too quickly. Listen for how Sadiq agrees with the goal, names his concern and proposes a better sequence.",
+"drama": [
+[
+"P",
+"Sadiq, I want the new advisory service launched by the end of this month."
+],
+[
+"S",
+"I'm fully on board with the goal, sir. It's the right direction for the group."
+],
+[
+"P",
+"Good. So we start immediately."
+],
+[
+"S",
+"My concern is the timing. With the bandwidth we have, launching this month would pull people away from the regulatory deadline in June."
+],
+[
+"P",
+"Can't the team handle both?"
+],
+[
+"S",
+"They're stretched already. I'd hate to over-promise and then disappoint our first clients."
+],
+[
+"P",
+"So what do you suggest?"
+],
+[
+"S",
+"Could we sequence it? We prepare the service now — pricing, documents, marketing — and launch in the first week of February, once the regulatory work is secured."
+],
+[
+"P",
+"February… That's only five weeks later."
+],
+[
+"S",
+"Exactly, sir. Five weeks for a stronger launch and no risk to the licence."
+],
+[
+"P",
+"Alright. February it is. But I want the plan on my desk by Monday."
+],
+[
+"S",
+"You'll have it, sir."
+]
+],
+"lessons": [
+{
+"p": "I'm fully on board with the goal",
+"r": "N",
+"why": "Agreeing with the objective first shows you're an ally, not a blocker.",
+"alt": "I completely support the aim."
+},
+{
+"p": "My concern is…",
+"r": "N",
+"why": "Names one specific concern calmly. Much better than 'this won't work'.",
+"alt": "What worries me is…"
+},
+{
+"p": "With the bandwidth we have",
+"r": "N",
+"why": "Bandwidth means capacity. It explains the limit in business language.",
+"alt": "Given our capacity; with our current resources."
+},
+{
+"p": "I'd hate to over-promise",
+"r": "N",
+"why": "Protects the boss's reputation as well as yours.",
+"alt": "I don't want to promise what we can't deliver."
+},
+{
+"p": "Could we sequence it?",
+"r": "N",
+"why": "Proposes an order rather than a refusal. Bosses accept sequencing more easily than 'no'.",
+"alt": "Could we do this in stages?"
+},
+{
+"p": "You'll have it",
+"r": "C",
+"why": "A crisp, confident commitment that ends the meeting well.",
+"alt": "Consider it done."
+}
+],
+"outro": "Upward pushback works best as 'yes to the goal, a better path to get there'. Your challenge: push back on an unrealistic deadline using 'I'm fully on board', 'my concern is' and 'could we sequence it?'."
+},
+{
+"id": "G3",
+"s": "G",
+"n": 3,
+"set": "M",
+"title": "Celebrating the Team",
+"log": "After a successful audit, Sadiq thanks his team at an end-of-year lunch.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"A": {
+"name": "Amina, analyst",
+"g": "f",
+"acc": "ng"
+}
+},
+"intro": "Recognition is a leadership tool, and it has its own language. Today Sadiq gives a short thank-you speech after a clean audit. Listen for how he names specific contributions and spreads the credit.",
+"drama": [
+[
+"S",
+"Everyone, can I have your attention for two minutes before the food arrives?"
+],
+[
+"S",
+"This year, we received a clean audit for the first time in four years. That didn't happen by accident."
+],
+[
+"S",
+"I want to acknowledge Amina, who rebuilt our filing system from scratch. She went above and beyond — working weekends without being asked."
+],
+[
+"S",
+"I also want to thank the people behind the scenes: our IT team, who kept every system running, and our drivers, who delivered documents across Abuja in the rain."
+],
+[
+"S",
+"None of this would have been possible without every single one of you."
+],
+[
+"A",
+"Sir, you led us. You deserve credit too."
+],
+[
+"S",
+"That's kind, Amina. But a leader is only as good as his team, and I have a great one."
+],
+[
+"S",
+"So, here's to a clean audit, a well-earned rest, and many more successes together!"
+]
+],
+"lessons": [
+{
+"p": "Can I have your attention?",
+"r": "N",
+"why": "A polite, standard way to start an announcement.",
+"alt": "May I have everyone's attention?"
+},
+{
+"p": "That didn't happen by accident",
+"r": "N",
+"why": "Credits effort, not luck. A strong opening for recognition.",
+"alt": "That was earned, not lucky."
+},
+{
+"p": "I want to acknowledge…",
+"r": "F",
+"why": "A formal way to give public credit. Naming specific actions makes praise believable.",
+"alt": "I'd like to recognise…"
+},
+{
+"p": "went above and beyond",
+"r": "N",
+"why": "Did far more than required. The classic phrase of recognition.",
+"alt": "Went the extra mile."
+},
+{
+"p": "behind the scenes",
+"r": "N",
+"why": "Out of public view. Thanking invisible contributors shows real leadership.",
+"alt": "Quietly in the background."
+},
+{
+"p": "Here's to…",
+"r": "C",
+"why": "A celebratory toast phrase that ends a speech on a high.",
+"alt": "Let's celebrate…"
+}
+],
+"outro": "Specific praise motivates; general praise is forgotten. Your challenge: thank someone who helped you this month, naming exactly what they did."
+},
+{
+"id": "H1",
+"s": "H",
+"n": 1,
+"set": "C",
+"title": "At the Mechanic",
+"log": "Sadiq's car is making a strange noise. He explains the problem and agrees a fair price.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"M": {
+"name": "Mechanic Uche",
+"g": "m",
+"acc": "ng"
+}
+},
+"intro": "Daily-life English is often harder than office English, because you have to describe problems precisely and negotiate on the spot. Today, a visit to the mechanic.",
+"drama": [
+[
+"M",
+"Oga, welcome. What seems to be the problem?"
+],
+[
+"S",
+"There's a grinding noise whenever I brake, especially at low speed. It started last week."
+],
+[
+"M",
+"Let me take a look… Yes, your brake pads are worn out, and the disc is scratched."
+],
+[
+"S",
+"Can you give me a ballpark figure for the repair?"
+],
+[
+"M",
+"Pads and disc, with labour — about one hundred and twenty thousand."
+],
+[
+"S",
+"Hmm, that sounds steep. I don't want to get ripped off. What does the price include?"
+],
+[
+"M",
+"Original pads, not fake ones. And I'll skim the disc instead of replacing it if it's not too deep."
+],
+[
+"S",
+"That's helpful. If you skim the disc, can we settle on ninety thousand?"
+],
+[
+"M",
+"Make it one hundred, and I'll check the brake fluid for free."
+],
+[
+"S",
+"Alright, that's a fair deal. When can I pick it up?"
+],
+[
+"M",
+"By four o'clock, sir. It will be as good as new."
+]
+],
+"lessons": [
+{
+"p": "What seems to be the problem?",
+"r": "N",
+"why": "The standard question from any service provider or doctor.",
+"alt": "What's wrong with it?"
+},
+{
+"p": "a grinding noise",
+"r": "C",
+"why": "Describing sounds precisely helps the mechanic: grinding, squeaking, rattling, knocking.",
+"alt": "A squeak; a rattle; a knocking sound."
+},
+{
+"p": "a ballpark figure",
+"r": "C",
+"why": "A rough estimate. Ask for one before agreeing to any work.",
+"alt": "A rough estimate; roughly how much?"
+},
+{
+"p": "that sounds steep",
+"r": "C",
+"why": "Steep means expensive. A polite way to start negotiating.",
+"alt": "That's a bit pricey."
+},
+{
+"p": "ripped off",
+"r": "C",
+"why": "Overcharged or cheated. Informal — use carefully.",
+"alt": "Overcharged."
+},
+{
+"p": "as good as new",
+"r": "C",
+"why": "Restored to perfect condition.",
+"alt": "Like new."
+}
+],
+"outro": "Describe precisely, ask for an estimate, negotiate politely. Your challenge: describe a problem with something at home to a repair person and negotiate the price."
+},
+{
+"id": "H2",
+"s": "H",
+"n": 2,
+"set": "C",
+"title": "Visiting a Friend in Hospital",
+"log": "Sadiq visits a friend recovering from surgery. Comfort, humour and practical support.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"F": {
+"name": "Haruna, old friend",
+"g": "m",
+"acc": "ng"
+}
+},
+"intro": "Visiting someone who is unwell calls for gentle, encouraging English. Today Sadiq visits a friend after an operation. Listen for comfort, light humour and offers of practical help.",
+"drama": [
+[
+"S",
+"Haruna! How are you feeling?"
+],
+[
+"F",
+"Sadiq! Better, alhamdulillah. A bit sore, but I'm on the mend."
+],
+[
+"S",
+"You gave us all a scare. The doctors say the surgery went well?"
+],
+[
+"F",
+"Yes. They want me to take it easy for six weeks."
+],
+[
+"S",
+"Then for once in your life, you have to rest! No sneaking back to the office."
+],
+[
+"F",
+"Ha! My wife has already confiscated my laptop."
+],
+[
+"S",
+"Good woman. Listen, is there anything you need? Anything at all?"
+],
+[
+"F",
+"Maybe someone to check on the shop while I'm away."
+],
+[
+"S",
+"Consider it done. I'll ask my cousin to stop by every few days. Don't hesitate to call me."
+],
+[
+"F",
+"Thank you, my brother. That means a lot."
+],
+[
+"S",
+"We're all rooting for you. Get well soon — and obey your wife!"
+]
+],
+"lessons": [
+{
+"p": "on the mend",
+"r": "C",
+"why": "Recovering. A positive, everyday phrase.",
+"alt": "Getting better; recovering well."
+},
+{
+"p": "You gave us all a scare",
+"r": "C",
+"why": "You worried us. Shows care without dwelling on danger.",
+"alt": "We were worried about you."
+},
+{
+"p": "take it easy",
+"r": "C",
+"why": "Rest and avoid stress.",
+"alt": "Rest up."
+},
+{
+"p": "Anything at all?",
+"r": "C",
+"why": "Makes an offer of help sincere and open.",
+"alt": "Whatever you need."
+},
+{
+"p": "Consider it done",
+"r": "C",
+"why": "A confident promise of action. Better than 'I'll try'.",
+"alt": "I'll handle it."
+},
+{
+"p": "We're all rooting for you",
+"r": "C",
+"why": "We support you and hope you succeed.",
+"alt": "We're all behind you."
+}
+],
+"outro": "Comfort with warmth, lighten the mood and offer something practical. Your challenge: write a short get-well message using 'on the mend' and 'we're all rooting for you'."
+},
+{
+"id": "H3",
+"s": "H",
+"n": 3,
+"set": "M",
+"title": "Calling the Bank",
+"log": "A transfer has failed but the money has left Sadiq's account. He resolves it firmly and politely.",
+"cast": {
+"H": {
+"name": "Host",
+"g": "f",
+"acc": "gb"
+},
+"S": {
+"name": "Sadiq",
+"g": "m",
+"acc": "ng"
+},
+"B": {
+"name": "Customer service agent",
+"g": "f",
+"acc": "ng"
+},
+"U": {
+"name": "Supervisor",
+"g": "m",
+"acc": "ng"
+}
+},
+"intro": "Complaints test our patience and our English. Today Sadiq calls his bank about a failed transfer. Listen for how he states facts clearly, stays courteous and escalates when needed.",
+"drama": [
+[
+"B",
+"Good afternoon, thank you for calling. How may I help you?"
+],
+[
+"S",
+"Good afternoon. I'd like to lodge a complaint. I made a transfer on Monday; it failed, but the money was debited from my account."
+],
+[
+"B",
+"I'm sorry about that, sir. Do you have the transaction reference number?"
+],
+[
+"S",
+"Yes, I'll read it out. And for clarity, this is my third call about the same issue."
+],
+[
+"B",
+"I see. These usually reverse within seventy-two hours."
+],
+[
+"S",
+"I understand, but it has been five days. I'd appreciate it if you could escalate this to a supervisor."
+],
+[
+"U",
+"Good afternoon, sir. I'm the supervisor. I've reviewed the transaction, and I sincerely apologise for the delay."
+],
+[
+"S",
+"Thank you. I'd simply like to resolve this amicably and know when to expect the refund."
+],
+[
+"U",
+"The reversal will be completed within twenty-four hours, and you'll receive a confirmation message."
+],
+[
+"S",
+"That's helpful. Could you also send that in writing to my email, for my records?"
+],
+[
+"U",
+"Certainly, sir. Thank you for your patience."
+]
+],
+"lessons": [
+{
+"p": "I'd like to lodge a complaint",
+"r": "F",
+"why": "The formal way to start a complaint. It signals that you expect a record and a response.",
+"alt": "I'd like to make a formal complaint."
+},
+{
+"p": "for clarity",
+"r": "F",
+"why": "Adds an important fact calmly. Here it shows a pattern without anger.",
+"alt": "Just so it's clear; I should mention…"
+},
+{
+"p": "I'd appreciate it if you could…",
+"r": "N",
+"why": "A polite but firm request.",
+"alt": "Could you please…?"
+},
+{
+"p": "escalate this",
+"r": "N",
+"why": "Pass the issue to someone with more authority.",
+"alt": "Refer this to a supervisor."
+},
+{
+"p": "resolve this amicably",
+"r": "F",
+"why": "Settle it in a friendly, non-confrontational way. It invites cooperation.",
+"alt": "Sort this out cordially."
+},
+{
+"p": "for my records",
+"r": "N",
+"why": "Asks for written proof politely.",
+"alt": "So I have it documented."
+}
+],
+"outro": "Effective complaints are factual, polite and persistent. Your challenge: make a complaint about a delayed delivery, using 'I'd like to lodge a complaint' and 'escalate this'."
+}
 ]
 }
