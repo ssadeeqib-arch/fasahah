@@ -251,11 +251,17 @@ function vopt(x){const o={rate:S.prefs.rate};if(S.prefs.voice)o.voice=S.prefs.vo
 function enVoices(){try{return speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang))}catch(e){return[]}}
 const ROLEK=['buttery','rounded','airy','glassy'],PITCH={buttery:1,rounded:.85,airy:1.2,glassy:1.1};
 function voiceFor(k){if(k&&typeof k==='object')return k;const vs=enVoices();if(!vs.length)return{v:null,p:PITCH[k]||1};const mine=vs.find(v=>v.name===S.prefs.voice)||vs.find(v=>/en[-_]GB/i.test(v.lang))||vs[0];if(!k||k==='buttery')return{v:mine,p:1};const others=vs.filter(v=>v!==mine),i=Math.max(0,ROLEK.indexOf(k)-1);return others.length?{v:others[i%others.length],p:i<others.length?1:PITCH[k]}:{v:mine,p:PITCH[k]||1}}
-function synth(text,rate,k){return new Promise(res=>{if(!('speechSynthesis' in window)){toast('Audio is not available on this browser.');return res()}const u=new SpeechSynthesisUtterance(text),{v,p}=voiceFor(k);u.rate=rate||S.prefs.rate;u.pitch=p;u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.onend=u.onerror=()=>{setLive(false);res()};setLive(true);speechSynthesis.speak(u)})}
+const AE=new Audio();AE.preload='auto';let aeRes=null,AUD=null;
+function kvFor(k){if(!AUD)return null;if(!k)return AUD.host;if(typeof k==='object')return k.kv||null;return(AUD.svv&&AUD.svv[k])||null}
+function playClip(f,rate){return new Promise(res=>{if(aeRes)aeRes();let done=false;const fin=r=>{if(done)return;done=true;aeRes=null;AE.onended=AE.onerror=null;setLive(false);res(r)};aeRes=()=>fin();
+  AE.onended=()=>fin();AE.onerror=()=>fin('err');AE.src='a/'+f+'.mp3';AE.playbackRate=rate||1;try{AE.preservesPitch=true}catch(e){}setLive(true);AE.play().catch(()=>fin('err'))})}
+function stopClip(){try{AE.pause()}catch(e){}if(aeRes)aeRes()}
+async function synth(text,rate,k){const kv=kvFor(k),f=kv&&AUD.f[kv+'|'+text];if(f){const r=await playClip(f,rate||S.prefs.rate);if(r!=='err')return}return tts(text,rate,k)}
+function tts(text,rate,k){return new Promise(res=>{if(!('speechSynthesis' in window)){toast('Audio is not available on this browser.');return res()}const u=new SpeechSynthesisUtterance(text),{v,p}=voiceFor(k);u.rate=rate||S.prefs.rate;u.pitch=p;u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.onend=u.onerror=()=>{setLive(false);res()};setLive(true);speechSynthesis.speak(u)})}
 function audErr(e){}
 async function say(text,o){stopAll(true);await synth(text,(o&&o.rate)||S.prefs.rate,o&&o.voice)}
 async function sayLines(lines){stopAll(true);const my=abort;for(const l of lines){if(abort!==my)break;lineCb&&lineCb('L'+l.i);await synth(l.text,S.prefs.rate,l.voice)}}
-function stopAll(keep){if(!keep)abort++;try{T&&T.stop()}catch(e){}try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}setLive(false)}
+function stopAll(keep){if(!keep)abort++;stopClip();try{T&&T.stop()}catch(e){}try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}setLive(false)}
 
 /* ---------- dictation ---------- */
 let micFor=null;
@@ -422,10 +428,10 @@ function castVoices(e){const vs=enVoices(),map={},used=new Set();const LANG={ng:
   const host=vs.find(v=>v.name===S.prefs.voice)||vs.find(v=>LANG.gb.test(v.lang))||vs[0]||null;
   let mi=0,fi=0;
   for(const[k,c]of Object.entries(e.cast)){
-    if(k==='H'){map[k]={v:host,p:1};continue}
+    const KV=AUD&&AUD.v[e.id]||{};if(k==='H'){map[k]={v:host,p:1,kv:KV.H};continue}
     let pool=vs.filter(v=>LANG[c.acc]&&LANG[c.acc].test(v.lang)&&v!==host);if(!pool.length)pool=vs.filter(v=>v!==host);if(!pool.length)pool=vs;
     let v=pool.find(x=>!used.has(x))||pool[(mi+fi)%Math.max(1,pool.length)]||null;if(v)used.add(v);
-    const p=c.g==='f'?[1.18,1.08,1.28][fi++%3]:[0.9,0.8,1.0][mi++%3];map[k]={v,p}}
+    const p=c.g==='f'?[1.18,1.08,1.28][fi++%3]:[0.9,0.8,1.0][mi++%3];map[k]={v,p,kv:KV[k]}}
   return map}
 const PL={id:null,q:[],i:0,on:false,tok:0,vm:null,lock:null};
 function epById(id){return DRM&&DRM.episodes.find(e=>e.id===id)}
@@ -436,11 +442,11 @@ function plUI(){const p=document.getElementById('pl');if(!p||PL.id!==DR.ep)retur
   p.querySelector('.nowline').textContent=PL.on&&c?c.name+': '+it.t:'';p.querySelector('.pbar i').style.width=(PL.q.length?PL.i/PL.q.length*100:0)+'%';
   document.querySelectorAll('#eptext .cur').forEach(n=>n.classList.remove('cur'));if(PL.on&&it.el){const n=document.getElementById(it.el);if(n){n.classList.add('cur');n.scrollIntoView({block:'nearest',behavior:'smooth'})}}}
 function epLoad(id){if(PL.id===id)return;plStop();const e=epById(id);PL.id=id;PL.q=queue(e);PL.i=0;PL.vm=castVoices(e)}
-async function plPlay(from){const e=epById(PL.id);if(!e)return;stopAll(true);const t=++PL.tok;PL.on=true;if(from!=null)PL.i=from;S.lastEp=PL.id;save();wake(true);plUI();
+async function plPlay(from){const e=epById(PL.id);if(!e)return;stopAll(true);try{if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:e.title,artist:'Fasāḥah Theatre',album:DRM.series.find(x=>x.id===e.s).title,artwork:[{src:'icon-512.png',sizes:'512x512',type:'image/png'}]});navigator.mediaSession.setActionHandler('pause',()=>{plStop()});navigator.mediaSession.setActionHandler('play',()=>{plPlay(PL.i)})}}catch(x){}const t=++PL.tok;PL.on=true;if(from!=null)PL.i=from;S.lastEp=PL.id;save();wake(true);plUI();
   while(PL.i<PL.q.length){if(t!==PL.tok)return;plUI();const it=PL.q[PL.i];await synth(it.t,S.prefs.rate,PL.vm[it.k]||null);if(t!==PL.tok)return;setLive(true);PL.i++;await new Promise(r=>setTimeout(r,it.el!==(PL.q[PL.i]||{}).el?350:120))}
   PL.on=false;setLive(false);wake(false);if(!S.heard[e.id]){S.heard[e.id]=1;logInc('d')}save();plUI();
   const nx=nextEp(e);if(S.prefs.autonext&&nx&&DR.ep===e.id&&location.hash==='#scenes'){toast('Next episode: '+nx.title);setTimeout(()=>{if(DR.ep!==e.id)return;DR.ep=nx.id;epLoad(nx.id);renderScenes();scrollTo(0,0);plPlay(0)},2500)}else if(DR.ep===e.id)renderScenes()}
-function plStop(){PL.tok++;PL.on=false;try{speechSynthesis.cancel()}catch(e){}setLive(false);wake(false);plUI()}
+function plStop(){PL.tok++;PL.on=false;stopClip();try{speechSynthesis.cancel()}catch(e){}setLive(false);wake(false);plUI()}
 function nextEp(e){const L=DRM.episodes;const i=L.indexOf(e);return L[i+1]||null}
 function renderScenes(){const el=$('#scn');if(!DATA)return;if(DR.mode==='reh')return renderReh(el);
   if(!DRM){el.innerHTML=SEG()+'<p class="think">Loading the dramas…</p>';return}
@@ -509,15 +515,15 @@ function renderProg(){
    <div class="brow"><div><div style="font-size:14px;margin-bottom:4px">Your own notes</div><div class="bar"><i style="width:${mine.length?mineSeen/mine.length*100:0}%"></i></div></div><span>${mineSeen} / ${mine.length}</span></div>
    ${DATA.cats.map(c=>{const t=A.filter(p=>p.c===c.id),k=t.filter(p=>S.srs[p.id]).length;return`<div class="brow"><div><div style="font-size:14px;margin-bottom:4px">${esc(c.name)}</div><div class="bar"><i style="width:${t.length?k/t.length*100:0}%"></i></div></div><span>${k} / ${t.length}</span></div>`}).join('')}</div>
   <div class="sec"><h2>Settings</h2>
-   <div class="set"><label for="sv">Your coach's voice</label><select id="sv" data-pref="voice"><option value="">Best British voice available</option>${enVoices().map(v=>`<option value="${esc(v.name)}"${S.prefs.voice===v.name?' selected':''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}</select><span class="src" style="margin:0">Scenes use other English voices on your phone for the other speakers. More voices: phone Settings → Text-to-speech.</span></div>
+   <div class="set"><label for="sv">Device voice (used only for your own sentences and phrases you add)</label><select id="sv" data-pref="voice"><option value="">Best British voice available</option>${enVoices().map(v=>`<option value="${esc(v.name)}"${S.prefs.voice===v.name?' selected':''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}</select><span class="src" style="margin:0">All lessons, examples, scenes and dramas use recorded natural voices.</span></div>
    <div class="set"><label for="sr">Speaking pace: <span id="srv">${S.prefs.rate.toFixed(2)}×</span></label><input type="range" id="sr" data-pref="rate" min="0.7" max="1.3" step="0.05" value="${S.prefs.rate}"></div>
    <div class="set"><label for="sd">New expressions per day</label><select id="sd" data-pref="daily">${[3,5,8,10].map(n=>`<option${S.prefs.daily===n?' selected':''}>${n}</option>`).join('')}</select></div>
    <div class="set"><label for="sm">Of which from your own notes</label><select id="sm" data-pref="mine">${[1,2,3,5].map(n=>`<option${S.prefs.mine===n?' selected':''}>${n}</option>`).join('')}</select></div>
-   <div class="row"><button type="button" class="btn sm" data-act="testVoice">Test voice</button></div>
+   <div class="row"><button type="button" class="btn sm" data-act="testVoice">Hear the coach's voice</button><button type="button" class="btn sm" data-act="offline">Save all audio for offline (about 30 MB)</button></div>
    ${INST?'<div class="row" style="margin-top:14px"><button type="button" class="btn pri" data-act="install">Install on this phone</button></div>':''}</div>
   <div class="sec"><h2>Backup</h2><p style="margin:0 0 10px">Progress is saved on this phone. Download a backup now and then, or to move to a new phone or laptop.</p>
    <div class="row"><button type="button" class="btn" data-act="backup">Download backup</button><button type="button" class="btn" data-act="restore">Restore from backup</button><input type="file" id="rfile" accept="application/json,.json" class="hide"></div></div>
-  <p class="sync">Version 2 · ${all().length} expressions · ${S.custom.length} added by you</p>`;
+  <p class="sync">Version 3 · ${all().length} expressions · ${S.custom.length} added by you</p>`;
 }
 
 /* ---------- sheet / routing ---------- */
@@ -611,7 +617,8 @@ document.addEventListener('click',async ev=>{
   if(a==='backup'){const blob=new Blob([JSON.stringify(S)],{type:'application/json'}),u=URL.createObjectURL(blob),l=document.createElement('a');l.href=u;l.download='fasahah-backup-'+today()+'.json';document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);return}
   if(a==='restore'){$('#rfile').click();return}
   if(a==='install'){if(!INST)return;INST.prompt();INST.userChoice.finally(()=>{INST=null;renderProg()});return}
-  if(a==='testVoice')return say('Good evening, Sadiq. Let us begin with the end in mind.');
+  if(a==='testVoice')return say(DATA.phrases[0].e[0]);
+  if(a==='offline'){if(!AUD)return;const fs=[...new Set(Object.values(AUD.f))];let n=0;b.disabled=true;for(let i=0;i<fs.length;i+=6){await Promise.all(fs.slice(i,i+6).map(f=>fetch('a/'+f+'.mp3').then(()=>n++).catch(()=>{})));b.textContent='Downloading… '+Math.round(n/fs.length*100)+'%'}b.textContent='Audio saved for offline ✓';try{localStorage.setItem('fasaha-offline','1')}catch(e){}return}
 });
 document.addEventListener('change',e=>{const t=e.target;if(t.dataset.act==='auto'){CH.auto=t.checked;return}if(t.dataset.act==='autonext'){S.prefs.autonext=t.checked;save();return}const k=t.dataset.pref;if(!k)return;S.prefs[k]=k==='voice'?t.value:+t.value;if(k==='daily'||k==='mine'){}save();if(k!=='rate')renderProg()});
 document.addEventListener('input',e=>{const t=e.target;if(t.id==='lq'){LF.q=t.value;LF.lim=40;renderLib()}if(t.id==='sr'){S.prefs.rate=+t.value;$('#srv').textContent=(+t.value).toFixed(2)+'×';if(T)try{T.setRate(+t.value)}catch(x){}}if(t.id==='pin')CH.pin=t.value;if(t.id==='mine')MINE=t.value});
@@ -623,6 +630,7 @@ $('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()})
 
 /* ---------- start ---------- */
 route();
+fetch('audio.json').then(r=>r.json()).then(j=>{AUD=j}).catch(()=>{});
 fetch('dramas.json').then(r=>r.json()).then(j=>{DRM=j;if(location.hash==='#scenes')renderScenes()}).catch(()=>{});
 fetch('data.json').then(r=>r.json()).then(j=>{DATA=j;for(const c of j.cats)CATN[c.id]=c.name;index();rerender()}).catch(()=>{$('#v-today').innerHTML='<div class="wrap"><p>Could not load the phrase library. Please reload the page.</p></div>'});
 D=makeDict();
