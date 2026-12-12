@@ -3513,6 +3513,1110 @@
 "She's not only smart but also kind."
 ],
 "id": "n197"
+},
+{
+"c": "board",
+"r": "F",
+"p": "It's a legitimate concern",
+"m": "A valid worry that deserves an answer.",
+"e": [
+"It's a legitimate concern, and we have addressed it in the revised policy.",
+"It's a legitimate concern — let's check the brakes before the trip."
+],
+"id": "n198"
+},
+{
+"c": "board",
+"r": "F",
+"p": "in the interest of transparency",
+"m": "In order to be completely open.",
+"e": [
+"In the interest of transparency, we publish all fees on our website.",
+"In the interest of transparency, I ate the last samosa."
+],
+"id": "n199"
+},
+{
+"c": "board",
+"r": "F",
+"p": "at your disposal",
+"m": "Available for you to use.",
+"e": [
+"Our compliance team is at your disposal throughout the inspection.",
+"My car is at your disposal this weekend."
+],
+"id": "n200"
+},
+{
+"c": "board",
+"r": "F",
+"p": "a single point of contact",
+"m": "One person responsible for all communication.",
+"e": [
+"Please treat me as your single point of contact for the transaction.",
+"Let's have one point of contact for the wedding planning."
+],
+"id": "n201"
+},
+{
+"c": "board",
+"r": "F",
+"p": "honour our commitments",
+"m": "Keep the promises we have made.",
+"e": [
+"We will honour our commitments to every investor.",
+"We promised Grandma a visit; let's honour our commitments."
+],
+"id": "n202"
+},
+{
+"c": "board",
+"r": "F",
+"p": "part ways amicably",
+"m": "End a relationship on friendly terms.",
+"e": [
+"The firm and the consultant agreed to part ways amicably.",
+"They parted ways amicably after the project."
+],
+"id": "n203"
+},
+{
+"c": "board",
+"r": "F",
+"p": "an area for growth",
+"m": "A weakness described constructively.",
+"e": [
+"Delegation remains an area for growth for me.",
+"Patience is an area for growth for all of us."
+],
+"id": "n204"
+},
+{
+"c": "board",
+"r": "F",
+"p": "I'm committed to…",
+"m": "I am dedicated to achieving something.",
+"e": [
+"I'm committed to delivering the programme by June.",
+"I'm committed to calling home every evening."
+],
+"id": "n205"
+},
+{
+"c": "board",
+"r": "F",
+"p": "pending approval",
+"m": "Waiting for formal permission.",
+"e": [
+"The new product is pending approval by the regulator.",
+"The holiday plan is pending approval by the boss — my wife!"
+],
+"id": "n206"
+},
+{
+"c": "board",
+"r": "F",
+"p": "subject to…",
+"m": "Depending on a condition.",
+"e": [
+"The offer is subject to satisfactory due diligence.",
+"Dinner at seven, subject to traffic."
+],
+"id": "n207"
+},
+{
+"c": "board",
+"r": "F",
+"p": "with immediate effect",
+"m": "Starting now.",
+"e": [
+"The new approval limits apply with immediate effect.",
+"No phones at the table, with immediate effect!"
+],
+"id": "n208"
+},
+{
+"c": "board",
+"r": "F",
+"p": "in accordance with",
+"m": "Following a rule or agreement.",
+"e": [
+"The report was prepared in accordance with SEC guidelines.",
+"We divided the inheritance in accordance with Islamic law."
+],
+"id": "n209"
+},
+{
+"c": "board",
+"r": "F",
+"p": "a matter of urgency",
+"m": "Something that must be dealt with immediately.",
+"e": [
+"Please treat this as a matter of urgency.",
+"Fixing the leaking roof is a matter of urgency."
+],
+"id": "n210"
+},
+{
+"c": "board",
+"r": "F",
+"p": "to that effect",
+"m": "With that meaning or purpose.",
+"e": [
+"The Board passed a resolution to that effect.",
+"He said something to that effect, yes."
+],
+"id": "n211"
+},
+{
+"c": "present",
+"r": "F",
+"p": "I'd welcome your feedback",
+"m": "I would value your comments.",
+"e": [
+"I'd welcome your feedback on the draft framework.",
+"I'd welcome your feedback on my speech, Mama."
+],
+"id": "n212"
+},
+{
+"c": "present",
+"r": "F",
+"p": "If I understand you correctly…",
+"m": "Restating to confirm understanding.",
+"e": [
+"If I understand you correctly, you want quarterly rather than monthly reports.",
+"If I understand you correctly, you want pizza, not rice?"
+],
+"id": "n213"
+},
+{
+"c": "present",
+"r": "F",
+"p": "That's beyond the scope of…",
+"m": "Outside the subject being covered.",
+"e": [
+"That's beyond the scope of today's presentation.",
+"That's beyond the scope of my cooking skills!"
+],
+"id": "n214"
+},
+{
+"c": "present",
+"r": "F",
+"p": "allow me to elaborate",
+"m": "Let me explain in more detail.",
+"e": [
+"Allow me to elaborate on the second finding.",
+"Allow me to elaborate — I said maybe, not yes."
+],
+"id": "n215"
+},
+{
+"c": "present",
+"r": "F",
+"p": "by way of background",
+"m": "To give some context first.",
+"e": [
+"By way of background, the fund was launched in 2023.",
+"By way of background, this is our third attempt at this recipe."
+],
+"id": "n216"
+},
+{
+"c": "present",
+"r": "F",
+"p": "it is worth noting that",
+"m": "An important point to highlight.",
+"e": [
+"It is worth noting that returns were achieved with lower risk.",
+"It's worth noting that the shop closes at six."
+],
+"id": "n217"
+},
+{
+"c": "diplo",
+"r": "F",
+"p": "I'm not in a position to comment",
+"m": "I cannot give an opinion on this.",
+"e": [
+"I'm not in a position to comment on another firm's affairs.",
+"I'm not in a position to comment on your sister's choices."
+],
+"id": "n218"
+},
+{
+"c": "diplo",
+"r": "F",
+"p": "with the greatest respect",
+"m": "A very polite way to introduce strong disagreement.",
+"e": [
+"With the greatest respect, Chairman, the figures say otherwise.",
+"With the greatest respect, uncle, times have changed."
+],
+"id": "n219"
+},
+{
+"c": "diplo",
+"r": "F",
+"p": "we take note of",
+"m": "We acknowledge formally.",
+"e": [
+"We take note of the Commission's observations.",
+"I take note of your complaint about my snoring."
+],
+"id": "n220"
+},
+{
+"c": "diplo",
+"r": "F",
+"p": "we regret to inform you",
+"m": "A formal way to deliver bad news.",
+"e": [
+"We regret to inform you that your application was unsuccessful.",
+"We regret to inform you that the cake is finished."
+],
+"id": "n221"
+},
+{
+"c": "diplo",
+"r": "F",
+"p": "Am I entitled to…?",
+"m": "Do I have a right to…?",
+"e": [
+"Am I entitled to a refund under the policy?",
+"Am I entitled to a second helping?"
+],
+"id": "n222"
+},
+{
+"c": "diplo",
+"r": "F",
+"p": "I'd be grateful if you could…",
+"m": "A polite, firm request.",
+"e": [
+"I'd be grateful if you could confirm receipt by Friday.",
+"I'd be grateful if you could lower the music."
+],
+"id": "n223"
+},
+{
+"c": "social",
+"r": "F",
+"p": "Much obliged",
+"m": "Thank you very much (formal, a little old-fashioned).",
+"e": [
+"Much obliged for your prompt assistance.",
+"Much obliged, my friend."
+],
+"id": "n224"
+},
+{
+"c": "social",
+"r": "F",
+"p": "Please accept my condolences",
+"m": "A formal expression of sympathy after a death.",
+"e": [
+"Please accept my condolences on the passing of your father.",
+"Please accept my condolences, and may Allah grant him Jannah."
+],
+"id": "n225"
+},
+{
+"c": "social",
+"r": "F",
+"p": "It would be my pleasure",
+"m": "I would be happy to do it.",
+"e": [
+"It would be my pleasure to host the delegation.",
+"It would be my pleasure to drive you home."
+],
+"id": "n226"
+},
+{
+"c": "wisdom",
+"r": "F",
+"p": "Actions are judged by intentions.",
+"m": "Intention determines the value of a deed.",
+"e": [
+"Before we launch, let's check our intentions — actions are judged by them.",
+"Do it for the right reason; actions are judged by intentions."
+],
+"s": "Hadith, al-Bukhari and Muslim",
+"id": "n227"
+},
+{
+"c": "wisdom",
+"r": "F",
+"p": "Allah does not change the condition of a people until they change what is in themselves.",
+"m": "Change begins within.",
+"e": [
+"Our reform programme starts with each of us — change begins within.",
+"If we want a better home, we must change ourselves first."
+],
+"s": "Qur'an 13:11",
+"id": "n228"
+},
+{
+"c": "link",
+"r": "F",
+"p": "Consequently",
+"m": "As a result.",
+"e": [
+"Controls were weak; consequently, errors went undetected.",
+"It rained; consequently, the match was postponed."
+],
+"id": "n229"
+},
+{
+"c": "link",
+"r": "F",
+"p": "Furthermore",
+"m": "In addition; moreover.",
+"e": [
+"The fund is profitable. Furthermore, it is fully Shariah-compliant.",
+"The house is big. Furthermore, it's close to school."
+],
+"id": "n230"
+},
+{
+"c": "board",
+"r": "N",
+"p": "We're on track to…",
+"m": "We are making the progress needed to reach a goal.",
+"e": [
+"We're on track to meet the June deadline.",
+"We're on track to finish the house by Ramadan."
+],
+"id": "n231"
+},
+{
+"c": "board",
+"r": "N",
+"p": "a work in progress",
+"m": "Something not yet finished.",
+"e": [
+"The new system is still a work in progress.",
+"My English is a work in progress, and that's fine."
+],
+"id": "n232"
+},
+{
+"c": "board",
+"r": "N",
+"p": "Noted, and we'll action it",
+"m": "Understood; we will act on it.",
+"e": [
+"Noted, and we'll action it before the next review.",
+"Noted — I'll action it tonight."
+],
+"id": "n233"
+},
+{
+"c": "board",
+"r": "N",
+"p": "take on more responsibility",
+"m": "Accept a bigger role.",
+"e": [
+"I'm ready to take on more responsibility in strategy.",
+"The boys can take on more responsibility at home."
+],
+"id": "n234"
+},
+{
+"c": "board",
+"r": "N",
+"p": "a clean break",
+"m": "A complete separation with nothing unresolved.",
+"e": [
+"We want a clean break from the old vendor.",
+"After the move, it felt like a clean break."
+],
+"id": "n235"
+},
+{
+"c": "board",
+"r": "N",
+"p": "draw a line under it",
+"m": "Treat a matter as closed and move on.",
+"e": [
+"Let's draw a line under last quarter and focus on the next.",
+"We apologised; let's draw a line under it."
+],
+"id": "n236"
+},
+{
+"c": "board",
+"r": "N",
+"p": "get buy-in",
+"m": "Win people's support for an idea.",
+"e": [
+"We need to get buy-in from the operations team first.",
+"Get buy-in from the kids before planning the trip."
+],
+"id": "n237"
+},
+{
+"c": "board",
+"r": "N",
+"p": "a quick win",
+"m": "An easy success achieved fast.",
+"e": [
+"Automating reminders is a quick win for the unit.",
+"Tidying the desk is a quick win before the week starts."
+],
+"id": "n238"
+},
+{
+"c": "board",
+"r": "N",
+"p": "a bottleneck",
+"m": "A point where progress slows or gets stuck.",
+"e": [
+"Manual approvals are the bottleneck in onboarding.",
+"The single bathroom is our morning bottleneck!"
+],
+"id": "n239"
+},
+{
+"c": "board",
+"r": "N",
+"p": "think outside the box",
+"m": "Think creatively, beyond usual approaches.",
+"e": [
+"We need to think outside the box to reach young investors.",
+"Think outside the box — use the old door as a table!"
+],
+"id": "n240"
+},
+{
+"c": "board",
+"r": "N",
+"p": "set the bar high",
+"m": "Establish a high standard.",
+"e": [
+"Our first audit set the bar high for next year.",
+"You set the bar high with that birthday party."
+],
+"id": "n241"
+},
+{
+"c": "present",
+"r": "N",
+"p": "Let me address it head-on",
+"m": "I'll deal with it directly.",
+"e": [
+"Let me address the delay head-on.",
+"Let me address the question of pocket money head-on."
+],
+"id": "n242"
+},
+{
+"c": "present",
+"r": "N",
+"p": "to put it simply",
+"m": "In simple terms.",
+"e": [
+"To put it simply, we earn when our clients earn.",
+"To put it simply, bedtime is non-negotiable."
+],
+"id": "n243"
+},
+{
+"c": "present",
+"r": "N",
+"p": "Let me give you an example",
+"m": "Introduces an illustration.",
+"e": [
+"Let me give you an example from last year's audit.",
+"Let me give you an example of good manners."
+],
+"id": "n244"
+},
+{
+"c": "present",
+"r": "N",
+"p": "I'll be brief",
+"m": "I'll keep it short.",
+"e": [
+"I'll be brief — I know we're short of time.",
+"I'll be brief: thank you all."
+],
+"id": "n245"
+},
+{
+"c": "present",
+"r": "N",
+"p": "That brings me to…",
+"m": "Introduces the next point.",
+"e": [
+"That brings me to our plans for 2027.",
+"That brings me to dessert!"
+],
+"id": "n246"
+},
+{
+"c": "present",
+"r": "N",
+"p": "Let me take that offline",
+"m": "Let's discuss it privately later.",
+"e": [
+"Good question — let me take that offline after the session.",
+"Let's take that offline after dinner."
+],
+"id": "n247"
+},
+{
+"c": "diplo",
+"r": "N",
+"p": "Let's keep it professional",
+"m": "Let's stay respectful and focused.",
+"e": [
+"Let's keep it professional and stick to the facts.",
+"Boys, let's keep it polite, please."
+],
+"id": "n248"
+},
+{
+"c": "diplo",
+"r": "N",
+"p": "focus on the issue, not the person",
+"m": "Solve the problem without attacking people.",
+"e": [
+"In this review, focus on the issue, not the person.",
+"Focus on the issue, not on your brother."
+],
+"id": "n249"
+},
+{
+"c": "diplo",
+"r": "N",
+"p": "I'm hearing two things",
+"m": "Reflects back what different people said.",
+"e": [
+"I'm hearing two things: cost and timing.",
+"I'm hearing two things — you're tired and hungry."
+],
+"id": "n250"
+},
+{
+"c": "diplo",
+"r": "N",
+"p": "meet each other halfway",
+"m": "Each side compromises.",
+"e": [
+"Let's meet each other halfway on the delivery date.",
+"Let's meet each other halfway: one game, then homework."
+],
+"id": "n251"
+},
+{
+"c": "diplo",
+"r": "N",
+"p": "let's hear both sides",
+"m": "Listen to everyone before deciding.",
+"e": [
+"Before we decide, let's hear both sides.",
+"Let's hear both sides of the story."
+],
+"id": "n252"
+},
+{
+"c": "diplo",
+"r": "N",
+"p": "I'd rather not",
+"m": "I prefer not to.",
+"e": [
+"I'd rather not commit until I see the numbers.",
+"I'd rather not eat late."
+],
+"id": "n253"
+},
+{
+"c": "diplo",
+"r": "N",
+"p": "What are my options?",
+"m": "What choices do I have?",
+"e": [
+"The deal has stalled — what are my options?",
+"The shop is closed; what are my options?"
+],
+"id": "n254"
+},
+{
+"c": "diplo",
+"r": "N",
+"p": "Thank you for looking into it",
+"m": "Thanks for checking the matter.",
+"e": [
+"Thank you for looking into the discrepancy.",
+"Thanks for looking into the noise in the car."
+],
+"id": "n255"
+},
+{
+"c": "diplo",
+"r": "N",
+"p": "Could I just jump in?",
+"m": "A polite way to interrupt.",
+"e": [
+"Could I just jump in on that point?",
+"Could I jump in? I know a shortcut."
+],
+"id": "n256"
+},
+{
+"c": "diplo",
+"r": "N",
+"p": "That's a fair point",
+"m": "I accept your argument.",
+"e": [
+"That's a fair point; we should consult legal.",
+"That's a fair point — we did eat out twice this week."
+],
+"id": "n257"
+},
+{
+"c": "social",
+"r": "N",
+"p": "What line of work are you in?",
+"m": "What is your job?",
+"e": [
+"So, what line of work are you in?",
+"What line of work is your cousin in?"
+],
+"id": "n258"
+},
+{
+"c": "social",
+"r": "N",
+"p": "I couldn't agree more",
+"m": "I agree completely.",
+"e": [
+"Integrity is everything — I couldn't agree more.",
+"Best suya in Abuja? I couldn't agree more."
+],
+"id": "n259"
+},
+{
+"c": "social",
+"r": "N",
+"p": "stay within budget",
+"m": "Not spend more than planned.",
+"e": [
+"We must stay within budget this quarter.",
+"Let's stay within budget for the holiday."
+],
+"id": "n260"
+},
+{
+"c": "social",
+"r": "N",
+"p": "I'm proud of what we achieved",
+"m": "Confident pride, shared with others.",
+"e": [
+"I'm proud of what we achieved as a team this year.",
+"I'm proud of what we achieved with this garden."
+],
+"id": "n261"
+},
+{
+"c": "social",
+"r": "N",
+"p": "Please do approach me",
+"m": "Feel free to come and speak to me.",
+"e": [
+"Please do approach me if you have any concerns.",
+"Please do approach me after the lecture."
+],
+"id": "n262"
+},
+{
+"c": "idiom",
+"r": "N",
+"p": "a double whammy",
+"m": "Two bad things happening together.",
+"e": [
+"Higher rates and a weaker naira were a double whammy for importers.",
+"A flat tyre and rain — a double whammy!"
+],
+"id": "n263"
+},
+{
+"c": "idiom",
+"r": "N",
+"p": "back on track",
+"m": "Progressing as planned again.",
+"e": [
+"The project is back on track after the delay.",
+"My diet is back on track."
+],
+"id": "n264"
+},
+{
+"c": "board",
+"r": "C",
+"p": "a no-go",
+"m": "Not possible; not allowed.",
+"e": [
+"Weekend overtime is a no-go this month.",
+"Sweets before dinner? That's a no-go."
+],
+"id": "n265"
+},
+{
+"c": "board",
+"r": "C",
+"p": "run with it",
+"m": "Take an idea and develop it.",
+"e": [
+"Great idea — run with it and show me a plan.",
+"Your project idea is good; run with it."
+],
+"id": "n266"
+},
+{
+"c": "board",
+"r": "C",
+"p": "touch and go",
+"m": "Very uncertain until the last moment.",
+"e": [
+"It was touch and go whether we'd meet the deadline.",
+"It was touch and go whether we'd make the flight."
+],
+"id": "n267"
+},
+{
+"c": "social",
+"r": "C",
+"p": "I won't sugar-coat it",
+"m": "I'll be honest, even if it's unpleasant.",
+"e": [
+"I won't sugar-coat it: the quarter was weak.",
+"I won't sugar-coat it — your room is a mess!"
+],
+"id": "n268"
+},
+{
+"c": "social",
+"r": "C",
+"p": "The door is always open",
+"m": "You are always welcome back.",
+"e": [
+"If you change your mind, the door is always open.",
+"Visit anytime — the door is always open."
+],
+"id": "n269"
+},
+{
+"c": "social",
+"r": "C",
+"p": "cool off",
+"m": "Calm down after anger.",
+"e": [
+"Let's cool off and meet again tomorrow.",
+"Go and cool off, then we'll talk."
+],
+"id": "n270"
+},
+{
+"c": "social",
+"r": "C",
+"p": "take turns",
+"m": "Do something one after another.",
+"e": [
+"Team leads take turns chairing the Monday meeting.",
+"Take turns on the swing, boys."
+],
+"id": "n271"
+},
+{
+"c": "social",
+"r": "C",
+"p": "fair's fair",
+"m": "That's just; it should be accepted.",
+"e": [
+"You chaired last time — fair's fair, it's my turn.",
+"Fair's fair: you washed up yesterday."
+],
+"id": "n272"
+},
+{
+"c": "social",
+"r": "C",
+"p": "shake on it",
+"m": "Seal an agreement with a handshake.",
+"e": [
+"We agreed terms and shook on it.",
+"Deal? Let's shake on it."
+],
+"id": "n273"
+},
+{
+"c": "social",
+"r": "C",
+"p": "splash out",
+"m": "Spend a lot on something enjoyable.",
+"e": [
+"We splashed out on the end-of-year dinner.",
+"Let's splash out for Eid."
+],
+"id": "n274"
+},
+{
+"c": "social",
+"r": "C",
+"p": "meet in the middle",
+"m": "Compromise.",
+"e": [
+"We met in the middle on the consultant's fee.",
+"You want seven days, I want three — let's meet in the middle."
+],
+"id": "n275"
+},
+{
+"c": "social",
+"r": "C",
+"p": "It's a deal",
+"m": "I agree to these terms.",
+"e": [
+"Thirty days' payment terms? It's a deal.",
+"Ice cream after homework? It's a deal!"
+],
+"id": "n276"
+},
+{
+"c": "social",
+"r": "C",
+"p": "something to look forward to",
+"m": "A future event that brings happiness.",
+"e": [
+"The retreat gives the team something to look forward to.",
+"The holiday gives us something to look forward to."
+],
+"id": "n277"
+},
+{
+"c": "social",
+"r": "C",
+"p": "You drive a hard bargain",
+"m": "You negotiate firmly.",
+"e": [
+"You drive a hard bargain, but we accept.",
+"Ha! You drive a hard bargain, Mama."
+],
+"id": "n278"
+},
+{
+"c": "social",
+"r": "C",
+"p": "throw in",
+"m": "Add something extra for free.",
+"e": [
+"If we sign today, will you throw in the training?",
+"Throw in a free cap and I'll buy two."
+],
+"id": "n279"
+},
+{
+"c": "social",
+"r": "C",
+"p": "It's a steal",
+"m": "Very good value.",
+"e": [
+"At that price, the office lease is a steal.",
+"Three for one thousand? It's a steal!"
+],
+"id": "n280"
+},
+{
+"c": "social",
+"r": "C",
+"p": "Keep the change",
+"m": "Don't return my change.",
+"e": [
+"Keep the change — thank you for the quick service.",
+"Keep the change, my friend."
+],
+"id": "n281"
+},
+{
+"c": "social",
+"r": "C",
+"p": "That's a relief",
+"m": "I feel comforted after worry.",
+"e": [
+"The audit is clean? That's a relief.",
+"You arrived safely — that's a relief."
+],
+"id": "n282"
+},
+{
+"c": "social",
+"r": "C",
+"p": "These things happen",
+"m": "Things go wrong sometimes; no blame.",
+"e": [
+"The system went down — these things happen.",
+"You spilled the tea? These things happen."
+],
+"id": "n283"
+},
+{
+"c": "social",
+"r": "C",
+"p": "Travelling for business or pleasure?",
+"m": "A friendly travel conversation opener.",
+"e": [
+"Travelling for business or pleasure this time?",
+"Business or pleasure, my friend?"
+],
+"id": "n284"
+},
+{
+"c": "social",
+"r": "C",
+"p": "It was lovely chatting with you",
+"m": "A warm way to end a casual conversation.",
+"e": [
+"It was lovely chatting with you at the reception.",
+"It was lovely chatting with you, auntie."
+],
+"id": "n285"
+},
+{
+"c": "social",
+"r": "C",
+"p": "Safe travels",
+"m": "Have a safe journey.",
+"e": [
+"Safe travels to Lagos, and good luck with the meeting.",
+"Safe travels, see you on Sunday."
+],
+"id": "n286"
+},
+{
+"c": "social",
+"r": "C",
+"p": "I'm all set",
+"m": "I'm ready; I have everything I need.",
+"e": [
+"Slides are done — I'm all set for tomorrow.",
+"Bags packed — I'm all set!"
+],
+"id": "n287"
+},
+{
+"c": "social",
+"r": "C",
+"p": "Fingers crossed",
+"m": "Hoping for good luck.",
+"e": [
+"The licence decision is due today — fingers crossed.",
+"Exam results tomorrow — fingers crossed!"
+],
+"t": "A common English expression; some prefer to say 'in sha Allah' instead.",
+"id": "n288"
+},
+{
+"c": "idiom",
+"r": "C",
+"p": "over the moon",
+"m": "Extremely happy.",
+"e": [
+"The team was over the moon about the clean audit.",
+"The kids were over the moon with their Eid gifts."
+],
+"id": "n289"
+},
+{
+"c": "social",
+"r": "C",
+"p": "no worries",
+"m": "It's fine; don't worry.",
+"e": [
+"Running late? No worries, we'll start at ten.",
+"No worries, I'll pick it up later."
+],
+"id": "n290"
+},
+{
+"c": "social",
+"r": "C",
+"p": "I'm swamped",
+"m": "I'm extremely busy.",
+"e": [
+"I'm swamped with year-end reports this week.",
+"Sorry I didn't call — I'm swamped."
+],
+"id": "n291"
+},
+{
+"c": "social",
+"r": "C",
+"p": "Count me in",
+"m": "I want to take part.",
+"e": [
+"A team run for charity on Saturday? Count me in.",
+"Football on Friday? Count me in!"
+],
+"id": "n292"
+},
+{
+"c": "social",
+"r": "C",
+"p": "Sounds like a plan",
+"m": "I agree with that suggestion.",
+"e": [
+"Draft by Tuesday, review on Wednesday — sounds like a plan.",
+"Pizza and a movie? Sounds like a plan."
+],
+"id": "n293"
+},
+{
+"c": "social",
+"r": "C",
+"p": "My bad",
+"m": "My mistake (very informal).",
+"e": [
+"I sent the wrong file — my bad, here's the right one.",
+"My bad, I forgot to call you back."
+],
+"t": "Very casual: fine with friends, avoid with seniors or in writing.",
+"id": "n294"
+},
+{
+"c": "social",
+"r": "C",
+"p": "Can't complain",
+"m": "Things are fine (a modest reply to 'How are you?').",
+"e": [
+"How's business? Can't complain, alhamdulillah.",
+"How are you, old friend? Can't complain."
+],
+"id": "n295"
+},
+{
+"c": "social",
+"r": "C",
+"p": "Hang on a second",
+"m": "Please wait a moment.",
+"e": [
+"Hang on a second, let me find the file.",
+"Hang on a second — I think I left the stove on."
+],
+"id": "n296"
+},
+{
+"c": "social",
+"r": "C",
+"p": "Don't sweat it",
+"m": "Don't worry about it.",
+"e": [
+"You missed one call? Don't sweat it.",
+"Don't sweat it, I'll cover for you."
+],
+"id": "n297"
 }
 ],
 "scenes": [

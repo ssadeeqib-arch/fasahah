@@ -1,4 +1,4 @@
-const V='fasahah-v5', AC='fasahah-audio-1';
+const V='fasahah-v6', AC='fasahah-audio-1';
 const SHELL=['./','index.html','data.json','dramas.json','audio.json','prompts.json','manifest.webmanifest','icon.svg','icon-192.png','icon-512.png','apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!==AC).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
